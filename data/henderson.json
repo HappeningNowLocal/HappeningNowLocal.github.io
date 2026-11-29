@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -966,6 +966,20 @@
    "id": "he-somerset-stephanie-winter-craft-market",
    "lat": 36.03239,
    "lng": -115.04696
+  },
+  {
+   "name": "Noon Year's Eve Balloon Drop at Galleria at Sunset",
+   "category": "Family",
+   "place": "Galleria at Sunset, 1300 W Sunset Rd (Center Court)",
+   "time": "11am–12:30pm",
+   "free": true,
+   "source": "https://www.galleriaatsunset.com/events/noon-years-eve-celebration",
+   "date": "2026-12-31",
+   "note": "Free; balloon drop at 12pm sharp.",
+   "description": "The mall's annual family New Year's Eve party with giveaways and activities, counting down to a balloon drop at exactly noon.",
+   "id": "he-noon-year-s-eve-balloon-drop-at-galleria",
+   "lat": 36.06694,
+   "lng": -115.04239
   }
  ],
  "center": [

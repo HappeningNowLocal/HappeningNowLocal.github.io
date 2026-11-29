@@ -394,3 +394,20 @@ Notes from 2026-11-16: The Afterglow Market page on Shop & Seek LV now returns 4
 Removed 2026-11-18: none (no dead sources found; every non-200 was a bot block or rate limit, and https://theautry.org/events/ works over https).
 
 Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s and isn't on shopandseeklv, so it was removed; the Winter Trail market moved to Dec 13. The Salt Lake Handmade Holiday Expo Eventbrite page 404s and was removed. Lake Mead Christmas Bird Count is now Dec 15; Bullhead City's Christmas on the City Hall Deck is now Dec 8. bestdamwinewalk.com needs https (http returns 500). kingmanarena.com is Kingman, KANSAS, not AZ. Coastal Christmas Del Mar's site shows Dec 11 opening and theme nights through Dec 23 but no clear closing date. laartshow.com returned 403 and tournamentofroses.com returned 202 to curl; both were read with the fetch tool. The Kingman 75th Anniversary venue is TBA, so it has no map pin. Laughlin NYE fireworks and an Eventbrite 'Laughlin Craft Fair' were skipped (no official 2026 listing / vendor-recruitment page).
+
+## Added 2026-11-29
+| Name | URL | Covers | Reachable |
+|---|---|---|---|
+| Desert Botanical Garden seasonal events | https://dbg.org/events/seasonal-events/ | Las Noches de las Luminarias dates, Desert Sol, community pay-what-you-can days (Phoenix) | Reachable |
+| Experience Scottsdale events | https://www.experiencescottsdale.com/events/ | Scottsdazzle, Winter at the Waterfront, Old Town events (Phoenix) | Reachable |
+| Heard Museum events | https://heard.org/events/ | Noon Year's Eve and family days (Phoenix) | Reachable |
+| College Football Playoff events | https://collegefootballplayoff.com/ | Free fan events for the Jan 2027 championship in Las Vegas | Reachable |
+| Galleria at Sunset events | https://www.galleriaatsunset.com/events | Mall family events, Noon Year's Eve (Henderson) | Reachable |
+| OB Community Foundation | https://obcommunityfoundation.org/community-events/ob-holiday-parade/ | OB Holiday Parade and OB holiday events (San Diego) | Reachable |
+| Coronado Public Library calendar | https://coronado.librarycalendar.com/ | Library family events (San Diego) | Reachable |
+| Venice Canals Association | https://venicecanals.org/events/ | Holiday Boat Parade, toy drive, canal events (Los Angeles) | Reachable |
+| Church newsroom (Temple Square) | https://newsroom.churchofjesuschrist.org/ | Temple Square Christmas lights and free concerts (Salt Lake City) | Reachable |
+| What's Happening Southern Utah | https://whatshappeningsu.com/ | Aggregated St. George / Southern Utah events; confirm with organizer | Reachable |
+| SGWOM events | https://sgwom.com/events/ | St. George area event pages (Children's Museum, balloon festival) | Reachable |
+| StGeorge.us events | https://www.stgeorge.us/events/ | St. George annual events (Winter Bird Festival, Washington City NYE fireworks) | Reachable |
+| Las Vegas-Clark County Library JSON | https://events.thelibrarydistrict.org/eeventcaldata?event_type=0&req={"private":false,"date":"YYYY-MM-DD","days":56,"locations":[],"ages":[],"types":[]} | Every LVCCLD branch event (incl. Laughlin Library); filter by keyword | Reachable |

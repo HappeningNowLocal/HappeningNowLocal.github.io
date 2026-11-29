@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "First Friday Art Walk",
@@ -587,6 +587,82 @@
    "id": "ph-downtown-glendale-arts-culture-fest",
    "lat": 33.4481,
    "lng": -112.12709
+  },
+  {
+   "name": "Las Noches de las Luminarias",
+   "category": "Holiday",
+   "place": "Desert Botanical Garden, 1201 N Galvin Pkwy, Phoenix",
+   "time": "5pm–9:30pm",
+   "free": false,
+   "source": "https://dbg.org/events/seasonal-events/",
+   "rule": {
+    "dates": [
+     "2026-11-29",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-03"
+    ]
+   },
+   "note": "Select nights through Jan 3.",
+   "price": "Ticketed; see site",
+   "description": "Desert Botanical Garden's signature holiday tradition: the trails glow with thousands of luminarias and light displays, with live music and performances around the garden.",
+   "id": "ph-las-noches-de-las-luminarias",
+   "lat": 33.46206,
+   "lng": -111.945
+  },
+  {
+   "name": "Winter at the Waterfront",
+   "category": "Holiday",
+   "place": "Scottsdale Waterfront, Old Town Scottsdale",
+   "time": "6pm–9pm",
+   "free": true,
+   "source": "https://www.experiencescottsdale.com/event/winter-at-the-waterfront/374951/",
+   "rule": {
+    "dates": [
+     "2026-12-05",
+     "2026-12-12",
+     "2026-12-19"
+    ]
+   },
+   "note": "Saturdays Dec 5, 12 and 19.",
+   "description": "Saturday nights along the lit-up Scottsdale Waterfront canal with local musicians, the 36-foot Scottsdazzle tree, hot cocoa and pop-up holiday boutiques in Stetson Plaza.",
+   "id": "ph-winter-at-the-waterfront",
+   "lat": 33.49974,
+   "lng": -111.92866
+  },
+  {
+   "name": "Noon Year's Eve at the Heard Museum",
+   "category": "Family",
+   "place": "Heard Museum, 2301 N Central Ave, Phoenix",
+   "time": "11am–12:30pm",
+   "free": false,
+   "source": "https://heard.org/event/noon-years-eve/",
+   "date": "2026-12-31",
+   "price": "Included with museum admission; free for members",
+   "description": "A daytime New Year's party for kids with DJ Justin Webb, hands-on art activities inspired by Indigenous art, and a countdown and balloon drop at noon.",
+   "id": "ph-noon-year-s-eve-at-the-heard-museum",
+   "lat": 33.4716,
+   "lng": -112.0722
   }
  ],
  "center": [

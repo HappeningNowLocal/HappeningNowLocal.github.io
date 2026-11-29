@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -447,6 +447,21 @@
    "id": "sl-always-queer-holiday-market-december",
    "lat": 40.76475,
    "lng": -111.90574
+  },
+  {
+   "name": "Temple Square Christmas Lights",
+   "category": "Holiday",
+   "place": "Temple Square, 50 N Temple, Salt Lake City",
+   "time": "6am–8am & 4:30pm–10pm",
+   "free": true,
+   "source": "https://newsroom.churchofjesuschrist.org/article/temple-square-2026--christmas-celebrations-point-to-the-temple",
+   "date": "2026-11-27",
+   "end": "2027-01-01",
+   "note": "Free; no tickets needed for the lights.",
+   "description": "The first full return of Temple Square's famous Christmas lights since the Salt Lake Temple renovation began, with Nativity displays and free nightly concerts nearby through Dec 23.",
+   "id": "sl-temple-square-christmas-lights",
+   "lat": 40.77101,
+   "lng": -111.88937
   }
  ],
  "center": [

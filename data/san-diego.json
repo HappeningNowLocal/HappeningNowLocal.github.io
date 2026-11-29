@@ -1,6 +1,6 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Balboa Park December Nights",
@@ -592,6 +592,32 @@
    "id": "sd-convoy-rising-lunar-new-year-kickoff",
    "lat": 32.81551,
    "lng": -117.15429
+  },
+  {
+   "name": "OB Holiday Parade",
+   "category": "Holiday",
+   "place": "Newport Ave, Ocean Beach",
+   "time": "Tree lighting 5pm; parade 5:05pm",
+   "free": true,
+   "source": "https://obcommunityfoundation.org/community-events/ob-holiday-parade/",
+   "date": "2026-12-05",
+   "description": "The 47th annual Ocean Beach Holiday Parade rolls down Newport Avenue with this year's theme \"Jingle, Jungle, Boogie!\", right after the OB tree lighting.",
+   "id": "sd-ob-holiday-parade",
+   "lat": 32.74208,
+   "lng": -117.24328
+  },
+  {
+   "name": "Noon Year's Eve at Coronado Library",
+   "category": "Family",
+   "place": "Coronado Public Library, 640 Orange Ave, Coronado",
+   "time": "11am–12pm",
+   "free": true,
+   "source": "https://coronado.librarycalendar.com/event/noon-year-eve-47363",
+   "date": "2026-12-31",
+   "description": "A kids' New Year's party with crafts, snacks, dance parties and a balloon drop at noon sharp.",
+   "id": "sd-noon-year-s-eve-at-coronado-library",
+   "lat": 32.69115,
+   "lng": -117.17766
   }
  ],
  "center": [

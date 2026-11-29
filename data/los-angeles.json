@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -554,6 +554,33 @@
    "id": "lac-monterey-park-lunar-new-year-festival",
    "lat": 34.06252,
    "lng": -118.13401
+  },
+  {
+   "name": "Venice Canals Holiday Boat Parade",
+   "category": "Holiday",
+   "place": "Venice Canals, Venice",
+   "time": "4pm",
+   "free": true,
+   "source": "https://venicecanals.org/events/",
+   "date": "2026-12-13",
+   "description": "The Venice Canals Association's long-running holiday tradition: neighbors decorate boats and parade through the canals while spectators watch from the bridges and walkways.",
+   "id": "lac-venice-canals-holiday-boat-parade",
+   "lat": 33.98691,
+   "lng": -118.47359
+  },
+  {
+   "name": "Venice Canals Holiday Toy Drive with Santa",
+   "category": "Holiday",
+   "place": "Linnie Canal Park, Venice",
+   "time": "2pm–5pm",
+   "free": true,
+   "source": "https://venicecanals.org/events/",
+   "date": "2026-12-06",
+   "note": "Bring a new, unwrapped toy.",
+   "description": "A community toy drive for the LAFD's Spark of Love campaign, with Santa visiting from 4 to 5pm.",
+   "id": "lac-venice-canals-holiday-toy-drive-with-san",
+   "lat": 33.98483,
+   "lng": -118.46662
   }
  ],
  "center": [

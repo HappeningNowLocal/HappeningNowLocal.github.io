@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-11-18",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "28th Annual CRWC Boom Box Parade",
@@ -245,6 +245,19 @@
    "id": "lau-oatman-christmas-bush-decorating-2026-11-20",
    "lat": 35.02639,
    "lng": -114.38357
+  },
+  {
+   "name": "New Year's Eve Storytime Celebration",
+   "category": "Family",
+   "place": "Laughlin Library, 2840 S Needles Hwy",
+   "time": "10:30am–11am",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/18014647",
+   "date": "2026-12-31",
+   "description": "Stories, songs and a special Noon Year's Eve celebration for kids whose bedtime is before midnight.",
+   "id": "lau-new-year-s-eve-storytime-celebration",
+   "lat": 35.14551,
+   "lng": -114.62487
   }
  ],
  "center": [

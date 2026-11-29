@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -206,14 +206,16 @@
   {
    "name": "Washington City New Year's Eve Fireworks",
    "category": "Holiday",
-   "place": "Washington City ball complex",
+   "place": "Washington City Baseball/Softball Complex (by the Community Center)",
    "time": "10pm",
    "free": true,
    "source": "https://washingtonutah.gov/community/celebrations",
    "date": "2026-12-31",
    "note": "Free.",
    "description": "Washington City New Year's Eve Fireworks at Washington City ball complex. Free.",
-   "id": "st-washington-city-new-year-s-eve-fireworks"
+   "id": "st-washington-city-new-year-s-eve-fireworks",
+   "lat": 37.13604,
+   "lng": -113.50181
   },
   {
    "name": "McQuarrie Museum Talk: Exploring Snow Canyon",
@@ -742,6 +744,49 @@
    "id": "st-light-the-world-giving-machines-at-red-c",
    "lat": 37.11599,
    "lng": -113.54562
+  },
+  {
+   "name": "New Year's Eve Twilight to Midnight",
+   "category": "Holiday",
+   "place": "Town Square Park, 50 S Main St, St. George",
+   "time": "4pm–midnight",
+   "free": false,
+   "source": "https://whatshappeningsu.com/events/new-year-s-eve-twilight-to-midnight",
+   "date": "2026-12-31",
+   "price": "See source",
+   "description": "A community New Year's Eve celebration downtown with live music, a DJ and two fireworks displays.",
+   "id": "st-new-year-s-eve-twilight-to-midnight",
+   "lat": 37.10734,
+   "lng": -113.58342
+  },
+  {
+   "name": "Noon Day Balloon Drop",
+   "category": "Family",
+   "place": "St. George Children's Museum, 86 S Main St",
+   "time": "10am–12:30pm",
+   "free": false,
+   "source": "https://sgwom.com/events/noon-day-balloon-drop-2026/",
+   "date": "2026-12-31",
+   "price": "$10; $5 members (limited tickets)",
+   "description": "The Children's Museum's kid-friendly New Year's Eve party, counting down to a balloon drop at noon.",
+   "id": "st-noon-day-balloon-drop",
+   "lat": 37.10682,
+   "lng": -113.58385
+  },
+  {
+   "name": "St. George Winter Bird Festival",
+   "category": "Outdoors & Nature",
+   "place": "Tonaquint Nature Center, 1851 S Dixie Dr",
+   "time": "All day",
+   "free": false,
+   "source": "https://www.stgeorge.us/events/st-george-winter-bird-festival",
+   "date": "2027-01-28",
+   "end": "2027-01-30",
+   "price": "Workshops walk-in; field trips need registration",
+   "description": "A January tradition since 2004: guided birding field trips to Sand Hollow, Quail Creek, Lytle Ranch and more, plus workshops, kids' programs and evening talks based at Tonaquint Nature Center.",
+   "id": "st-st-george-winter-bird-festival",
+   "lat": 37.07639,
+   "lng": -113.59501
   }
  ],
  "center": [

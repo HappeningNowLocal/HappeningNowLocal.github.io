@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -2364,6 +2364,49 @@
    "id": "la-the-giving-machine-at-downtown-summerlin",
    "lat": 36.15029,
    "lng": -115.3332
+  },
+  {
+   "name": "AT&T Playoff Playlist Live",
+   "category": "Movies & Music",
+   "place": "Grand Prix Plaza, 4400 Koval Ln",
+   "time": "Gates open 3pm",
+   "free": true,
+   "source": "https://collegefootballplayoff.com/sports/2017/11/10/ppl",
+   "date": "2027-01-23",
+   "end": "2027-01-24",
+   "note": "Free, no ticket; registration through the CFP app.",
+   "description": "The College Football Playoff's free two-night music festival for the 2027 National Championship in Las Vegas, with headliners including David Guetta, Marshmello, John Summit and FISHER, plus fireworks.",
+   "id": "la-at-t-playoff-playlist-live",
+   "lat": 36.10052,
+   "lng": -115.16381
+  },
+  {
+   "name": "Mariachi Winter Festival",
+   "category": "Movies & Music",
+   "place": "Clark County Library, 1401 E Flamingo Rd",
+   "time": "6pm–7:45pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/16559614",
+   "date": "2027-01-21",
+   "note": "Free; first-come seating.",
+   "description": "An annual winter showcase of Clark County School District's top student mariachi ensembles in the Clark County Library theater.",
+   "id": "la-mariachi-winter-festival",
+   "lat": 36.11474,
+   "lng": -115.13434
+  },
+  {
+   "name": "New Year's at Noon at Sahara West Library",
+   "category": "Family",
+   "place": "Sahara West Library, 9600 W Sahara Ave",
+   "time": "11am–12pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/17914431",
+   "date": "2026-12-31",
+   "note": "Ages 0–11.",
+   "description": "Kids ring in the new year early with crafts, songs and a countdown to noon.",
+   "id": "la-new-year-s-at-noon-at-sahara-west-librar",
+   "lat": 36.14505,
+   "lng": -115.30547
   }
  ],
  "center": [
