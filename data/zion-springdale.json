@@ -14,7 +14,9 @@
    "description": "Springdale's lighted holiday parade ends at the Canyon Community Center with a Sweets Social and photos with Mr. & Mrs. Claus.",
    "id": "zi-springdale-light-parade-sweets-social",
    "lat": 37.19539,
-   "lng": -112.99831
+   "lng": -112.99831,
+   "featured": true,
+   "why": "Town's signature holiday event"
   },
   {
    "name": "Springdale New Year's Eve Celebration",
@@ -29,7 +31,9 @@
    "description": "The Town of Springdale's New Year's Eve party with line dancing, a catered dinner and live entertainment.",
    "id": "zi-springdale-new-year-s-eve-celebration",
    "lat": 37.19539,
-   "lng": -112.99831
+   "lng": -112.99831,
+   "featured": true,
+   "why": "Community New Year's party"
   },
   {
    "name": "Wreaths Across America – Springdale",

@@ -26,7 +26,9 @@
    "description": "Six blocks of Beale Street fill with dozens of decorated floats and vehicles, vendors, lights and entertainment. Santa arrives by helicopter at 1st and Beale at 5pm, and the city's tree lighting is at Locomotive Park at 6pm. Walking event only.",
    "id": "ki-very-merry-street-of-lights-2026-12-05",
    "lat": 35.19454,
-   "lng": -114.07334
+   "lng": -114.07334,
+   "featured": true,
+   "why": "Big annual festival"
   },
   {
    "name": "Downtown Cookie Crawl",
@@ -119,7 +121,9 @@
    ],
    "id": "ki-25th-annual-polar-dip",
    "lat": 35.22069,
-   "lng": -114.02487
+   "lng": -114.02487,
+   "featured": true,
+   "why": "Long-running annual tradition"
   },
   {
    "name": "Bad Gass Garage Cars & Coffee",
@@ -169,7 +173,9 @@
    ],
    "id": "ki-kingman-75th-anniversary-celebration-2027-01-21",
    "lat": 35.18959,
-   "lng": -114.0533
+   "lng": -114.0533,
+   "featured": true,
+   "why": "City flagship celebration"
   },
   {
    "name": "Kingman Concert Band: An American Christmas",

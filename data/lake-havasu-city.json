@@ -74,7 +74,9 @@
    ],
    "id": "lh-havasu-boat-parade-of-lights",
    "lat": 34.4717,
-   "lng": -114.3473
+   "lng": -114.3473,
+   "featured": true,
+   "why": "Big annual boat parade"
   },
   {
    "name": "Buses by the Bridge",
@@ -93,7 +95,9 @@
    ],
    "id": "lh-havasu-buses-by-the-bridge",
    "lat": 34.4895,
-   "lng": -114.36
+   "lng": -114.36,
+   "featured": true,
+   "why": "Big annual gathering"
   },
   {
    "name": "Havasu Balloon Festival & Fair",
@@ -112,7 +116,9 @@
    ],
    "id": "lh-havasu-balloon-festival",
    "lat": 34.4839,
-   "lng": -114.3225
+   "lng": -114.3225,
+   "featured": true,
+   "why": "Big annual festival"
   },
   {
    "name": "Rockabilly Reunion",

@@ -54,7 +54,9 @@
    "id": "sl-christkindlmarkt-slc-2026-12-02",
    "lat": 40.75094,
    "lng": -111.81651,
-   "end": "2026-12-05"
+   "end": "2026-12-05",
+   "featured": true,
+   "why": "Big holiday market"
   },
   {
    "name": "Bird Walk at Fielding Garr Ranch",
@@ -309,7 +311,9 @@
    ],
    "id": "sl-last-hurrah-new-years-eve-at-the-gate-2026-12-31",
    "lat": 40.76501,
-   "lng": -111.89173
+   "lng": -111.89173,
+   "featured": true,
+   "why": "Downtown New Year's fireworks"
   },
   {
    "name": "Solitude New Year's Eve Torchlight Parade & Fireworks",
@@ -402,7 +406,9 @@
    ],
    "id": "sl-craft-lake-city-holiday-market",
    "lat": 40.75059,
-   "lng": -111.88814
+   "lng": -111.88814,
+   "featured": true,
+   "why": "Big holiday market"
   },
   {
    "name": "Utah's Own Holiday Shoppes",
@@ -461,7 +467,9 @@
    "description": "The first full return of Temple Square's famous Christmas lights since the Salt Lake Temple renovation began, with Nativity displays and free nightly concerts nearby through Dec 23.",
    "id": "sl-temple-square-christmas-lights",
    "lat": 40.77101,
-   "lng": -111.88937
+   "lng": -111.88937,
+   "featured": true,
+   "why": "Free and family-friendly"
   }
  ],
  "center": [

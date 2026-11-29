@@ -22,7 +22,9 @@
    "description": "A free holiday market at the Festival City Farmers Market site, held Thursdays to Saturdays through Dec 19. Local vendors sell produce, baked goods and handmade items.",
    "id": "ce-festival-city-christmas-market",
    "lat": 37.67701,
-   "lng": -113.07993
+   "lng": -113.07993,
+   "featured": true,
+   "why": "Big holiday market"
   },
   {
    "name": "Holiday Tree Jubilee",
@@ -127,7 +129,9 @@
    "description": "Lights at the Homestead at Frontier Homestead State Park, 635 N Main St. Free.",
    "id": "ce-lights-at-the-homestead",
    "lat": 37.68838,
-   "lng": -113.06193
+   "lng": -113.06193,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "State-Wide Farmers Market",
@@ -217,7 +221,9 @@
    "description": "The Orchestra of Southern Utah and community singers perform Handel's Messiah in Cedar City's long-running holiday tradition.",
    "id": "ce-86th-annual-handel-s-messiah",
    "lat": 37.68031,
-   "lng": -113.06014
+   "lng": -113.06014,
+   "featured": true,
+   "why": "Long-running annual tradition"
   },
   {
    "name": "Parowan Winter Wonderland Chamber Nights",
@@ -431,7 +437,9 @@
    "description": "Brian Head ski instructors and patrol carry torches down the mountain to the Giant Steps base area, followed by fireworks to ring in the new year.",
    "id": "ce-brian-head-new-years-eve-torchlight-p-2026-12-31",
    "lat": 37.7019,
-   "lng": -112.8504
+   "lng": -112.8504,
+   "featured": true,
+   "why": "New Year's fireworks"
   },
   {
    "name": "The Community Nutcracker",

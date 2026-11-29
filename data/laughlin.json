@@ -53,7 +53,9 @@
    "description": "Thousands of holiday lights switch on at the Bullhead Belle on the Colorado River at sundown. The lights stay up through the holiday season for photos and evening strolls.",
    "id": "lau-light-the-belle-2026-12-07",
    "lat": 35.13934,
-   "lng": -114.571
+   "lng": -114.571,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Graham Cracker Cottages",
@@ -79,7 +81,9 @@
    "description": "Decorated boats light up the Colorado River at sunset. Watch from anywhere along the river, or from the Bullhead Belle.",
    "id": "lau-christmas-on-the-colorado-lighted-boat-parade-2026-12-19",
    "lat": 35.16193,
-   "lng": -114.57119
+   "lng": -114.57119,
+   "featured": true,
+   "why": "Big annual boat parade"
   },
   {
    "name": "Desert Artisan Exchange",
@@ -178,7 +182,9 @@
    "description": "A Kansas City Barbeque Society state championship cook-off at Bullhead City's Rotary Park. Check with the organizer for public tasting or vendor hours.",
    "id": "lau-12th-annual-slab-o-rama-bbq-challenge",
    "lat": 35.08929,
-   "lng": -114.61849
+   "lng": -114.61849,
+   "featured": true,
+   "why": "BBQ festival"
   },
   {
    "name": "SNORE Rage at the River Off-Road Race",

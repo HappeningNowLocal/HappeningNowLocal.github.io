@@ -15,7 +15,9 @@
    "description": "The City of San Diego's largest free holiday festival fills Balboa Park with lights, live entertainment on public stages and food from around the world. It draws more than 350,000 people over two days.",
    "id": "sd-balboa-park-december-nights-2026-12-04",
    "lat": 32.73168,
-   "lng": -117.14653
+   "lng": -117.14653,
+   "featured": true,
+   "why": "Big annual festival"
   },
   {
    "name": "La Jolla Christmas Parade & Holiday Festival",
@@ -48,7 +50,9 @@
    "description": "About 80 decorated boats parade along the San Diego bayfront and turn toward Coronado on two December evenings. There is no cost to view.",
    "id": "sd-san-diego-bay-parade-of-lights",
    "lat": 32.71685,
-   "lng": -117.16956
+   "lng": -117.16956,
+   "featured": true,
+   "why": "Big annual boat parade"
   },
   {
    "name": "Cabrillo Open Military Bunker",
@@ -229,7 +233,9 @@
    "description": "45th San Diego MLK Parade at Harbor Dr, San Diego. Free.",
    "id": "sd-45th-san-diego-mlk-parade",
    "lat": 32.7137,
-   "lng": -117.1751
+   "lng": -117.1751,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Book Lovers Holiday Market",
@@ -302,7 +308,9 @@
    "description": "A ticketed ramen tasting festival in Mission Valley.",
    "id": "sd-san-diego-ramen-festival",
    "lat": 32.76125,
-   "lng": -117.1725
+   "lng": -117.1725,
+   "featured": true,
+   "why": "Food festival"
   },
   {
    "name": "North Park Winter Fair",
@@ -604,7 +612,9 @@
    "description": "The 47th annual Ocean Beach Holiday Parade rolls down Newport Avenue with this year's theme \"Jingle, Jungle, Boogie!\", right after the OB tree lighting.",
    "id": "sd-ob-holiday-parade",
    "lat": 32.74208,
-   "lng": -117.24328
+   "lng": -117.24328,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Noon Year's Eve at Coronado Library",

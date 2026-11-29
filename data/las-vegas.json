@@ -587,7 +587,9 @@
    "description": "45th Dr. Martin Luther King Jr. Birthday Parade at 4th St from Gass Ave to Ogden Ave. Free.",
    "id": "la-45th-dr-martin-luther-king-jr-birthday-p",
    "lat": 36.157147,
-   "lng": -115.150041
+   "lng": -115.150041,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Downtown Summerlin Holiday Parade",
@@ -1007,7 +1009,9 @@
    "description": "The Nevada Barbecue Association spends a day cooking a wide variety of food over open flame at John Mull's Meats & Road Kill Grill. Come see how it's done and try some samples.",
    "id": "la-live-fire-cooking-with-the-nevada-bbq-as",
    "lat": 36.22713,
-   "lng": -115.21211
+   "lng": -115.21211,
+   "featured": true,
+   "why": "BBQ & food event"
   },
   {
    "name": "UNLV Chamber Orchestra in Concert",
@@ -1109,7 +1113,9 @@
    ],
    "id": "la-glittering-lights-at-las-vegas-motor-spe",
    "lat": 36.27119,
-   "lng": -115.00942
+   "lng": -115.00942,
+   "featured": true,
+   "why": "Big annual holiday lights"
   },
   {
    "name": "Magical Forest at Opportunity Village",
@@ -1162,7 +1168,9 @@
    ],
    "id": "la-magical-forest-at-opportunity-village",
    "lat": 36.15226,
-   "lng": -115.23199
+   "lng": -115.23199,
+   "featured": true,
+   "why": "Big annual holiday tradition"
   },
   {
    "name": "A Ranch Christmas at Spring Mountain Ranch",
@@ -1798,7 +1806,9 @@
    ],
    "id": "la-city-of-las-vegas-holiday-tree-lighti-2026-12-04",
    "lat": 36.1673,
-   "lng": -115.1485
+   "lng": -115.1485,
+   "featured": true,
+   "why": "City flagship holiday event"
   },
   {
    "name": "Holiday Float Fest at Municipal Pool",
@@ -2378,7 +2388,9 @@
    "description": "The College Football Playoff's free two-night music festival for the 2027 National Championship in Las Vegas, with headliners including David Guetta, Marshmello, John Summit and FISHER, plus fireworks.",
    "id": "la-at-t-playoff-playlist-live",
    "lat": 36.10052,
-   "lng": -115.16381
+   "lng": -115.16381,
+   "featured": true,
+   "why": "Free 2-night music festival"
   },
   {
    "name": "Mariachi Winter Festival",

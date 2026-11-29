@@ -73,7 +73,9 @@
    "description": "Santa Train at Nevada State Railroad Museum, 601 Yucca St. Weekends Nov 28–Dec 20. $12.",
    "id": "bc-santa-train",
    "lat": 35.97029,
-   "lng": -114.85675
+   "lng": -114.85675,
+   "featured": true,
+   "why": "Signature holiday ride"
   },
   {
    "name": "Community Christmas Tree Lighting",
@@ -87,7 +89,9 @@
    "description": "Community Christmas Tree Lighting at Frank Crowe Park, Boulder City. Free.",
    "id": "bc-community-christmas-tree-lighting",
    "lat": 35.97689,
-   "lng": -114.84067
+   "lng": -114.84067,
+   "featured": true,
+   "why": "City flagship holiday event"
   },
   {
    "name": "Doodlebug Craft Bazaar",
@@ -127,7 +131,9 @@
    "description": "Santa's Electric Night Parade at Historic District, Boulder City. Free.",
    "id": "bc-santa-s-electric-night-parade",
    "lat": 35.97758,
-   "lng": -114.8356
+   "lng": -114.8356,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Twelfth Night Handbell Festival Concert",

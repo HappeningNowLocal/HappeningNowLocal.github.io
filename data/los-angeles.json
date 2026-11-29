@@ -67,7 +67,9 @@
    "description": "The 94th Hollywood Christmas Parade brings floats, marching bands, performances and Santa down Hollywood Boulevard. Toys for Tots is the official charity.",
    "id": "lac-hollywood-christmas-parade-2026-11-29",
    "lat": 34.1016,
-   "lng": -118.34597
+   "lng": -118.34597,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Belmont Shore Christmas Parade",
@@ -147,7 +149,9 @@
    "description": "The 64th annual parade of decorated boats, with carolers, food trucks, a photo booth and kids' art corner in Burton Chace Park and a light show at 5:45 p.m.",
    "id": "lac-marina-del-rey-holiday-boat-parade-2026-12",
    "lat": 33.97819,
-   "lng": -118.44316
+   "lng": -118.44316,
+   "featured": true,
+   "why": "Big annual boat parade"
   },
   {
    "name": "Redondo Beach Pier Holiday Celebration",
@@ -454,7 +458,9 @@
    ],
    "id": "lac-138th-rose-parade-2027-01-01",
    "lat": 34.14582,
-   "lng": -118.16026
+   "lng": -118.16026,
+   "featured": true,
+   "why": "World-famous annual parade"
   },
   {
    "name": "Collect-A-Con Los Angeles",
@@ -566,7 +572,9 @@
    "description": "The Venice Canals Association's long-running holiday tradition: neighbors decorate boats and parade through the canals while spectators watch from the bridges and walkways.",
    "id": "lac-venice-canals-holiday-boat-parade",
    "lat": 33.98691,
-   "lng": -118.47359
+   "lng": -118.47359,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Venice Canals Holiday Toy Drive with Santa",

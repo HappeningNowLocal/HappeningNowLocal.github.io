@@ -28,7 +28,9 @@
    "description": "Hurricane's community tree lighting with donuts and hot cocoa, a live nativity, horse-drawn carriage rides and a visit from Santa.",
    "id": "hu-hurricane-city-christmas-tree-lighting-2026-11-30",
    "lat": 37.17559,
-   "lng": -113.28952
+   "lng": -113.28952,
+   "featured": true,
+   "why": "City flagship holiday event"
   },
   {
    "name": "Hurricane Valley Christmas Tree Festival",
@@ -160,7 +162,9 @@
    "description": "A two-day celebration of craft chocolate and fine foods, with chocolate makers, specialty food producers and culinary creators from Southern Utah and beyond offering tastings, demonstrations and shopping.",
    "id": "hu-red-rock-chocolate-fine-foods-festival-2027",
    "lat": 37.16248,
-   "lng": -113.41287
+   "lng": -113.41287,
+   "featured": true,
+   "why": "Food festival"
   },
   {
    "name": "Community Action – Weed Pulling at Sand Hollow",
@@ -291,7 +295,9 @@
    ],
    "id": "hu-winter-4x4-jamboree-2027-01-20",
    "lat": 37.11719,
-   "lng": -113.41208
+   "lng": -113.41208,
+   "featured": true,
+   "why": "Big annual event"
   },
   {
    "name": "Story Time Christmas Party at Hurricane Library",

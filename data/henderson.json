@@ -151,7 +151,9 @@
    ],
    "id": "he-winterfest-tree-lighting-drone-show",
    "lat": 36.03031,
-   "lng": -114.98094
+   "lng": -114.98094,
+   "featured": true,
+   "why": "City flagship holiday event"
   },
   {
    "name": "WinterFest Electric Light Parade",
@@ -168,7 +170,9 @@
    ],
    "id": "he-winterfest-electric-light-parade",
    "lat": 36.03001,
-   "lng": -114.97951
+   "lng": -114.97951,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Reindeer Dash 5K",
@@ -281,7 +285,9 @@
    "description": "Ethel M Holiday Cactus Garden Lights at Ethel M Chocolates, 2 Cactus Garden Dr, Henderson. Nightly; 5–8pm Dec 24, Dec 31 and Jan 1; closed Dec 25. $3 entry; under 2 and 65+ free.",
    "id": "he-ethel-m-holiday-cactus-garden-lights",
    "lat": 36.07394,
-   "lng": -115.07215
+   "lng": -115.07215,
+   "featured": true,
+   "why": "Big annual holiday lights"
   },
   {
    "name": "Makers Hive Market",
@@ -552,7 +558,9 @@
    "description": "Ring in 2027 with fireworks over the lake at Lake Las Vegas.",
    "id": "he-new-year-s-eve-fireworks-over-lake-las-v",
    "lat": 36.10308,
-   "lng": -114.92941
+   "lng": -114.92941,
+   "featured": true,
+   "why": "Free New Year's fireworks"
   },
   {
    "name": "Family First Fridays at West Henderson Hospital",
@@ -979,7 +987,9 @@
    "description": "The mall's annual family New Year's Eve party with giveaways and activities, counting down to a balloon drop at exactly noon.",
    "id": "he-noon-year-s-eve-balloon-drop-at-galleria",
    "lat": 36.06694,
-   "lng": -115.04239
+   "lng": -115.04239,
+   "featured": true,
+   "why": "Free and family-friendly"
   }
  ],
  "center": [

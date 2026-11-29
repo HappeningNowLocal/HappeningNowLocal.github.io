@@ -72,7 +72,9 @@
    ],
    "id": "ph-aps-electric-light-parade-2026-12-05",
    "lat": 33.51936,
-   "lng": -112.07385
+   "lng": -112.07385,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Tempe Festival of the Arts",
@@ -87,7 +89,9 @@
    "description": "One of the oldest festivals in the Southwest, with 350+ artists from around the country, local music, a Kids Block and food on historic Mill Avenue. Free admission.",
    "id": "ph-tempe-festival-of-the-arts-2026-12-04",
    "lat": 33.44763,
-   "lng": -111.95117
+   "lng": -111.95117,
+   "featured": true,
+   "why": "Big annual festival"
   },
   {
    "name": "Glendale Glitters",
@@ -330,7 +334,9 @@
    "description": "The fourth annual downtown Tamale Festival with tamale vendors, a Christmas mercado, Santa photos, a 1,000-toy giveaway, ballet folklorico and mariachis.",
    "id": "ph-tamale-festival",
    "lat": 33.45076,
-   "lng": -112.06939
+   "lng": -112.06939,
+   "featured": true,
+   "why": "Food festival"
   },
   {
    "name": "Winter Wanderland",
@@ -499,7 +505,9 @@
    "description": "The 54th annual Fiesta Bowl Parade marches 1.5 miles through Central Phoenix with giant balloons, floats, marching bands, animals and 3,000+ participants.",
    "id": "ph-phoenix-childrens-fiesta-bowl-parade-2027-01-02",
    "lat": 33.44774,
-   "lng": -112.07382
+   "lng": -112.07382,
+   "featured": true,
+   "why": "Big annual parade"
   },
   {
    "name": "Arizona National Livestock Show",
@@ -628,7 +636,9 @@
    "description": "Desert Botanical Garden's signature holiday tradition: the trails glow with thousands of luminarias and light displays, with live music and performances around the garden.",
    "id": "ph-las-noches-de-las-luminarias",
    "lat": 33.46206,
-   "lng": -111.945
+   "lng": -111.945,
+   "featured": true,
+   "why": "Signature holiday tradition"
   },
   {
    "name": "Winter at the Waterfront",

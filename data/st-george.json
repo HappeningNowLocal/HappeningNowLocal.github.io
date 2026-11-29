@@ -57,7 +57,9 @@
    ],
    "id": "st-kickoff-to-christmas",
    "lat": 37.11101,
-   "lng": -113.58395
+   "lng": -113.58395,
+   "featured": true,
+   "why": "City flagship holiday event"
   },
   {
    "name": "Dickens' Christmas Festival",
@@ -139,7 +141,9 @@
    "description": "A winter wonderland of thousands of lights and displays at Red Hills Desert Garden, on nightly until 10 p.m. All events are free and open to the public.",
    "id": "st-holiday-lights-at-red-hills-desert-garden-",
    "lat": 37.11389,
-   "lng": -113.57449
+   "lng": -113.57449,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Tuacahn Saturday Market",
@@ -624,7 +628,9 @@
    "description": "A winter hot air balloon festival at Staheli Family Farm with morning mass launches, tethered balloon rides, music, food vendors and daily activities.",
    "id": "st-up-and-away-balloon-festival-2027",
    "lat": 37.078436,
-   "lng": -113.498143
+   "lng": -113.498143,
+   "featured": true,
+   "why": "Big annual festival"
   },
   {
    "name": "Santa in the Park (Ivins)",
@@ -757,7 +763,9 @@
    "description": "A community New Year's Eve celebration downtown with live music, a DJ and two fireworks displays.",
    "id": "st-new-year-s-eve-twilight-to-midnight",
    "lat": 37.10734,
-   "lng": -113.58342
+   "lng": -113.58342,
+   "featured": true,
+   "why": "Downtown New Year's fireworks"
   },
   {
    "name": "Noon Day Balloon Drop",
