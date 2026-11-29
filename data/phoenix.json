@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "First Friday Art Walk",
@@ -47,7 +47,6 @@
    "source": "https://dtphx.org/do/kermes-phx",
    "rule": {
     "dates": [
-     "2026-11-22",
      "2026-12-20"
     ]
    },
@@ -56,48 +55,6 @@
    "id": "ph-kerm-s-phx",
    "lat": 33.4525,
    "lng": -112.06897
-  },
-  {
-   "name": "Portal Fest",
-   "category": "Festival",
-   "place": "S'edav Va'aki Museum, 4619 E Washington St",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.phoenix.gov/calendar/sedav-vaaki-events/8th-annual-portal-fest.html",
-   "date": "2026-11-21",
-   "note": "Free museum admission all day.",
-   "description": "The 8th annual free family festival connects the community to the Ancient Sonoran Desert People and the traditions of O'odham and Piipaash artists. Activities and performances for all ages, with free museum admission all day.",
-   "id": "ph-portal-fest-2026-11-21",
-   "lat": 33.44573,
-   "lng": -111.98475
-  },
-  {
-   "name": "Faire @ The Square",
-   "category": "Art & Craft",
-   "place": "The Square PHX, 113 N Sixth St",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://thesquarephx.org/event/faire-the-square-11-21-26/",
-   "date": "2026-11-21",
-   "note": "Free; Rosson House tours $10.",
-   "description": "A free family festival and winter artisan market with local vendors, crafts and lawn games, food, and demonstrations like guided sketching and a build-your-own bouquet bar. Rosson House Museum tours are $10.",
-   "id": "ph-faire-the-square-2026-11-21",
-   "lat": 33.44937,
-   "lng": -112.06629
-  },
-  {
-   "name": "PJs in the Park",
-   "category": "Movies & Music",
-   "place": "Patriots Square at CityScape, 11 W. Washington St",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://dtphx.org/events/pjs",
-   "date": "2026-11-28",
-   "note": "Free 'Polar Express' screening and Santa photos.",
-   "description": "Wear your coziest pajamas for a free outdoor screening of 'Shrek the Halls' and 'The Polar Express,' plus a free photo with Santa at 6 p.m. Hot cocoa and snacks are for sale.",
-   "id": "ph-pjs-in-the-park-2026-11-28",
-   "lat": 33.44802,
-   "lng": -112.07435
   },
   {
    "name": "APS Electric Light Parade",
@@ -113,7 +70,9 @@
     "Roads close 5–11pm.",
     "Coolers OK; no alcohol or glass."
    ],
-   "id": "ph-aps-electric-light-parade-2026-12-05"
+   "id": "ph-aps-electric-light-parade-2026-12-05",
+   "lat": 33.51936,
+   "lng": -112.07385
   },
   {
    "name": "Tempe Festival of the Arts",
@@ -171,7 +130,6 @@
    "price": "$10–$20/vehicle",
    "rule": {
     "dates": [
-     "2026-11-20",
      "2026-12-04",
      "2026-12-18"
     ]
@@ -199,20 +157,6 @@
    "id": "ph-2nd-sundays-on-mill",
    "lat": 33.44763,
    "lng": -111.95117
-  },
-  {
-   "name": "Merry Main Street Kickoff & Tree Lighting",
-   "category": "Holiday",
-   "place": "Downtown Mesa",
-   "time": "5pm–10pm",
-   "free": true,
-   "source": "https://www.visitmesa.com/blog/guide-to-merry-main-street/",
-   "date": "2026-11-27",
-   "note": "Free.",
-   "description": "Merry Main Street Kickoff & Tree Lighting at Downtown Mesa. Free.",
-   "id": "ph-merry-main-street-kickoff-tree-lighting",
-   "lat": 33.41512,
-   "lng": -111.83149
   },
   {
    "name": "Mesa Temple Christmas Lights",
@@ -314,20 +258,6 @@
    "lng": -112.04888
   },
   {
-   "name": "Queer Holiday Market",
-   "category": "Market",
-   "place": "Chateau Luxe, 1175 E Lone Cactus Dr, Phoenix",
-   "time": "10am–4pm",
-   "free": true,
-   "source": "https://www.equalitychamber.org/queer-holiday-market",
-   "date": "2026-11-22",
-   "note": "Free indoor market of LGBTQ+ and allied makers, food and nonprofits. 4th annual.",
-   "description": "The Greater Phoenix Equality Chamber of Commerce's free indoor Queer Holiday Market features LGBTQ+ and allied artists, makers, food vendors and community nonprofits at Chateau Luxe.",
-   "id": "ph-queer-holiday-market-2026-11-22",
-   "lat": 33.68055,
-   "lng": -112.05761
-  },
-  {
    "name": "Phoestivus Holiday Market",
    "category": "Market",
    "place": "Arizona Center, 455 N 3rd St, Phoenix",
@@ -345,20 +275,6 @@
    "id": "ph-phoestivus-holiday-market",
    "lat": 33.4525,
    "lng": -112.06897
-  },
-  {
-   "name": "Desert & Dusk Golden Hour Market",
-   "category": "Market",
-   "place": "Andaz Scottsdale Resort, 6114 N Scottsdale Rd",
-   "time": "4pm–7pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/desert-dusk-a-golden-hour-market-at-andaz-scottsdale-tickets-2003362682713",
-   "date": "2026-11-22",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "An outdoor artisan market with food and drink, wellness offerings, local art and live music.",
-   "id": "ph-desert-dusk-golden-hour-market",
-   "lat": 33.59881,
-   "lng": -111.92612
   },
   {
    "name": "Surprise Chanukah Festival",
@@ -481,36 +397,6 @@
    "lat": 33.4525,
    "lng": -112.06897,
    "id": "ph-outwatch-fest-2026"
-  },
-  {
-   "name": "Miata Mingle",
-   "category": "Festival",
-   "date": "2026-11-21",
-   "place": "Horne Mazda Tempe, 7777 S Test Dr, Tempe",
-   "time": "10am–1pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/miata-mingle-tickets-2002242880354",
-   "description": "Arizona's first Miata Mingle, a free meetup for Mazda Miata owners and fans hosted by Avants at Horne Mazda Tempe.",
-   "note": "Free; RSVP on Eventbrite.",
-   "id": "ph-miata-mingle",
-   "lat": 33.34695,
-   "lng": -111.9663
-  },
-  {
-   "name": "Goodguys Southwest Nationals",
-   "category": "Shows & Expos",
-   "place": "WestWorld of Scottsdale, 16601 N Pima Rd, Scottsdale",
-   "time": "8am–5pm (Sun 8am–3pm)",
-   "free": false,
-   "price": "$27 advance Fri/Sat, $20 Sun; $30/$22 at the gate",
-   "source": "https://good-guys.com/swn-26",
-   "date": "2026-11-20",
-   "end": "2026-11-22",
-   "note": "Big hot rod and classic car show; 29th annual.",
-   "description": "The 29th Goodguys Speedway Motors Southwest Nationals fills WestWorld of Scottsdale with thousands of hot rods, customs, classics and muscle cars, plus autocross racing, a swap meet, vendors and awards.",
-   "id": "ph-goodguys-southwest-nationals-2026",
-   "lat": 33.63385,
-   "lng": -111.87568
   },
   {
    "name": "Road to Riches Santa at City Hall Car Show & Holiday Market",
@@ -646,6 +532,61 @@
    "id": "ph-barrett-jackson-scottsdale-2027-2027-01-23",
    "lat": 33.63385,
    "lng": -111.87568
+  },
+  {
+   "name": "Chandler Multicultural Festival",
+   "category": "Festival",
+   "place": "Dr. A.J. Chandler Park, 178 E. Commonwealth Ave, Chandler",
+   "time": "11am–6pm",
+   "free": true,
+   "source": "https://www.chandleraz.gov/events/32nd-annual-chandler-multicultural-festival",
+   "date": "2027-01-16",
+   "description": "Chandler's 32nd annual free family festival honoring Dr. Martin Luther King Jr.'s legacy, with cultural performances, global food, crafts, face painting, bounce houses and local nonprofits.",
+   "id": "ph-chandler-multicultural-festival",
+   "lat": 33.30377,
+   "lng": -111.84145
+  },
+  {
+   "name": "Phoenix Ukulele Fun Festival (PUFF)",
+   "category": "Movies & Music",
+   "place": "Glendale Public Library, 5959 W. Brown St, Glendale",
+   "time": "11am–4pm",
+   "free": true,
+   "source": "https://www.phoenixukulelegroup.com/puff/",
+   "date": "2027-01-16",
+   "description": "A free ukulele gathering with mass play-alongs on big screens, local group showcases, beginner activities and a community jam. Bring your uke; all levels welcome.",
+   "id": "ph-phoenix-ukulele-fun-festival-puff",
+   "lat": 33.57817,
+   "lng": -112.14028
+  },
+  {
+   "name": "Doggie Street Festival Phoenix",
+   "category": "Festival",
+   "place": "Steele Indian School Park, Phoenix",
+   "time": "10am–3pm",
+   "free": true,
+   "source": "https://www.doggiestreetfestival.org/phoenix",
+   "date": "2027-01-30",
+   "description": "A free dog-friendly festival with rescue groups and adoptable pets, music, food, vet tips, pet vendors and auction prizes.",
+   "know": [
+    "Friendly dogs welcome."
+   ],
+   "id": "ph-doggie-street-festival-phoenix",
+   "lat": 33.49845,
+   "lng": -112.07034
+  },
+  {
+   "name": "Downtown Glendale Arts & Culture Fest",
+   "category": "Art & Craft",
+   "place": "Murphy Park, Downtown Glendale",
+   "time": "See source",
+   "free": true,
+   "source": "https://artstateaz.org/downtown-glendale-arts-culture-fest/",
+   "date": "2027-01-30",
+   "description": "A free Route-inspired arts festival in historic Downtown Glendale with live art, artisans, classic cars, music, food, a beer and wine garden and a kids zone.",
+   "id": "ph-downtown-glendale-arts-culture-fest",
+   "lat": 33.4481,
+   "lng": -112.12709
   }
  ],
  "center": [

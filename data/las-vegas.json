@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -22,19 +22,6 @@
    "id": "la-arts-district-first-friday",
    "lat": 36.15953,
    "lng": -115.15128
-  },
-  {
-   "name": "Her Story Through Art: Women in Poetry",
-   "category": "Art & Craft",
-   "place": "Las Vegas Civic Center Plaza",
-   "time": "5:30pm–6:30pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-11-20",
-   "description": "A free poetry event in the City of Las Vegas's Her Story Through Art series at the Civic Center Plaza.",
-   "id": "la-her-story-through-art-women-in-poetry",
-   "lat": 36.1673,
-   "lng": -115.1485
   },
   {
    "name": "Lunchtime Concert: Rita Lim Holiday Concert",
@@ -204,26 +191,6 @@
    "lng": -115.27803
   },
   {
-   "name": "Crossroads Las Vegas Gun Show",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Motor Speedway, 7000 Las Vegas Blvd N",
-   "time": "Sat 9am–5pm, Sun 9am–3pm",
-   "free": false,
-   "source": "https://www.thesafekeeper.com/blogs/news/las-vegas-gun-shows",
-   "date": "2026-11-21",
-   "end": "2026-11-22",
-   "price": "See source",
-   "note": "Dates listed as tentative; check crossroadsgunshows.com.",
-   "description": "Crossroads of the West's gun show at Las Vegas Motor Speedway.",
-   "know": [
-    "Dates are listed as tentative; confirm with Crossroads before going.",
-    "No loaded firearms or magazines allowed."
-   ],
-   "id": "la-crossroads-las-vegas-gun-show",
-   "lat": 36.1765,
-   "lng": -115.136
-  },
-  {
    "name": "Las Vegas Gun Show (MAC Shows)",
    "category": "Shows & Expos",
    "place": "Alexis Park Resort, 375 E Harmon Ave",
@@ -243,24 +210,6 @@
    "lng": -115.15617
   },
   {
-   "name": "Red Rock History Hike",
-   "category": "Outdoors & Nature",
-   "place": "Red Rock Canyon NCA (directions sent on registration)",
-   "time": "8:30am–10:30am",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/history-hike-2/",
-   "date": "2026-11-19",
-   "note": "Free 3-mile ranger hike, ages 12+. Registration required.",
-   "description": "A guided 3-mile BLM ranger hike with sweeping views of Red Rock Canyon, uncovering the hidden history of the area and Cottonwood Valley. The program does not start at the Visitor Center or Scenic Drive.",
-   "know": [
-    "Register at redrockcanyonlvprograms.timetap.com.",
-    "Ages 12+."
-   ],
-   "id": "la-red-rock-history-hike-2026-11-19",
-   "lat": 36.13557,
-   "lng": -115.42792
-  },
-  {
    "name": "Wilderness Hike: Limestone Arches",
    "category": "Outdoors & Nature",
    "place": "Rainbow Mountain Wilderness, Red Rock Canyon NCA",
@@ -276,25 +225,6 @@
    "id": "la-wilderness-hike-limestone-arches-2026-11-2",
    "lat": 36.07882,
    "lng": -115.51525
-  },
-  {
-   "name": "A Long Walk Through History",
-   "category": "Outdoors & Nature",
-   "place": "Spring Mountain Ranch State Park",
-   "time": "9am (gates 8am)",
-   "free": false,
-   "source": "https://parks.nv.gov/events/a-long-walk-through-history",
-   "price": "$10 NV vehicle",
-   "date": "2026-11-21",
-   "note": "Docent-led 5.5-mile hike; registration required.",
-   "description": "A docent-led morning hike on all three trails at Spring Mountain Ranch, with stops to share the ranch's history and a peek into the historic cabin (the 2nd-oldest building in Southern Nevada) and blacksmith shop. About 4 hours at a brisk pace for intermediate hikers.",
-   "know": [
-    "$10 NV vehicles / $15 non-resident; hike itself is free.",
-    "Trails cross water and mud."
-   ],
-   "id": "la-a-long-walk-through-history-2026-11-21",
-   "lat": 36.06959,
-   "lng": -115.45759
   },
   {
    "name": "Sketch Scribble Discover (Nature Journaling)",
@@ -313,35 +243,6 @@
    "id": "la-sketch-scribble-discover-nature-journaling",
    "lat": 36.06959,
    "lng": -115.45759
-  },
-  {
-   "name": "Gingerbread Craft Boutique",
-   "category": "Art & Craft",
-   "place": "Aliante Casino (Scottsdale Ballroom), 7300 N. Aliante Pkwy, North Las Vegas",
-   "time": "10am–5pm",
-   "free": true,
-   "source": "https://festivalnet.com/96995/Las-Vegas-Nevada/Festivals/Gingerbread-Craft-Boutique",
-   "date": "2026-11-22",
-   "note": "65+ crafters. Free admission and parking.",
-   "description": "An indoor craft show with 65+ creative artists, crafters and vendors selling original crafts, gifts and cottage foods. Admission and parking are free.",
-   "id": "la-gingerbread-craft-boutique-2026-11-22",
-   "lat": 36.29256,
-   "lng": -115.18014
-  },
-  {
-   "name": "Neon City Festival",
-   "category": "Festival",
-   "place": "Fremont Street Experience & Downtown Las Vegas Events Center",
-   "time": "See source",
-   "free": true,
-   "source": "https://lasvegassun.com/news/2026/aug/21/neon-city-festival-announces-star-studded-lineup-f/",
-   "date": "2026-11-20",
-   "end": "2026-11-22",
-   "note": "Free, all-ages downtown music and culinary festival.",
-   "description": "The free, all-ages Neon City Festival returns downtown for its third year across the Fremont Street Experience's three stages and the Downtown Las Vegas Events Center. Announced headliners include Fat Joe, Kaskade, Marshmello, Subtronics and The Fray.",
-   "id": "la-neon-city-festival-2026-11-20",
-   "lat": 36.17048,
-   "lng": -115.14353
   },
   {
    "name": "NFR Cowboy Christmas Gift Show",
@@ -554,65 +455,6 @@
    "lng": -115.15018
   },
   {
-   "name": "Wedding MBA 2026",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
-   "time": "Show hours vary",
-   "free": false,
-   "source": "https://www.weddingmba.com/",
-   "date": "2026-11-17",
-   "note": "INDUSTRY ONLY · convention for wedding professionals.",
-   "description": "Wedding MBA is a convention for wedding-industry pros (planners, photographers, venues, vendors) with speakers and exhibits. It's not a bridal show for couples.",
-   "know": [
-    "For wedding professionals, paid ticket.",
-    "Early-bird pricing ended late Oct."
-   ],
-   "id": "la-wedding-mba-2026",
-   "end": "2026-11-19",
-   "price": "Wedding pros · tickets ~$259–$459",
-   "convention": true,
-   "industry": true,
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "RE+ 2026",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
-   "time": "Show hours vary",
-   "free": false,
-   "source": "https://www.re-plus.com/",
-   "date": "2026-11-17",
-   "note": "INDUSTRY ONLY · clean energy trade show (solar, storage, EV).",
-   "description": "RE+ is North America's largest clean-energy industry event, covering solar, energy storage, EV charging and more. Registration is required for industry attendees.",
-   "know": [
-    "Trade only, registration required."
-   ],
-   "id": "la-re-plus-2026",
-   "end": "2026-11-19",
-   "price": "Industry only · registration required",
-   "convention": true,
-   "industry": true,
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "Sin City Anime 2026",
-   "category": "Shows & Expos",
-   "place": "The Orleans Hotel & Casino, 4500 W Tropicana Ave, Las Vegas",
-   "time": "Fri 12pm – Sun 9pm",
-   "free": false,
-   "source": "https://www.eventbrite.com/e/sin-city-anime-2026-anime-convention-las-vegas-nv-tickets-1986378286928",
-   "date": "2026-11-20",
-   "end": "2026-11-22",
-   "price": "$15–$108",
-   "note": "Tickets on Eventbrite.",
-   "description": "Las Vegas's locally run anime convention, now in its 6th year at The Orleans. Three days of cosplay, voice-actor and cosplay guests, an exhibitor hall of anime merch and art, performances and free-play video game arcades.",
-   "id": "la-sin-city-anime-2026-eb",
-   "lat": 36.10583,
-   "lng": -115.20225
-  },
-  {
    "name": "Nutcracker Night Market at Tivoli Village",
    "category": "Holiday",
    "place": "The Piazza, Tivoli Village, 440 S Rampart Blvd, Las Vegas",
@@ -634,49 +476,6 @@
    "id": "la-nutcracker-night-market-at-tivoli-village",
    "lat": 36.16746,
    "lng": -115.28733
-  },
-  {
-   "name": "Holiday Shopping Boutique at Suncoast",
-   "category": "Market",
-   "place": "Suncoast Hotel & Casino, 9090 Alta Dr",
-   "time": "10am–5pm",
-   "free": true,
-   "source": "https://vegaseventsandmore.com/upcoming_events.php",
-   "date": "2026-11-21",
-   "end": "2026-11-22",
-   "note": "Holiday vendors.",
-   "description": "Holiday Shopping Boutique at Suncoast at Suncoast Hotel & Casino, 9090 Alta Dr. Holiday vendors.",
-   "id": "la-holiday-shopping-boutique-at-suncoast",
-   "lat": 36.16914,
-   "lng": -115.29097
-  },
-  {
-   "name": "Tivoli Village Tree Lighting & Nutcracker Night Market",
-   "category": "Holiday",
-   "place": "Tivoli Village, 440 S Rampart Blvd",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/tivoli-village-annual-tree-lighting-and-nutcracker-night-market-tickets-2002748934977",
-   "date": "2026-11-25",
-   "note": "Free with RSVP.",
-   "description": "Tivoli Village Tree Lighting & Nutcracker Night Market at Tivoli Village, 440 S Rampart Blvd. Free with RSVP.",
-   "id": "la-tivoli-village-tree-lighting-nutcracker",
-   "lat": 36.16746,
-   "lng": -115.28733
-  },
-  {
-   "name": "Fabulous Made in NV Holiday Market",
-   "category": "Market",
-   "place": "Palace Station, 2411 W Sahara Ave",
-   "time": "10am–6pm",
-   "free": true,
-   "source": "https://www.eventeny.com/events/fabulous-made-in-nv-holiday-market-32785/",
-   "date": "2026-11-28",
-   "note": "Free.",
-   "description": "Fabulous Made in NV Holiday Market at Palace Station, 2411 W Sahara Ave. Free.",
-   "id": "la-fabulous-made-in-nv-holiday-market",
-   "lat": 36.14242,
-   "lng": -115.17492
   },
   {
    "name": "The Winter Trail Holiday Market",
@@ -799,9 +598,6 @@
    "source": "https://summerlin.com/celebrate-the-holidays-at-downtown-summerlin/",
    "rule": {
     "dates": [
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-28",
      "2026-12-04",
      "2026-12-05",
      "2026-12-11",
@@ -825,7 +621,6 @@
    "source": "https://summerlin.com/event/the-nutcracker-at-rock-rink/",
    "rule": {
     "dates": [
-     "2026-11-22",
      "2026-12-06",
      "2026-12-20"
     ]
@@ -852,35 +647,6 @@
    "id": "la-mesquite-parade-of-lights",
    "lat": 36.8053,
    "lng": -114.067
-  },
-  {
-   "name": "BBQ Jackpot",
-   "category": "Festival",
-   "place": "Silverton Casino / Bass Pro Shops, 3333 Blue Diamond Rd",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://bbqjackpot.com/",
-   "date": "2026-11-21",
-   "note": "Free admission; free BBQ samples while supplies last.",
-   "description": "The biggest BBQ competition in the West: 100+ KCBS teams, including world champions, compete for $20,000, plus a Live Fire Cooking Association open-fire contest. Free samples at the BBQ Pit Stop and pitmaster demos.",
-   "id": "la-bbq-jackpot-2026-11-21",
-   "lat": 36.0396,
-   "lng": -115.1845
-  },
-  {
-   "name": "Reclaim Night Market",
-   "category": "Market",
-   "place": "Chinatown Plaza, 4205 Spring Mountain Rd",
-   "time": "5pm–10pm",
-   "free": false,
-   "source": "https://lvchinatownplaza.com/events/",
-   "price": "Price not listed",
-   "date": "2026-11-20",
-   "note": "Admission price not listed.",
-   "description": "A night market at Chinatown Plaza bringing together local curators, streetwear brands, designers and fashion-forward creators alongside Chinatown's restaurants.",
-   "id": "la-reclaim-night-market-2026-11-20",
-   "lat": 36.1263,
-   "lng": -115.1963
   },
   {
    "name": "Reclaim Night Market",
@@ -911,23 +677,6 @@
    "id": "la-reclaim-night-market-2027-01-15",
    "lat": 36.1263,
    "lng": -115.1963
-  },
-  {
-   "name": "Clark County Turkey Trot 5K Fun Run",
-   "category": "Outdoors & Nature",
-   "place": "Von Tobel Park / Melvin Ennis Rec Center, 3720 E Carey Ave",
-   "time": "9am–12pm",
-   "free": true,
-   "source": "https://events.yodel.today/downtownlasvegas-nv/event/Clark-County-Parks---Recreation/Turkey-Trot/6aed6f9033b49dd0a30c4fce",
-   "date": "2026-11-21",
-   "note": "Free, all ages. Registration required: (702) 455-1291.",
-   "description": "The 4th annual Turkey Trot 5K Fun Run hosted by Melvin Ennis Recreation Center, with complimentary drinks, snacks and raffles after the finish while supplies last.",
-   "know": [
-    "Registration is required for all participants: call (702) 455-1291."
-   ],
-   "id": "la-clark-county-turkey-trot-5k-fun-run-2026-11-21",
-   "lat": 36.20328,
-   "lng": -115.09857
   },
   {
    "name": "Downtown Christmas Expo",
@@ -1051,7 +800,9 @@
    "know": [
     "Pahrump is about an hour's drive west of Las Vegas."
    ],
-   "id": "la-hometown-holidays-craft-show-pahrump-2026-12-04"
+   "id": "la-hometown-holidays-craft-show-pahrump-2026-12-04",
+   "lat": 36.21995,
+   "lng": -115.99545
   },
   {
    "name": "Small Business Weekend at Fergusons Downtown",
@@ -1093,24 +844,6 @@
    "id": "la-winter-palms-market",
    "lat": 36.18874,
    "lng": -115.28749
-  },
-  {
-   "name": "Oasis Ice Rink Tree Lighting & Drone Show",
-   "category": "Holiday",
-   "place": "Fontainebleau Las Vegas, 2777 S Las Vegas Blvd",
-   "time": "5pm–10pm",
-   "free": true,
-   "source": "https://www.fox5vegas.com/2026/11/04/oasis-ice-rink-kicks-off-holiday-season-with-tree-lighting-featuring-jack-eichel-swaggy-p/",
-   "date": "2026-11-18",
-   "note": "Opening night: free admission, skate rental and hot chocolate.",
-   "description": "Fontainebleau's third annual tree lighting opens the Oasis Ice Rink with a drone show, Golden Knights emcee Mark Shunock, Jack Eichel and Swaggy P. Opening-night festivities include complimentary skate rental, admission and hot chocolate.",
-   "know": [
-    "After opening night, rink entry is free but skating starts at $15 for Nevada locals ($30 standard).",
-    "Free self-parking for Nevada residents."
-   ],
-   "id": "la-oasis-ice-rink-tree-lighting-drone-show",
-   "lat": 36.13742,
-   "lng": -115.15923
   },
   {
    "name": "The Nutcracker on Ice at Oasis Ice Rink",
@@ -1277,34 +1010,6 @@
    "lng": -115.21211
   },
   {
-   "name": "Kid Market at Rainbow Library",
-   "category": "Market",
-   "place": "Rainbow Library, 3150 N Buffalo Dr",
-   "time": "12:30pm–4pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16687379",
-   "date": "2026-11-21",
-   "note": "Shop from young local entrepreneurs; storytime too.",
-   "description": "The library's first Kid Market, where you can support local kid entrepreneurs. Come for a storytime and stay to shop.",
-   "id": "la-kid-market-at-rainbow-library",
-   "lat": 36.21694,
-   "lng": -115.26037
-  },
-  {
-   "name": "Whitney Library Fall Book Sale",
-   "category": "Market",
-   "place": "Whitney Library, 5175 E Tropicana Ave",
-   "time": "During library hours",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17512089",
-   "date": "2026-11-19",
-   "note": "Prices start at 25 cents.",
-   "description": "Gently used books, CDs and DVDs from 25 cents, with proceeds funding Library District programs.",
-   "id": "la-whitney-library-fall-book-sale",
-   "lat": 36.0998,
-   "lng": -115.06035
-  },
-  {
    "name": "UNLV Chamber Orchestra in Concert",
    "category": "Movies & Music",
    "place": "Clark County Library, 1401 E Flamingo Rd",
@@ -1416,8 +1121,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-11-27",
-     "2026-11-28",
      "2026-11-29",
      "2026-12-03",
      "2026-12-04",
@@ -1493,7 +1196,9 @@
     "No Scenic Drive timed-entry reservation needed for registered hikers."
    ],
    "description": "A free BLM ranger-led hike exploring the human history of Red Rock Canyon.",
-   "id": "la-history-hike-at-red-rock-canyon-december"
+   "id": "la-history-hike-at-red-rock-canyon-december",
+   "lat": 36.13557,
+   "lng": -115.42792
   },
   {
    "name": "First Creek Hike at Red Rock Canyon",
@@ -1508,7 +1213,9 @@
     "No Scenic Drive timed-entry reservation needed for registered hikers."
    ],
    "description": "A free BLM ranger-guided hike on the First Creek trail at Red Rock Canyon.",
-   "id": "la-first-creek-hike-at-red-rock-canyon"
+   "id": "la-first-creek-hike-at-red-rock-canyon",
+   "lat": 36.08118,
+   "lng": -115.4479
   },
   {
    "name": "Kaibab Sea Guided Hike at Red Rock Canyon",
@@ -1523,7 +1230,9 @@
     "No Scenic Drive timed-entry reservation needed for registered hikers."
    ],
    "description": "A free BLM ranger-guided hike looking at the fossil-bearing Kaibab limestone left by an ancient sea at Red Rock Canyon.",
-   "id": "la-kaibab-sea-guided-hike-at-red-rock-canyo"
+   "id": "la-kaibab-sea-guided-hike-at-red-rock-canyo",
+   "lat": 36.13557,
+   "lng": -115.42792
   },
   {
    "name": "Kraft Mountain Loop Hike at Red Rock Canyon",
@@ -1538,77 +1247,9 @@
     "No Scenic Drive timed-entry reservation needed for registered hikers."
    ],
    "description": "A free BLM ranger-guided loop hike around Kraft Mountain at Red Rock Canyon.",
-   "id": "la-kraft-mountain-loop-hike-at-red-rock-can"
-  },
-  {
-   "name": "Food Truck Thursday on Goodman Way",
-   "category": "Festival",
-   "place": "Goodman Way between City Hall and Las Vegas Civic Center, 525 S Main St",
-   "time": "11am–1pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/Residents/Events/Details?id=food-truck-thursday-nov-19-2026",
-   "date": "2026-11-19",
-   "note": "Free to attend; food sold by each truck.",
-   "description": "The City of Las Vegas lines up food trucks on Goodman Way for a downtown lunch. Trucks listed for this date include Mr. Big Stuff, The Argentinian Trailer, Menu 2, Flip N Grill, Cactus Jacks and Outlaw Grill.",
-   "know": [
-    "Truck lineup is subject to change."
-   ],
-   "id": "la-food-truck-thursday-on-goodman-way",
-   "lat": 36.16666,
-   "lng": -115.14952
-  },
-  {
-   "name": "Wetlands Park Feeder Watch",
-   "category": "Outdoors & Nature",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "10am–11:30am",
-   "free": true,
-   "source": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:1237014f-1345-4f33-a6d8-af6fb52ca1f9/original/as/programs_2026_nov.pdf",
-   "rule": {
-    "dates": [
-     "2026-11-21",
-     "2026-11-22"
-    ]
-   },
-   "note": "Free, walk-in, all ages.",
-   "description": "Count winter birds for science from the Nature Center Exhibit Gallery alongside volunteer birders, and learn to identify common winter birds.",
-   "id": "la-wetlands-park-feeder-watch",
-   "lat": 36.10028,
-   "lng": -115.02224
-  },
-  {
-   "name": "Wetlands Park Women's Walk",
-   "category": "Outdoors & Nature",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "9am–11am",
-   "free": false,
-   "price": "$5",
-   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
-   "date": "2026-11-22",
-   "note": "$5; advance registration required.",
-   "description": "A naturalist-led walk through Wetlands Park focused on ethnobotany and traditional uses of Mojave Desert plants, in a welcoming setting for women.",
-   "id": "la-wetlands-park-women-s-walk",
-   "lat": 36.10028,
-   "lng": -115.02224
-  },
-  {
-   "name": "Wetlands Park Family Day & Holiday Lane",
-   "category": "Holiday",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "11am–1pm",
-   "free": true,
-   "source": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:1237014f-1345-4f33-a6d8-af6fb52ca1f9/original/as/programs_2026_nov.pdf",
-   "rule": {
-    "dates": [
-     "2026-11-27",
-     "2026-11-28"
-    ]
-   },
-   "note": "Free, self-guided, all ages.",
-   "description": "Visit Wetlands Park over the Thanksgiving weekend to see the new Holiday Lane story walk, make a craft inspired by the story and take a Merry Mini photo.",
-   "id": "la-wetlands-park-family-day-holiday-lane",
-   "lat": 36.10028,
-   "lng": -115.02224
+   "id": "la-kraft-mountain-loop-hike-at-red-rock-can",
+   "lat": 36.13557,
+   "lng": -115.42792
   },
   {
    "name": "Holiday Lane Story Walk at Wetlands Park",
@@ -1624,20 +1265,6 @@
    "id": "la-holiday-lane-story-walk-at-wetlands-park",
    "lat": 36.10028,
    "lng": -115.02224
-  },
-  {
-   "name": "Market in the Alley at The Arts District",
-   "category": "Market",
-   "place": "1326 S Main St",
-   "time": "12pm–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/market-in-the-alley-at-the-arts-district-tickets-1982841019867",
-   "date": "2026-11-28",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "A Small Business Saturday market in the walkable Arts District, surrounded by murals, boutiques, restaurants and bars.",
-   "id": "la-market-in-the-alley-at-the-arts-district",
-   "lat": 36.15571,
-   "lng": -115.15388
   },
   {
    "name": "Wetlands Park Nature Journaling Walk",
@@ -2035,23 +1662,6 @@
    "lng": -115.27803
   },
   {
-   "name": "Wheels of Hope Toy Drive Car Show",
-   "category": "Festival",
-   "date": "2026-11-28",
-   "place": "Thomas & Mack Center, 4505 S Maryland Pkwy",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://vegasvalleymustangs.org/event/wheels-of-hope-toy-drive-car-show-club-event/",
-   "description": "The 3rd annual toy drive car show benefiting Candlelighters Childhood Cancer Foundation of Nevada. All builds welcome, with music, food, 50/50 raffles and awards picked by the kids.",
-   "note": "Show cars enter with a new unwrapped toy ($20+); cars roll in 8–10am.",
-   "know": [
-    "First 100 attendees get free UNLV basketball tickets."
-   ],
-   "lat": 36.10594,
-   "lng": -115.14292,
-   "id": "la-wheels-of-hope-toy-drive-car-show"
-  },
-  {
    "name": "ARMOR Las Vegas Gun Show",
    "category": "Shows & Expos",
    "date": "2027-01-16",
@@ -2173,20 +1783,6 @@
    "lng": -115.20604
   },
   {
-   "name": "Spectrum Holiday Lights Lighting",
-   "category": "Holiday",
-   "place": "Spectrum parking lot (northeast corner), 1700 Vegas Dr",
-   "time": "4:30pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-11-18",
-   "note": "Free cookies and hot chocolate while supplies last.",
-   "description": "Ward 5 Councilwoman Shondra Summers-Armstrong and Spectrum turn on holiday lights and decorations; The Cookie Bar food truck serves free cookies and cocoa.",
-   "id": "la-spectrum-holiday-lights-lighting-2026-11-18",
-   "lat": 36.18924,
-   "lng": -115.16296
-  },
-  {
    "name": "City of Las Vegas Holiday Tree Lighting",
    "category": "Holiday",
    "place": "Las Vegas Civic Center Plaza, 525 S Main St",
@@ -2247,24 +1843,6 @@
    "id": "la-reindeer-winterfest-2026-12-21",
    "lat": 36.25801,
    "lng": -115.26983
-  },
-  {
-   "name": "Turkey & Food Distribution Event",
-   "category": "Holiday",
-   "place": "East Las Vegas Community Center, 250 N Eastern Ave",
-   "time": "9am–12pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-11-21",
-   "note": "Free drive-through giveaway while supplies last.",
-   "description": "The fifth annual Thanksgiving turkey and food drive-through giveaway hosted by Mayor Pro Tem Olivia Diaz and the Clark County Law Foundation.",
-   "know": [
-    "One distribution per vehicle or household.",
-    "Ends at noon or when supplies run out."
-   ],
-   "id": "la-turkey-food-distribution-event-2026-11-21",
-   "lat": 36.16594,
-   "lng": -115.11569
   },
   {
    "name": "Christmas Classic Car Show & Toy Drive",
@@ -2368,34 +1946,6 @@
    "lng": -115.16572
   },
   {
-   "name": "Chuck Minker Classic Car Show",
-   "category": "Shows & Expos",
-   "place": "Chuck Minker Sports Complex, 275 N Mojave Rd",
-   "time": "9am–12:30pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-11-21",
-   "note": "Free. Show cars must pre-register by Nov 20.",
-   "description": "The third annual City of Las Vegas classic car show with free refreshments.",
-   "id": "la-chuck-minker-classic-car-show-2026-11-21",
-   "lat": 36.16578,
-   "lng": -115.10562
-  },
-  {
-   "name": "Gobble Turkey Shoot (Kids)",
-   "category": "Family",
-   "place": "Chuck Minker Sports Complex, 275 N Mojave Rd",
-   "time": "4pm–5pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-11-24",
-   "note": "Free, ages 5–17. Turkeys awarded by age group.",
-   "description": "Kids enter the Minker Turkey Shoot for a chance to win a turkey, with winners in each age group.",
-   "id": "la-gobble-turkey-shoot-kids-2026-11-24",
-   "lat": 36.16578,
-   "lng": -115.10562
-  },
-  {
    "name": "Winter Wonderland Skate Night",
    "category": "Family",
    "place": "Veterans Memorial Community Center, 101 N Pavilion Center Dr",
@@ -2458,6 +2008,362 @@
    "id": "la-enchant-christmas-at-las-vegas-ballpa-2026-11-20",
    "lat": 36.1527,
    "lng": -115.32949
+  },
+  {
+   "name": "Community Tree Lighting on Missouri Avenue",
+   "category": "Holiday",
+   "place": "Whitney Recreation Center area, E. Missouri Ave",
+   "time": "6pm–9pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/annual-community-tree-lighting-on-missouri-avenue-2026/",
+   "date": "2026-11-30",
+   "description": "An annual neighborhood tree lighting hosted by Clark County's Whitney Recreation Center and Commissioner Jim Gibson, with Christmas carols, decorations and hot chocolate.",
+   "id": "la-community-tree-lighting-on-missouri-aven",
+   "lat": 36.09569,
+   "lng": -115.04784
+  },
+  {
+   "name": "Flick N Float at Hollywood Aquatic Center",
+   "category": "Movies & Music",
+   "place": "Hollywood Aquatic Center, 1550 S. Hollywood Blvd",
+   "time": "5pm–8pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/flick-float-at-hollywood-aquatic-center/2026-11-20/",
+   "rule": {
+    "dates": [
+     "2026-12-18"
+    ]
+   },
+   "note": "Free Friday movie nights in the heated indoor pool.",
+   "description": "Clark County's Flick N Float movie series lets families swim, float and do crafts while a family-friendly movie plays on the big screen in a heated indoor pool. Life jackets and tubes are provided.",
+   "id": "la-flick-n-float-at-hollywood-aquatic-cente",
+   "lat": 36.15465,
+   "lng": -115.02486
+  },
+  {
+   "name": "Fresh52 Market – Mountain Crest Park",
+   "category": "Market",
+   "place": "Mountain Crest Park, 4701 N. Durango Dr",
+   "time": "4pm–8pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/farmers-market-at-mountain-crest-park/2026-11-27/",
+   "rule": {
+    "dow": [
+     5
+    ],
+    "nth": [
+     2,
+     4
+    ]
+   },
+   "note": "2nd & 4th Fridays.",
+   "description": "A Fresh52 farmers and artisan market with farm-fresh produce, cottage foods, baked goods, food trucks and handmade finds from 25+ local vendors.",
+   "know": [
+    "Holiday dates (like Dec 25) may be cancelled; check fresh52.com before going."
+   ],
+   "id": "la-fresh52-market-mountain-crest-park",
+   "lat": 36.17981,
+   "lng": -115.27823
+  },
+  {
+   "name": "Fresh52 Market – Southern Highlands",
+   "category": "Market",
+   "place": "Southern Highlands, 11411 Southern Highlands Pkwy",
+   "time": "9am–2pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/farmers-market-at-southern-highlands/2026-11-28/",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "nth": [
+     2,
+     4
+    ]
+   },
+   "note": "2nd & 4th Saturdays.",
+   "description": "A Fresh52 farmers and artisan market in Southern Highlands with produce, cottage foods, baked goods and local makers.",
+   "know": [
+    "Holiday dates may change; check fresh52.com before going."
+   ],
+   "id": "la-fresh52-market-southern-highlands",
+   "lat": 35.99814,
+   "lng": -115.20531
+  },
+  {
+   "name": "Gingerbread House Party (Kids Night Out)",
+   "category": "Family",
+   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
+   "time": "5pm–9pm",
+   "free": false,
+   "price": "$20",
+   "source": "https://familyfun.vegas/event/gingerbread-house-party/",
+   "date": "2026-12-04",
+   "description": "A Silverado Shenanigans Kids Night Out for ages 5–12 with gingerbread house crafts, dinner and a holiday movie while parents get a night off.",
+   "know": [
+    "Ages 5–12; registration with Clark County Parks & Rec."
+   ],
+   "id": "la-gingerbread-house-party-kids-night-out",
+   "lat": 36.05532,
+   "lng": -115.16336
+  },
+  {
+   "name": "Teen Night Out at Bob Price Recreation Center",
+   "category": "Family",
+   "place": "Bob Price Recreation Center, 2050 Bonnie Ln",
+   "time": "6pm–9pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/teen-night-out-at-bob-price-recreation-center/",
+   "date": "2026-12-04",
+   "description": "A free Clark County Parks & Rec evening for teens 13–17 with games, sports, crafts and food.",
+   "id": "la-teen-night-out-at-bob-price-recreation-c",
+   "lat": 36.19688,
+   "lng": -115.0461
+  },
+  {
+   "name": "Las Vegas Great Santa Run",
+   "category": "Holiday",
+   "place": "Opportunity Village Magical Forest, 6300 W. Oakey Blvd",
+   "time": "2:30pm–5:30pm",
+   "free": false,
+   "price": "From $32.50",
+   "source": "https://runsignup.com/Race/NV/LasVegas/LVSantaRun",
+   "date": "2026-12-05",
+   "description": "Opportunity Village's annual 5K and 1-mile walk in Santa suits at the Magical Forest. Stroller, wheelchair, walker and pet friendly; proceeds support Opportunity Village.",
+   "know": [
+    "Register at LVSantaRun.com."
+   ],
+   "id": "la-las-vegas-great-santa-run",
+   "lat": 36.15226,
+   "lng": -115.23199
+  },
+  {
+   "name": "Jingle Bell Run Las Vegas",
+   "category": "Outdoors & Nature",
+   "place": "Kellogg Zaher Sports Complex, 7901 W. Washington Ave",
+   "time": "See source",
+   "free": false,
+   "price": "See source",
+   "source": "https://events.arthritis.org/jbrlasvegas",
+   "date": "2026-12-06",
+   "description": "The Arthritis Foundation's festive holiday fun run and walk, raising money for arthritis research and support.",
+   "id": "la-jingle-bell-run-las-vegas",
+   "lat": 36.1799,
+   "lng": -115.26917
+  },
+  {
+   "name": "The Christmas Experience at Liberty Baptist",
+   "category": "Holiday",
+   "place": "Liberty Baptist Church, 6501 W. Lake Mead Blvd",
+   "time": "4:30pm–8pm",
+   "free": true,
+   "source": "https://familyfun.vegas/event/the-christmas-experience/",
+   "date": "2026-12-06",
+   "description": "A free family Christmas celebration hosted by Liberty Baptist Church with the Las Vegas Metropolitan Police Department, with holiday activities for all ages.",
+   "id": "la-the-christmas-experience-at-liberty-bapt",
+   "lat": 36.19582,
+   "lng": -115.23598
+  },
+  {
+   "name": "Winter Kids Night Out at Bob Price Recreation Center",
+   "category": "Family",
+   "place": "Bob Price Recreation Center, 2050 Bonnie Ln",
+   "time": "6pm–9pm",
+   "free": false,
+   "price": "$10",
+   "source": "https://familyfun.vegas/event/winter-kids-night-out-at-bob-price-recreation-center/",
+   "date": "2026-12-18",
+   "description": "A holiday-themed Kids Night Out for ages 6–12 with games, crafts, food and a movie.",
+   "id": "la-winter-kids-night-out-at-bob-price-recre",
+   "lat": 36.19688,
+   "lng": -115.0461
+  },
+  {
+   "name": "Teen Late Nights: Holiday Pajama Party",
+   "category": "Family",
+   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
+   "time": "7:30pm–10:30pm",
+   "free": false,
+   "price": "$10",
+   "source": "https://familyfun.vegas/event/teen-late-nights-holiday-pajama-party/",
+   "date": "2026-12-18",
+   "description": "A Christmas-pajama party for teens 12–16 with games, sweet treats and holiday fun.",
+   "id": "la-teen-late-nights-holiday-pajama-party",
+   "lat": 36.05532,
+   "lng": -115.16336
+  },
+  {
+   "name": "Mingle With Kris Kringle",
+   "category": "Holiday",
+   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
+   "time": "Morning (see source)",
+   "free": true,
+   "source": "https://familyfun.vegas/event/mingle-with-kris-kringle/",
+   "date": "2026-12-19",
+   "description": "A Clark County Parks & Rec pajama breakfast with Santa, holiday crafts and sweet treats for families.",
+   "id": "la-mingle-with-kris-kringle",
+   "lat": 36.05532,
+   "lng": -115.16336
+  },
+  {
+   "name": "Ready, Set, Glow! Kids Night Out",
+   "category": "Family",
+   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
+   "time": "5pm–9pm",
+   "free": false,
+   "price": "$20",
+   "source": "https://familyfun.vegas/event/ready-set-glow-kids-night-out-at-silverado-ranch-community-center/",
+   "date": "2027-01-08",
+   "description": "A glow-themed Kids Night Out for ages 5–12 with activities, dinner and a movie.",
+   "id": "la-ready-set-glow-kids-night-out",
+   "lat": 36.05532,
+   "lng": -115.16336
+  },
+  {
+   "name": "A Holly Jolly Caroling Performance (Clark County Library)",
+   "category": "Holiday",
+   "place": "Clark County Library, 1401 E. Flamingo Rd",
+   "time": "1pm–2pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/16271528",
+   "date": "2026-12-08",
+   "description": "Free festive Christmas carols by Vegas Voices, a local a cappella group.",
+   "id": "la-a-holly-jolly-caroling-performance-clark",
+   "lat": 36.11474,
+   "lng": -115.13434
+  },
+  {
+   "name": "A Holly Jolly Caroling Performance (East Las Vegas Library)",
+   "category": "Holiday",
+   "place": "East Las Vegas Library, 2851 E. Bonanza Rd",
+   "time": "3pm–4pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/16338895",
+   "date": "2026-12-12",
+   "description": "Free festive Christmas carols by Vegas Voices, a local a cappella group.",
+   "id": "la-a-holly-jolly-caroling-performance-east",
+   "lat": 36.17371,
+   "lng": -115.11159
+  },
+  {
+   "name": "A Holly Jolly Caroling Performance (West Charleston Library)",
+   "category": "Holiday",
+   "place": "West Charleston Library, 6301 W. Charleston Blvd",
+   "time": "3pm–4pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/16267497",
+   "date": "2026-12-13",
+   "description": "Free festive Christmas carols by Vegas Voices, a local a cappella group.",
+   "id": "la-a-holly-jolly-caroling-performance-west",
+   "lat": 36.15824,
+   "lng": -115.2311
+  },
+  {
+   "name": "UNLV Jazz Ensemble Concert at Clark County Library",
+   "category": "Movies & Music",
+   "place": "Clark County Library, 1401 E. Flamingo Rd",
+   "time": "7pm–8pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/16878208",
+   "date": "2027-01-13",
+   "description": "A free library concert by groups from UNLV's Division of Jazz and Commercial Music.",
+   "id": "la-unlv-jazz-ensemble-concert-at-clark-coun",
+   "lat": 36.11474,
+   "lng": -115.13434
+  },
+  {
+   "name": "Postcards from Christmas at Bellagio Conservatory",
+   "category": "Holiday",
+   "place": "Bellagio Conservatory & Botanical Gardens, 3600 Las Vegas Blvd S",
+   "time": "Open daily",
+   "free": true,
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-11-20",
+   "end": "2027-01-02",
+   "description": "Bellagio's free holiday botanical display with four nostalgic scenes: a holiday train through lit evergreens, an ornament-covered tree, a fireside family gathering and a giant toy-soldier teddy bear among poinsettias.",
+   "id": "la-postcards-from-christmas-at-bellagio-con",
+   "lat": 36.11232,
+   "lng": -115.17872
+  },
+  {
+   "name": "The Rock Rink at Downtown Summerlin",
+   "category": "Holiday",
+   "place": "Downtown Summerlin, 1980 Festival Plaza Dr",
+   "time": "See source",
+   "free": false,
+   "price": "See source",
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-11-20",
+   "end": "2027-01-18",
+   "description": "Outdoor holiday ice skating at Downtown Summerlin with a full calendar of programming, including Heroes Nights on Tuesdays with first-responder discounts.",
+   "id": "la-the-rock-rink-at-downtown-summerlin",
+   "lat": 36.15029,
+   "lng": -115.3332
+  },
+  {
+   "name": "Santa Chalet at Downtown Summerlin",
+   "category": "Holiday",
+   "place": "Macy's Promenade, Downtown Summerlin",
+   "time": "Open daily",
+   "free": false,
+   "price": "See source",
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-11-20",
+   "end": "2026-12-24",
+   "description": "Visit Santa at his chalet in Macy's Promenade at Downtown Summerlin, open daily through Christmas Eve.",
+   "id": "la-santa-chalet-at-downtown-summerlin",
+   "lat": 36.14894,
+   "lng": -115.33457
+  },
+  {
+   "name": "A December to Remember at the Natural History Museum",
+   "category": "Art & Craft",
+   "place": "Las Vegas Natural History Museum, 900 Las Vegas Blvd N",
+   "time": "9am–4pm daily",
+   "free": false,
+   "price": "$14 adults, $7 kids 3–11",
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-12-01",
+   "end": "2027-01-10",
+   "description": "The museum's annual holiday exhibition of work by local artists. A Dec 12 showcase adds interactive workshops and family activities; included with museum admission.",
+   "know": [
+    "Nevada resident discounts with ID."
+   ],
+   "id": "la-a-december-to-remember-at-the-natural-hi",
+   "lat": 36.1799,
+   "lng": -115.13382
+  },
+  {
+   "name": "Santa in the Shipwreck at Shark Reef",
+   "category": "Holiday",
+   "place": "Shark Reef Aquarium at Mandalay Bay, 3950 Las Vegas Blvd S",
+   "time": "10am–4pm; Santa dives at 4pm",
+   "free": false,
+   "price": "From $29 adults",
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-12-19",
+   "end": "2026-12-24",
+   "description": "Shark Reef's holiday event with decorated tunnels, Santa photos for kids 12 and under with paid admission, and Santa in scuba gear diving into the shipwreck exhibit with sharks and sea turtles at 4pm.",
+   "know": [
+    "Advance reservations recommended."
+   ],
+   "id": "la-santa-in-the-shipwreck-at-shark-reef",
+   "lat": 36.09225,
+   "lng": -115.17582
+  },
+  {
+   "name": "The Giving Machine at Downtown Summerlin",
+   "category": "Holiday",
+   "place": "Downtown Summerlin, 1980 Festival Plaza Dr",
+   "time": "Mall hours",
+   "free": true,
+   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
+   "date": "2026-11-20",
+   "end": "2027-01-03",
+   "description": "A giant charitable vending machine where shoppers buy donations for local nonprofits instead of products.",
+   "id": "la-the-giving-machine-at-downtown-summerlin",
+   "lat": 36.15029,
+   "lng": -115.3332
   }
  ],
  "center": [

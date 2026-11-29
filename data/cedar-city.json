@@ -1,41 +1,7 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
-  {
-   "name": "Festival City Farmers Market",
-   "category": "Market",
-   "place": "100 W Center St",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.duckcreekvillageinn.com/southern-utah-events",
-   "rule": {
-    "dow": [
-     6
-    ],
-    "from": "2026-11-04",
-    "until": "2026-11-21"
-   },
-   "note": "Saturday market downtown; becomes the Christmas Market from Nov 28.",
-   "description": "Downtown Cedar City's Saturday market. It becomes the Festival City Christmas Market from Nov 28.",
-   "id": "ce-festival-city-farmers-market",
-   "lat": 37.67701,
-   "lng": -113.07993
-  },
-  {
-   "name": "Downtown Holiday Lighting Ceremony",
-   "category": "Holiday",
-   "place": "Historic Downtown Cedar City",
-   "time": "12pm–9pm",
-   "free": true,
-   "source": "https://visitcedarcity.com/america250/",
-   "date": "2026-11-28",
-   "note": "Lighting and fireworks at 6pm. Free.",
-   "description": "Cedar City's holiday celebration in the historic downtown, with the lighting and fireworks at 6pm. Free admission.",
-   "id": "ce-downtown-holiday-lighting-ceremony",
-   "lat": 37.67612,
-   "lng": -113.06856
-  },
   {
    "name": "Festival City Christmas Market",
    "category": "Holiday",
@@ -116,23 +82,6 @@
    "lng": -113.06193
   },
   {
-   "name": "Bryce Canyon Full Moon Hike",
-   "category": "Outdoors & Nature",
-   "place": "Bryce Canyon National Park (meeting spot varies)",
-   "time": "4:30pm–5:30pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=CE97891F-07C5-4E45-4D596B95E565EC91",
-   "date": "2026-11-24",
-   "note": "Free ranger hike; reserve on Recreation.gov (released 14 and 5 days ahead).",
-   "description": "A ranger's-choice full moon hike at sunset that may stay on the rim or descend steep, rocky trails into the canyon. Reservations open on Recreation.gov in two phases, 14 and 5 days in advance.",
-   "know": [
-    "Park entrance fee applies."
-   ],
-   "id": "ce-bryce-canyon-full-moon-hike-2026-11-24",
-   "lat": 37.57079,
-   "lng": -112.18559
-  },
-  {
    "name": "Bryce Canyon Full Moon Hike (December)",
    "category": "Outdoors & Nature",
    "place": "Bryce Canyon National Park (meeting spot varies)",
@@ -148,34 +97,6 @@
    "id": "ce-bryce-canyon-full-moon-hike-december-2026-",
    "lat": 37.57079,
    "lng": -112.18559
-  },
-  {
-   "name": "Talon Craft Fair",
-   "category": "Market",
-   "place": "Canyon View High School, Cedar City",
-   "time": "See site",
-   "free": false,
-   "source": "https://435locals.com/event/talon-craft-fair/",
-   "price": "$2",
-   "date": "2026-11-20",
-   "end": "2026-11-21",
-   "note": "$2.",
-   "description": "Talon Craft Fair at Canyon View High School, Cedar City. $2.",
-   "id": "ce-talon-craft-fair",
-   "lat": 37.71431,
-   "lng": -113.06368
-  },
-  {
-   "name": "parkrun Turkey Trot 5K",
-   "category": "Outdoors & Nature",
-   "place": "Cedar City parkrun course",
-   "time": "9am",
-   "free": true,
-   "source": "https://435locals.com/event/parkrun-turkey-trot-5k/",
-   "date": "2026-11-26",
-   "note": "Free.",
-   "description": "parkrun Turkey Trot 5K at Cedar City parkrun course. Free.",
-   "id": "ce-parkrun-turkey-trot-5k"
   },
   {
    "name": "Holidays at the Homestead",
@@ -218,7 +139,9 @@
    "date": "2027-01-16",
    "note": "Free.",
    "description": "State-Wide Farmers Market at Heritage Center Theater lobby, Cedar City. Free.",
-   "id": "ce-state-wide-farmers-market"
+   "id": "ce-state-wide-farmers-market",
+   "lat": 37.67927,
+   "lng": -113.06059
   },
   {
    "name": "Cedar Breaks Guided Snowshoe Tours",
@@ -297,37 +220,6 @@
    "lng": -113.06014
   },
   {
-   "name": "Brian Head Holiday Lighting Ceremony",
-   "category": "Holiday",
-   "place": "Bristlecone Park Pavilion, 535 S Vasels Rd, Brian Head",
-   "time": "4:30pm–6:30pm",
-   "free": true,
-   "source": "https://brianheadtown.utah.gov/news-and-notices/annual-holiday-lighting-ceremony-november-25-2026-at-430pm/",
-   "date": "2026-11-25",
-   "description": "Brian Head Town's annual holiday lighting with hot cocoa, cookies and Santa, about 30 miles from Cedar City.",
-   "id": "ce-brian-head-holiday-lighting-ceremony",
-   "lat": 37.6926,
-   "lng": -112.8494
-  },
-  {
-   "name": "Parowan Christmas in the Country",
-   "category": "Holiday",
-   "place": "Iron County Fair Building & Main Street, Parowan",
-   "time": "Bazaar 10am–5pm Fri; parade 10am Sat",
-   "free": true,
-   "source": "https://www.ksl.com/events/details/604509",
-   "date": "2026-11-27",
-   "end": "2026-11-28",
-   "note": "Bazaar Fri 10am–5pm and Sat 10am–4pm; Santa's Parade Sat 10am; candlelight walking parade Sat 6pm.",
-   "description": "Parowan's holiday weekend: a holiday bazaar at the Iron County Fair Building, Santa's Parade down Main Street Saturday morning and a candlelight walking parade and town lighting Saturday evening.",
-   "know": [
-    "Bring your own light or candle to join the 6pm candlelight parade (line up at 500 N Main)."
-   ],
-   "id": "ce-parowan-christmas-in-the-country",
-   "lat": 37.8422,
-   "lng": -112.828
-  },
-  {
    "name": "Parowan Winter Wonderland Chamber Nights",
    "category": "Holiday",
    "place": "Parowan Main Street Park",
@@ -376,7 +268,6 @@
     "from": "2026-11-14",
     "until": "2027-04-03",
     "skip": [
-     "2026-11-26",
      "2026-12-10",
      "2026-12-25"
     ]
@@ -424,20 +315,6 @@
    "lng": -113.07134
   },
   {
-   "name": "SUU Symphony & Chamber Orchestra Fall Concert",
-   "category": "Movies & Music",
-   "date": "2026-11-18",
-   "place": "Okerlund Hall, Eccles Music Center, Southern Utah University",
-   "time": "7:30pm–9pm",
-   "free": true,
-   "source": "https://events.suu.edu/event/symphony-orchestra-chamber-orchestra-fall-concert-2026",
-   "description": "The SUU Symphony and Chamber Orchestras play Beethoven, Yiping Wang, Arturo Márquez and Aaron Copland under Dr. Xun Sun with guest conductor Dr. Adam Lambert.",
-   "note": "Free concert.",
-   "lat": 37.67797,
-   "lng": -113.0676,
-   "id": "ce-suu-symphony-chamber-orchestra-fall-concert"
-  },
-  {
    "name": "Bryce Canyon Visitor Center Ranger Talk",
    "category": "Outdoors & Nature",
    "place": "Bryce Canyon Visitor Center (plaza or exhibit area)",
@@ -457,8 +334,6 @@
     "from": "2026-11-16",
     "until": "2027-04-03",
     "skip": [
-     "2026-11-18",
-     "2026-11-26",
      "2026-12-02",
      "2026-12-09",
      "2026-12-10",
@@ -485,7 +360,9 @@
    "date": "2026-12-05",
    "note": "No admission fee. Farm stand open until 5pm.",
    "description": "The 14th annual holiday open house at Red Acre Farm: complimentary hot cider, marshmallow roasting by the fire, farm walks, a farm stand of pies and baked goods, artisan gifts, fresh-cut Christmas trees and handmade wreaths.",
-   "id": "ce-red-acre-christmas-2026-12-05"
+   "id": "ce-red-acre-christmas-2026-12-05",
+   "lat": 37.75678,
+   "lng": -113.09297
   },
   {
    "name": "Santa Claus Is Coming to Town (The Forge)",
@@ -505,7 +382,9 @@
    },
    "note": "Runs Dec 5–19 (6 performances); listed dates confirmed, check site for the rest.",
    "description": "A family holiday stage show with music and audience participation: three mischievous elves help a Christmas skeptic discover what the season is really about.",
-   "id": "ce-forge-santa-claus-is-coming-to-town"
+   "id": "ce-forge-santa-claus-is-coming-to-town",
+   "lat": 37.71184,
+   "lng": -113.05919
   },
   {
    "name": "Bryce Canyon Full Moon Hike (January)",
@@ -553,6 +432,21 @@
    "id": "ce-brian-head-new-years-eve-torchlight-p-2026-12-31",
    "lat": 37.7019,
    "lng": -112.8504
+  },
+  {
+   "name": "The Community Nutcracker",
+   "category": "Holiday",
+   "place": "Canyon View High School Auditorium, 166 W. 1925 N",
+   "time": "Fri 7pm; Sat 1pm & 7pm",
+   "free": false,
+   "price": "$10 adults, $6 ages 2–18",
+   "source": "https://www.stgeorgeutah.com/announcements/the-community-nutcracker-returns-to-cedar-city-dec-4-and-5/article_bd6a8781-b43f-4716-a650-2bef738a48ba.html",
+   "date": "2026-12-04",
+   "end": "2026-12-05",
+   "description": "Cedar City's community production of The Nutcracker, a holiday tradition since 2022 featuring more than 200 local performers.",
+   "id": "ce-the-community-nutcracker",
+   "lat": 37.71243,
+   "lng": -113.06668
   }
  ],
  "center": [

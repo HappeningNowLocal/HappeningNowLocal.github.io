@@ -97,70 +97,6 @@
    "lng": -114.57128
   },
   {
-   "name": "Gobble Wobble Little Turkey Trot",
-   "category": "Family",
-   "place": "Optimum Community Center, Bullhead City",
-   "time": "9:30am–11:30am Laughlin time (10:30am–12:30pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/20/620606/gobble-wobble-little-turkey-trot-funbelievable-friday/",
-   "date": "2026-11-20",
-   "note": "Ages 2–14. Free with registration.",
-   "description": "Gobble Wobble Little Turkey Trot at Optimum Community Center, Bullhead City. Ages 2–14. Free with registration.",
-   "id": "lau-gobble-wobble-little-turkey-trot"
-  },
-  {
-   "name": "Bullhead City Christmas Craft Show",
-   "category": "Market",
-   "place": "Optimum Community Center, Bullhead City",
-   "time": "See site",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/21/573756/bullhead-city-christmas-craft-show/",
-   "date": "2026-11-21",
-   "end": "2026-11-22",
-   "note": "Holiday crafts.",
-   "description": "Bullhead City Christmas Craft Show at Optimum Community Center, Bullhead City. Holiday crafts.",
-   "id": "lau-bullhead-city-christmas-craft-show"
-  },
-  {
-   "name": "Christmas Tree & Wreath Fest",
-   "category": "Holiday",
-   "place": "The Venue 837, Bullhead City",
-   "time": "10am–1pm Laughlin time (11am–2pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/21/653530/christmas-tree-wreath-fest-the-venue-837/",
-   "date": "2026-11-21",
-   "note": "Holiday trees and wreaths.",
-   "description": "Christmas Tree & Wreath Fest at The Venue 837, Bullhead City. Holiday trees and wreaths.",
-   "id": "lau-christmas-tree-wreath-fest"
-  },
-  {
-   "name": "International Gifts & Crafts Show",
-   "category": "Market",
-   "place": "Aquarius Casino Resort, Laughlin",
-   "time": "See site",
-   "free": true,
-   "source": "https://festivalnet.com/69011/Laughlin-Nevada/Family-Kids-Festivals/International-Gifts-Crafts-Show",
-   "date": "2026-11-26",
-   "end": "2026-11-28",
-   "note": "Free.",
-   "description": "International Gifts & Crafts Show at Aquarius Casino Resort, Laughlin. Free.",
-   "id": "lau-international-gifts-crafts-show",
-   "lat": 35.1632,
-   "lng": -114.5725
-  },
-  {
-   "name": "Welcome Christmas Pajama Party",
-   "category": "Family",
-   "place": "Optimum Community Center, Bullhead City",
-   "time": "9:30am–11:30am Laughlin time (10:30am–12:30pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/27/620608/welcome-christmas-pajama-party-funbelievable-friday/",
-   "date": "2026-11-27",
-   "note": "Free with registration.",
-   "description": "Welcome Christmas Pajama Party at Optimum Community Center, Bullhead City. Free with registration.",
-   "id": "lau-welcome-christmas-pajama-party"
-  },
-  {
    "name": "The Great Christmas Carnival",
    "category": "Holiday",
    "place": "Anderson Auto Group Fieldhouse, Bullhead City",
@@ -198,7 +134,9 @@
    "date": "2027-01-09",
    "note": "Free.",
    "description": "New Year, Fresh Start Farmers Market at Optimum Community Center, Bullhead City. Free.",
-   "id": "lau-new-year-fresh-start-farmers-market"
+   "id": "lau-new-year-fresh-start-farmers-market",
+   "lat": 35.14479,
+   "lng": -114.56535
   },
   {
    "name": "Laughlin Library Annual Book Sale",
@@ -284,36 +222,9 @@
    "date": "2026-12-04",
    "note": "Free. Tree lighting at 8pm Laughlin time (9pm Arizona).",
    "description": "Holiday light displays you can vote on, Bullhead City's Christmas tree lighting, hot dogs, hot cocoa and adult beverages, right after the Boom Box Parade. Presented by Community Pride Advocates to benefit Harmony Park.",
-   "id": "lau-lights-in-the-park-christmas-tree-li-2026-12-04"
-  },
-  {
-   "name": "25th Annual Black Mountain Art Show",
-   "category": "Art & Craft",
-   "place": "Mohave College Bullhead Campus, Room 600, 3400 Highway 95, Bullhead City",
-   "time": "9am–6pm Laughlin time (10am–7pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/18/674772/25th-annual-black-mountain-valley-art-show-colorado-river-valley-artists/",
-   "date": "2026-11-18",
-   "end": "2026-11-21",
-   "note": "Free. Artist reception Nov 20, 4–6pm Laughlin time (5–7pm Arizona).",
-   "description": "The River Valley Artists Guild's free exhibition of work by Colorado River Valley artists, with an artist reception and awards on Friday, Nov 20.",
-   "id": "lau-25th-annual-black-mountain-art-show-2026-11-18",
-   "lat": 35.17944,
-   "lng": -114.85017
-  },
-  {
-   "name": "Free Santa Photos at The Venue 837",
-   "category": "Holiday",
-   "place": "The Venue 837, 837 Hancock Rd, Bullhead City",
-   "time": "10am–2pm Laughlin time (11am–3pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/11/21/668132/free-santa-photos-at-the-venue-837/",
-   "date": "2026-11-21",
-   "note": "Free photos with Santa and a kids' craft.",
-   "description": "Free photos with Santa and a holiday craft for kids, benefiting CASA Council Helping Children of Mohave County.",
-   "id": "lau-free-santa-photos-at-the-venue-837-2026-11-21",
-   "lat": 35.10783,
-   "lng": -114.62061
+   "id": "lau-lights-in-the-park-christmas-tree-li-2026-12-04",
+   "lat": 35.10502,
+   "lng": -114.60114
   },
   {
    "name": "Oatman Christmas Bush Decorating",

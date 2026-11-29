@@ -1,48 +1,7 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
-  {
-   "name": "Zion Canyon Visitor Center Ranger Talk",
-   "category": "Outdoors & Nature",
-   "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
-   "time": "10:30am–11am",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=1AB0C8E3-DFF9-684A-43C4E3E9FB6E0E92",
-   "rule": {
-    "dow": [
-     0,
-     1,
-     2,
-     3,
-     4,
-     5,
-     6
-    ],
-    "from": "2026-11-04",
-    "until": "2026-11-28"
-   },
-   "note": "Daily through Nov 28 at 10:30am, 1:30pm and 3pm. Park entrance fee applies.",
-   "description": "A short outdoor ranger talk next to the shuttle stop at the Zion Canyon Visitor Center, easy to catch before or after a shuttle ride.",
-   "id": "zi-zion-canyon-visitor-center-ranger-talk-2026-10-27",
-   "lat": 37.20011,
-   "lng": -112.98692
-  },
-  {
-   "name": "Zion Canyon Arts & Crafts Fair",
-   "category": "Art & Craft",
-   "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
-   "time": "From 10am",
-   "free": true,
-   "source": "https://go-do.live/event/2026-zion-canyon-arts-and-crafts-fair-canyon-community-springdale-ut-10d1d364be66/",
-   "date": "2026-11-27",
-   "end": "2026-11-28",
-   "note": "Listed on an aggregator; confirm before going.",
-   "description": "Springdale's annual arts and crafts fair at the Canyon Community Center over Thanksgiving weekend.",
-   "id": "zi-zion-canyon-arts-crafts-fair-2026-11-27",
-   "lat": 37.195395,
-   "lng": -112.998312
-  },
   {
    "name": "Springdale Light Parade & Sweets Social",
    "category": "Holiday",

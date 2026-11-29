@@ -1,33 +1,7 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
-  {
-   "name": "Chillin' on Beale",
-   "category": "Festival",
-   "place": "Beale Street, Downtown Kingman",
-   "time": "3pm–6pm",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-event-chillin-on-beale/",
-   "date": "2026-11-21",
-   "description": "Downtown Kingman's monthly third-Saturday street gathering on Beale Street, in its final month of the season.",
-   "id": "ki-chillin-on-beale-2026-11-21",
-   "lat": 35.19454,
-   "lng": -114.07334
-  },
-  {
-   "name": "Radar Hill Tree Lighting",
-   "category": "Holiday",
-   "place": "Heritage Complex, 701 N Stockton Hill Rd",
-   "time": "4pm–6:30pm",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-11-27-event-radar-hill-tree-lighting/",
-   "date": "2026-11-27",
-   "description": "Kingman Chamber of Commerce and Kingman Premier Properties light the Radar Hill tree. Kids' games, food trucks, free hot cocoa and cookies, and holiday singing. Park off Johnson Ave and Hall St behind Walgreens.",
-   "id": "ki-radar-hill-tree-lighting-2026-11-27",
-   "lat": 35.20634,
-   "lng": -114.0343
-  },
   {
    "name": "Mingle Jingle Christmas Bazaar",
    "category": "Market",
@@ -79,7 +53,9 @@
    "date": "2026-12-05",
    "note": "$10.",
    "description": "Breakfast with Santa at Centennial Park Community Center, Kingman. $10.",
-   "id": "ki-breakfast-with-santa"
+   "id": "ki-breakfast-with-santa",
+   "lat": 35.21961,
+   "lng": -114.02697
   },
   {
    "name": "Mohave County 21st Annual Craft Fair",
@@ -95,21 +71,6 @@
    "id": "ki-mohave-county-21st-annual-craft-fair-2026-12-04",
    "lat": 35.18809,
    "lng": -114.06426
-  },
-  {
-   "name": "KPOA Thanksgiving Turkey Trot 5K",
-   "category": "Outdoors & Nature",
-   "place": "KRMC Hualapai Mountain Campus, 2301 Coronado Ave",
-   "time": "8am",
-   "free": false,
-   "price": "$35",
-   "source": "https://runsignup.com/Race/AZ/Kingman/KingmanPoliceOfficersAssociationTurkeyTrot5K",
-   "date": "2026-11-26",
-   "note": "Registration closes Nov 25 at 6pm.",
-   "description": "The Kingman Police Officers Association's 18th annual Thanksgiving morning 5K. Proceeds support local families and community programs.",
-   "id": "ki-kpoa-thanksgiving-turkey-trot-5k",
-   "lat": 35.2358,
-   "lng": -114.02078
   },
   {
    "name": "Community Christmas Concert",
@@ -206,7 +167,9 @@
    "know": [
     "The city hasn't posted the venue yet; check before you go."
    ],
-   "id": "ki-kingman-75th-anniversary-celebration-2027-01-21"
+   "id": "ki-kingman-75th-anniversary-celebration-2027-01-21",
+   "lat": 35.18959,
+   "lng": -114.0533
   },
   {
    "name": "Kingman Concert Band: An American Christmas",
@@ -253,18 +216,61 @@
    "lng": -114.0574
   },
   {
-   "name": "Kingdom Life Community Thanksgiving",
-   "category": "Holiday",
-   "place": "Beale Celebrations, 201 N 4th St",
+   "name": "Gingerbread Houses at Kingman Library",
+   "category": "Family",
+   "place": "Kingman Library, 3269 N. Burbank St",
    "time": "2pm–4pm",
    "free": true,
-   "source": "https://chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=KING",
-   "date": "2026-11-24",
-   "note": "Free community Thanksgiving meal.",
-   "description": "Local nonprofit Kingdom Life AZ hosts a warm community Thanksgiving meal and fellowship for individuals and families, and delivers meals to homebound neighbors.",
-   "id": "ki-kingdom-life-community-thanksgiving-2026-11-24",
-   "lat": 35.18974,
-   "lng": -114.05301
+   "source": "https://www.trumba.com/calendars/Kingman?trumbaEmbed=view%3Devent%26eventid%3D210775628",
+   "date": "2026-12-11",
+   "description": "A free family gingerbread-house craft afternoon at the Mohave County Library's Kingman branch.",
+   "id": "ki-gingerbread-houses-at-kingman-library",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "name": "Story Time with Santa at Kingman Library",
+   "category": "Holiday",
+   "place": "Kingman Library, 3269 N. Burbank St",
+   "time": "3pm–4pm",
+   "free": true,
+   "source": "https://www.trumba.com/calendars/Kingman?trumbaEmbed=view%3Devent%26eventid%3D210775640",
+   "date": "2026-12-17",
+   "description": "A special story time with Santa at the Kingman library, with a chance to get your picture taken.",
+   "id": "ki-story-time-with-santa-at-kingman-library",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "name": "Kingman Treasure Market",
+   "category": "Market",
+   "place": "Mohave County Fairgrounds (Building A), 2600 Fairgrounds Blvd",
+   "time": "9am–4pm",
+   "free": true,
+   "source": "https://parks.mohave.gov/fairgrounds/",
+   "date": "2027-01-09",
+   "description": "A treasure and vendor market in Building A at the Mohave County Fairgrounds.",
+   "know": [
+    "Listed on the fairgrounds events calendar; check for admission details."
+   ],
+   "id": "ki-kingman-treasure-market",
+   "lat": 35.2105,
+   "lng": -114.02902
+  },
+  {
+   "name": "Arizona Collectibles and Firearms Show",
+   "category": "Shows & Expos",
+   "place": "Mohave County Fairgrounds (Buildings A & D), 2600 Fairgrounds Blvd",
+   "time": "Sat 9am–6pm, Sun 9am–3pm",
+   "free": false,
+   "price": "See source",
+   "source": "https://parks.mohave.gov/fairgrounds/",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "description": "A collectibles and firearms show filling Buildings A and D at the Mohave County Fairgrounds.",
+   "id": "ki-arizona-collectibles-and-firearms-show",
+   "lat": 35.2105,
+   "lng": -114.02902
   }
  ],
  "center": [

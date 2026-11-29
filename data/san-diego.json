@@ -1,6 +1,6 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Balboa Park December Nights",
@@ -108,59 +108,6 @@
    "id": "sd-the-story-of-cabrillo-ranger-walk",
    "lat": 32.67223,
    "lng": -117.24094
-  },
-  {
-   "name": "Encinitas Holiday Street Fair",
-   "category": "Festival",
-   "place": "Downtown Encinitas",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-11-22",
-   "description": "A holiday tradition since 1989 with children's rides, two stages of live entertainment, and food and drink.",
-   "id": "sd-encinitas-holiday-street-fair-2026-11-22",
-   "lat": 33.04613,
-   "lng": -117.29388
-  },
-  {
-   "name": "Liberty Station Tree Lighting",
-   "category": "Holiday",
-   "place": "Liberty Station North Promenade",
-   "time": "5pm–9pm",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-11-27",
-   "description": "Liberty Station's Salute the Season main event, a tree lighting and holiday festivities in the North Promenade.",
-   "id": "sd-liberty-station-tree-lighting-2026-11-27",
-   "lat": 32.73945,
-   "lng": -117.21279
-  },
-  {
-   "name": "Julian Country Christmas & Tree Lighting",
-   "category": "Holiday",
-   "place": "Pioneer Park, Julian",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-11-28",
-   "note": "Mountain town about an hour from San Diego.",
-   "description": "Julian kicks off the season by lighting the town's huge living Christmas tree at Pioneer Park, with visits with Santa.",
-   "id": "sd-julian-country-christmas-tree-lighting-202",
-   "lat": 32.74942,
-   "lng": -117.17759
-  },
-  {
-   "name": "Surfin' Santa Arrival",
-   "category": "Holiday",
-   "place": "Seaport Village",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-11-28",
-   "description": "Santa arrives at Seaport Village with a parade along the boardwalk, live music, street performers and photo ops.",
-   "id": "sd-surfin-santa-arrival-2026-11-28",
-   "lat": 32.70919,
-   "lng": -117.17027
   },
   {
    "name": "Coronado Holiday Parade",
@@ -283,20 +230,6 @@
    "id": "sd-45th-san-diego-mlk-parade",
    "lat": 32.7137,
    "lng": -117.1751
-  },
-  {
-   "name": "San Diego Made Holiday Market",
-   "category": "Market",
-   "place": "NTC Park at Liberty Station, 2455 Cushing Rd",
-   "time": "10am–5pm",
-   "free": false,
-   "price": "$7.18",
-   "source": "https://www.eventbrite.com/e/san-diego-made-holiday-market-tickets-2001081003148",
-   "date": "2026-11-28",
-   "description": "A Small Business Saturday market with over 175 local San Diego makers in NTC Park at Liberty Station.",
-   "id": "sd-san-diego-made-holiday-market",
-   "lat": 32.73483,
-   "lng": -117.21419
   },
   {
    "name": "Book Lovers Holiday Market",
@@ -468,20 +401,6 @@
    "lat": 32.7292,
    "lng": -117.1503,
    "id": "sd-spreckels-organ-sunday-concert"
-  },
-  {
-   "name": "Trail Tykes at Mission Trails",
-   "category": "Family",
-   "date": "2026-11-18",
-   "place": "Mission Trails Regional Park Visitor Center, 1 Father Junipero Serra Trail",
-   "time": "10am–11am",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/trail-tykes-a-program-for-little-explorers-tickets-1984484331055",
-   "description": "A nature program for toddlers and pre-K kids and their families, with a read-aloud story plus a craft, activity or short walk.",
-   "note": "Free; register on Eventbrite.",
-   "lat": 32.82022,
-   "lng": -117.05692,
-   "id": "sd-trail-tykes-at-mission-trails"
   },
   {
    "name": "2027 San Diego Brew Fest",
@@ -657,6 +576,22 @@
    "id": "sd-coastal-christmas-del-mar-2026-12-11",
    "lat": 32.97053,
    "lng": -117.26301
+  },
+  {
+   "name": "Convoy Rising Lunar New Year Kickoff",
+   "category": "Festival",
+   "place": "Convoy St & Vickers St, Kearny Mesa",
+   "time": "3pm–8pm",
+   "free": true,
+   "source": "https://www.mygoldscene.com/culture-calendar/convoy-rising-lunar-new-year-2027",
+   "date": "2027-01-24",
+   "description": "A free night-market style Lunar New Year street kickoff in the Convoy District with food, local makers, lion dance teams and cultural performers.",
+   "know": [
+    "Some older pages still show the 2026 date; confirm with the Doan Foundation before going."
+   ],
+   "id": "sd-convoy-rising-lunar-new-year-kickoff",
+   "lat": 32.81551,
+   "lng": -117.15429
   }
  ],
  "center": [

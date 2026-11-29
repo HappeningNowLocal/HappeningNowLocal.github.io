@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -23,20 +23,6 @@
    "lng": -111.85249
   },
   {
-   "name": "Around the World Holiday Market",
-   "category": "Holiday",
-   "place": "Historic Scott School, 3280 S 540 E, South Salt Lake",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://sslarts.org/programs/events/holiday-market",
-   "date": "2026-11-19",
-   "note": "Tree lighting, international food and performances.",
-   "description": "South Salt Lake Arts turns the Historic Scott School into an international holiday market with local artisans, live music and dance, small bites and warm drinks from many cultures. Includes a tree lighting ceremony and kids' crafts.",
-   "id": "sl-around-the-world-holiday-market-2026-11-19",
-   "lat": 40.7536,
-   "lng": -111.87528
-  },
-  {
    "name": "Yule Fairs at Crone's Hollow",
    "category": "Art & Craft",
    "place": "Crone's Hollow, 3834 S Main St, South Salt Lake",
@@ -45,7 +31,6 @@
    "source": "https://nowplayingutah.com/event/yule-fairs-at-crones-hollow/",
    "rule": {
     "dates": [
-     "2026-11-28",
      "2026-12-05",
      "2026-12-12"
     ]
@@ -72,40 +57,6 @@
    "end": "2026-12-05"
   },
   {
-   "name": "Fun Science Friday",
-   "category": "Family",
-   "place": "Clark Planetarium Learning Space, 130 S 400 W",
-   "time": "2:30pm–6:30pm",
-   "free": true,
-   "source": "https://slco.trumba.com/salt-lake-county-events-calendar-planetarium/Fun-Science-Friday/E212179574",
-   "rule": {
-    "dates": [
-     "2026-11-20",
-     "2026-11-27"
-    ]
-   },
-   "note": "Free, no registration. Nov 13 theme: Dark Skies.",
-   "description": "Free hands-on science projects every Friday at Clark Planetarium. November topics are tornadoes, dark skies, space toilet science and the life cycle of stars.",
-   "id": "sl-fun-science-friday",
-   "lat": 40.75765,
-   "lng": -111.90263
-  },
-  {
-   "name": "The Shoshone Plant Experience",
-   "category": "Outdoors & Nature",
-   "place": "Tracy Aviary, Liberty Park, 589 E 1300 S",
-   "time": "10am–11am",
-   "free": false,
-   "source": "https://tracyaviary.org/liberty-park/event/the-shoshone-plant-experience-3/2026-11-18/",
-   "price": "Aviary admission",
-   "date": "2026-11-18",
-   "note": "Monthly plant walk, 3rd Wednesdays.",
-   "description": "A plant walk with Rios Pacheco (Northwest Shoshone/Kewa Pueblo), sharing the NWB Shoshone language and traditional uses of native plants for medicine, food and shelter. Free with Tracy Aviary admission.",
-   "id": "sl-the-shoshone-plant-experience-2026-11-18",
-   "lat": 40.74161,
-   "lng": -111.88876
-  },
-  {
    "name": "Bird Walk at Fielding Garr Ranch",
    "category": "Outdoors & Nature",
    "place": "Fielding Garr Ranch, Antelope Island State Park",
@@ -125,21 +76,6 @@
    "id": "sl-bird-walk-at-fielding-garr-ranch",
    "lat": 40.92508,
    "lng": -112.16893
-  },
-  {
-   "name": "Camp Floyd Walking Tour",
-   "category": "Outdoors & Nature",
-   "place": "Camp Floyd State Park Museum, 69 W Main St, Fairfield",
-   "time": "2pm–3pm",
-   "free": false,
-   "source": "https://stateparks.utah.gov/event/history-of-camp-floyd-fairfield-walking-tour/",
-   "price": "See source",
-   "date": "2026-11-28",
-   "note": "About an hour from SLC. Reserve: campfloyd@utah.gov.",
-   "description": "A guided walking tour of Camp Floyd and Fairfield, including the commissary, historic Fairfield School and Stagecoach Inn.",
-   "id": "sl-camp-floyd-walking-tour-2026-11-28",
-   "lat": 40.72958,
-   "lng": -111.8911
   },
   {
    "name": "Spirit of the Season at Camp Floyd",
@@ -172,47 +108,6 @@
    "lng": -111.82404
   },
   {
-   "name": "Creating Christmas on Temple Square",
-   "category": "Holiday",
-   "place": "Church History Museum, Temple Square",
-   "time": "7pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/creating-christmas-on-temple-square-tickets-2003972004210",
-   "date": "2026-11-19",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "The Temple Square lighting crew talks about how they create the Christmas lights display each season.",
-   "id": "sl-creating-christmas-on-temple-square",
-   "lat": 40.77107,
-   "lng": -111.89435
-  },
-  {
-   "name": "Early Bird Holiday Market",
-   "category": "Market",
-   "place": "Ken Garff University Club, Rice-Eccles Stadium, 451 1400 E",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/early-bird-holiday-market-at-ken-garff-university-club-tickets-2003466452090",
-   "date": "2026-11-21",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "Get a head start on holiday shopping with local vendors at the Ken Garff University Club in Rice-Eccles Stadium.",
-   "id": "sl-early-bird-holiday-market",
-   "lat": 40.75982,
-   "lng": -111.84891
-  },
-  {
-   "name": "Always Queer Market",
-   "category": "Market",
-   "place": "Under the Umbrella Bookstore, 511 W 200 S #120",
-   "time": "12pm–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/always-queer-market-tickets-1978941183351",
-   "date": "2026-11-21",
-   "description": "A pop-up market of local, queer-made crafts at Under the Umbrella Bookstore.",
-   "id": "sl-always-queer-market",
-   "lat": 40.76499,
-   "lng": -111.89674
-  },
-  {
    "name": "UMFA Holiday Market",
    "category": "Market",
    "place": "Utah Museum of Fine Arts, 410 Campus Center Dr",
@@ -240,20 +135,6 @@
    "id": "sl-wisdom-keepers-holiday-arts-market",
    "lat": 40.74166,
    "lng": -111.90308
-  },
-  {
-   "name": "Diwali Celebration at the Main Library",
-   "category": "Festival",
-   "date": "2026-11-21",
-   "place": "Salt Lake City Main Library, 210 E 400 S",
-   "time": "2pm–5pm",
-   "free": true,
-   "source": "https://slcpl.libnet.info/event/17613721",
-   "description": "Celebrate Diwali, the Festival of Lights, with South Asian music and dance, activities, food and a ceremonial lighting of diyas, presented with the India Cultural Center of Utah.",
-   "note": "Free; arrive early for an auditorium seat. Performances 2–3pm and 3:30–4:30pm.",
-   "id": "sl-diwali-celebration-at-the-main-library",
-   "lat": 40.76069,
-   "lng": -111.85107
   },
   {
    "name": "Holiday Used Book Sale",
@@ -503,6 +384,69 @@
    "id": "sl-winter-celebrations-crafts-at-whitmor-2026-12-05",
    "lat": 40.62477,
    "lng": -111.82802
+  },
+  {
+   "name": "Craft Lake City Holiday Market",
+   "category": "Market",
+   "place": "Mountain America Expo Center, 9575 S. State St, Sandy",
+   "time": "Sat 10am–8pm, Sun 10am–6pm",
+   "free": false,
+   "price": "$8.35 single day",
+   "source": "https://craftlakecity.com/holiday-market/",
+   "date": "2026-12-12",
+   "end": "2026-12-13",
+   "convention": true,
+   "description": "The 8th annual Craft Lake City Holiday Market, now at the Expo Center, with 300+ local artisans, vintage vendors, foodies, indie game developers, youth entrepreneurs and Santa.",
+   "know": [
+    "TRAX Blue Line runs to the Expo Center."
+   ],
+   "id": "sl-craft-lake-city-holiday-market",
+   "lat": 40.75059,
+   "lng": -111.88814
+  },
+  {
+   "name": "Utah's Own Holiday Shoppes",
+   "category": "Market",
+   "place": "Millcreek Common, 1354 E. Chambers Ave, Millcreek",
+   "time": "11am–9pm daily",
+   "free": true,
+   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
+   "date": "2026-11-20",
+   "end": "2026-12-24",
+   "description": "A pop-up of food, home and apothecary products from about 50 Utah farmers, artisans and makers at Millcreek Common.",
+   "id": "sl-utah-s-own-holiday-shoppes",
+   "lat": 40.70033,
+   "lng": -111.85246
+  },
+  {
+   "name": "Love Local Winter Market",
+   "category": "Market",
+   "place": "Wasatch Community Gardens, 629 E. 800 S",
+   "time": "12pm–6pm",
+   "free": false,
+   "price": "$5 (kids 5 and under free)",
+   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
+   "date": "2026-12-05",
+   "description": "Wasatch Community Gardens' winter market with 30+ local businesses selling food, handmade goods and garden-inspired gifts.",
+   "id": "sl-love-local-winter-market",
+   "lat": 40.75962,
+   "lng": -111.8868
+  },
+  {
+   "name": "Always Queer Holiday Market (December)",
+   "category": "Market",
+   "place": "Under the Umbrella Bookstore & Café, Salt Lake City",
+   "time": "12pm–5pm",
+   "free": true,
+   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
+   "date": "2026-12-12",
+   "description": "A holiday market of local queer makers and creatives at Under the Umbrella.",
+   "know": [
+    "Masks are required."
+   ],
+   "id": "sl-always-queer-holiday-market-december",
+   "lat": 40.76475,
+   "lng": -111.90574
   }
  ],
  "center": [

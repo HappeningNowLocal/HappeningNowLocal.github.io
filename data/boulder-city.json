@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Bighorn Sheep Guzzler Cleanup",
@@ -85,7 +85,9 @@
    "date": "2026-12-04",
    "note": "Free.",
    "description": "Community Christmas Tree Lighting at Frank Crowe Park, Boulder City. Free.",
-   "id": "bc-community-christmas-tree-lighting"
+   "id": "bc-community-christmas-tree-lighting",
+   "lat": 35.97689,
+   "lng": -114.84067
   },
   {
    "name": "Doodlebug Craft Bazaar",
@@ -230,20 +232,6 @@
    "lng": -114.835435
   },
   {
-   "name": "Last Friday Female Entrepreneur Market",
-   "category": "Market",
-   "place": "Downtown Boulder City, 501 Nevada Way (Arizona St & Nevada Way)",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=BCCC",
-   "date": "2026-11-27",
-   "note": "Free to browse. 20+ women-owned businesses.",
-   "description": "Boulder City's Last Friday market brings 20+ women-owned small businesses to the corner of Arizona Street and Nevada Way downtown, on Black Friday this month.",
-   "id": "bc-last-friday-market-2026-11-27",
-   "lat": 35.97779,
-   "lng": -114.83725
-  },
-  {
    "name": "Cookies & Cocoa with the Council",
    "category": "Holiday",
    "place": "Frank Crowe Park, 640 Nevada Way",
@@ -286,20 +274,6 @@
    "lng": -114.82576
   },
   {
-   "name": "Mornings at the Gardens",
-   "category": "Outdoors & Nature",
-   "place": "Teddy Fenton Community Gardens, 300 Railroad Ave",
-   "time": "8:30am–10:30am",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=BCCC",
-   "date": "2026-11-21",
-   "note": "Fall and winter garden advice from local gardeners.",
-   "description": "Local gardeners at Boulder City's community gardens share tips for getting fall and winter gardens started and growing.",
-   "id": "bc-mornings-at-the-gardens-2026-11-21",
-   "lat": 35.97958,
-   "lng": -114.83904
-  },
-  {
    "name": "Reaper Madness Mountain Bike Races",
    "category": "Outdoors & Nature",
    "place": "Bootleg Canyon, Boulder City",
@@ -313,25 +287,6 @@
    "id": "bc-reaper-madness-mtb-races-2027-01",
    "lat": 35.97881,
    "lng": -114.86096
-  },
-  {
-   "name": "Annual Turkey Shoot",
-   "category": "Family",
-   "place": "ABC Park Gymnasium, 801 Adams Blvd",
-   "time": "6pm–8pm",
-   "free": false,
-   "price": "$1 per target (8 shots), cash only",
-   "source": "https://www.bouldercity.com/its-almost-time-for-the-turkey-shoot/",
-   "date": "2026-11-24",
-   "end": "2026-11-25",
-   "note": "Drop in any time 6–8pm. Cash only; bring small bills.",
-   "description": "Boulder City Parks and Recreation's family Thanksgiving target-shooting tradition at the ABC Park gym (not the fitness center); no turkeys are harmed.",
-   "know": [
-    "The gym is at the back of the park."
-   ],
-   "id": "bc-annual-turkey-shoot-2026-11-24",
-   "lat": 35.9683,
-   "lng": -114.83122
   },
   {
    "name": "Holiday Origami at the Library",
@@ -402,6 +357,37 @@
    "id": "bc-noon-years-eve-at-boulder-city-librar-2026-12-31",
    "lat": 35.96851,
    "lng": -114.82946
+  },
+  {
+   "name": "How Not to Burn Toast: Holiday Treats",
+   "category": "Holiday",
+   "place": "Boulder City Library, 701 Adams Blvd",
+   "time": "2pm–3pm",
+   "free": true,
+   "source": "https://bclibrary.libnet.info/event/17008435",
+   "date": "2026-12-12",
+   "description": "A library cooking session on making holiday treats, for ages 16 and up.",
+   "id": "bc-how-not-to-burn-toast-holiday-treats",
+   "lat": 35.96851,
+   "lng": -114.82946
+  },
+  {
+   "name": "Story Time Trains",
+   "category": "Family",
+   "place": "Nevada State Railroad Museum, 1000 Boulder City Pkwy",
+   "time": "10am, 11:30am, 1pm departures",
+   "free": false,
+   "price": "$15 adults, $6 children",
+   "source": "https://www.boulderrailroadmuseum.org/event/story-time-trains-11/2027-01-16/",
+   "date": "2027-01-16",
+   "note": "3rd Saturday monthly (not Dec).",
+   "description": "An educational vintage train ride on the historic Boulder Branch Line with a children's story, coloring page and craft. Museum admission is included.",
+   "know": [
+    "Only 36 seats per train; reserve ahead."
+   ],
+   "id": "bc-story-time-trains",
+   "lat": 35.97882,
+   "lng": -114.84508
   }
  ],
  "center": [

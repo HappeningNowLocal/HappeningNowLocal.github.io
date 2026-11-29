@@ -1,29 +1,11 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "center": [
   34.4839,
   -114.3225
  ],
  "events": [
-  {
-   "name": "Lake Havasu Festival of Lights",
-   "category": "Holiday",
-   "place": "English Village, 422 English Village, Lake Havasu City, AZ",
-   "time": "5pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/annual-event-calendar/festival-of-lights/",
-   "date": "2026-11-27",
-   "note": "Lake Havasu City, AZ, about 150 miles from Las Vegas. Times are shown in Las Vegas (Pacific) time; local Arizona time is 1 hour later. Lighting night starts 6pm Arizona time; lights stay up nightly through December.",
-   "description": "English Village lights up with over 750,000 holiday lights after a swim race across the Bridgewater Channel, with light shows, Santa and the resort's ice rink opening.",
-   "know": [
-    "This is in Lake Havasu City, Arizona, about 150 miles south of Las Vegas.",
-    "Arizona is 1 hour ahead of Las Vegas this time of year; the time shown is Las Vegas time."
-   ],
-   "id": "lh-havasu-festival-of-lights",
-   "lat": 34.4717,
-   "lng": -114.3473
-  },
   {
    "name": "12 Days of Christmas at London Bridge Resort",
    "category": "Holiday",
@@ -33,8 +15,6 @@
    "source": "https://www.golakehavasu.com/events/12-days-of-christmas/",
    "rule": {
     "dates": [
-     "2026-11-27",
-     "2026-11-28",
      "2026-12-02",
      "2026-12-03",
      "2026-12-04",
@@ -220,7 +200,9 @@
    },
    "note": "Every Saturday. SNAP/EBT accepted.",
    "description": "Local Arizona farmers, ranchers, bakers, artists and chefs sell produce, eggs, dairy and handmade goods every Saturday.",
-   "id": "lh-lake-havasu-farmers-market"
+   "id": "lh-lake-havasu-farmers-market",
+   "lat": 34.47479,
+   "lng": -114.32608
   },
   {
    "name": "London Bridge Swap Meet",
@@ -236,20 +218,9 @@
    },
    "note": "Every Sunday through April.",
    "description": "A weekly Sunday swap meet at the London Bridge Shopping Plaza.",
-   "id": "lh-london-bridge-swap-meet"
-  },
-  {
-   "name": "The Gathering Car Show and Swap Meet",
-   "category": "Shows & Expos",
-   "place": "Havasu 95 Speedway",
-   "time": "8am–12pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/the-gathering-car-show-and-swap-meet-2/",
-   "date": "2026-11-21",
-   "description": "A morning car show and swap meet at Havasu 95 Speedway.",
-   "id": "lh-the-gathering-car-show-and-swap-meet",
-   "lat": 34.44604,
-   "lng": -114.24874
+   "id": "lh-london-bridge-swap-meet",
+   "lat": 34.49168,
+   "lng": -114.35696
   },
   {
    "name": "Desert Bash & Off-Road Poker Run",
@@ -342,6 +313,40 @@
    "id": "lh-pickleball-pancakes-2026-12-24",
    "lat": 34.46348,
    "lng": -114.33667
+  },
+  {
+   "name": "Gingerbread House Workshop at the Library",
+   "category": "Family",
+   "place": "Lake Havasu City Library, 1770 N. McCulloch Blvd",
+   "time": "9:30am–11am or 2:30pm–4pm",
+   "free": true,
+   "source": "https://www.trumba.com/calendars/Havasu?trumbaEmbed=view%3Devent%26eventid%3D209510307",
+   "date": "2026-12-12",
+   "description": "Free family gingerbread-house sessions for kids 18 and under at the Mohave County Library's Lake Havasu City branch.",
+   "know": [
+    "Pre-registration required: call 928-453-0718.",
+    "Children under 10 need an adult."
+   ],
+   "id": "lh-gingerbread-house-workshop-at-the-librar",
+   "lat": 34.47381,
+   "lng": -114.34461
+  },
+  {
+   "name": "Missing Gingerbread People Hunt",
+   "category": "Family",
+   "place": "Lake Havasu City Library, 1770 N. McCulloch Blvd",
+   "time": "Library hours",
+   "free": true,
+   "source": "https://www.trumba.com/calendars/Havasu?trumbaEmbed=view%3Devent%26eventid%3D212252876",
+   "date": "2026-12-11",
+   "end": "2027-01-05",
+   "description": "Kids 18 and under hunt for gingerbread people hidden around Kid's Town and the T-Zone at the library, then return them for a reward.",
+   "know": [
+    "Library closed Dec 25 and Jan 1."
+   ],
+   "id": "lh-missing-gingerbread-people-hunt",
+   "lat": 34.47381,
+   "lng": -114.34461
   }
  ]
 }

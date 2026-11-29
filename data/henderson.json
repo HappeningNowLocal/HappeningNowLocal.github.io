@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -14,7 +14,6 @@
      6
     ],
     "skip": [
-     "2026-11-28",
      "2026-12-26"
     ]
    },
@@ -44,7 +43,6 @@
      3
     ],
     "skip": [
-     "2026-11-27",
      "2026-12-25"
     ]
    },
@@ -57,24 +55,6 @@
    "id": "he-henderson-farmers-market-fox-ridge-park",
    "lat": 36.05925,
    "lng": -115.06993
-  },
-  {
-   "name": "Water Street Farmers Market (Army St)",
-   "category": "Market",
-   "place": "129 S. Water St",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/residents/special-interest/henderson-farmers-market",
-   "date": "2026-11-20",
-   "note": "Moved up a week for Thanksgiving. Closed in December.",
-   "description": "The City of Henderson's seasonal evening market on Army Street in the Water Street District. In November it moves up a week to Nov 20 for the Thanksgiving weekend.",
-   "know": [
-    "The market is closed in December.",
-    "EBT/SNAP accepted on fresh produce."
-   ],
-   "id": "he-water-street-farmers-market-army-st",
-   "lat": 36.03318,
-   "lng": -114.98328
   },
   {
    "name": "Farmers Market at The Village, Lake Las Vegas",
@@ -157,23 +137,6 @@
    "lng": -115.12532
   },
   {
-   "name": "Free Public Skate",
-   "category": "Family",
-   "place": "America First Center, 222 Water St",
-   "time": "7pm–9pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/government/departments/parks-and-recreation/facilities/america-first-center#freeskate",
-   "date": "2026-11-21",
-   "note": "Free skate rental. Registration required (opens about 3 weeks before).",
-   "description": "The City of Henderson and America First Center offer free public skating on select dates, with free skate rentals. Skaters of all ages and experience levels are welcome.",
-   "know": [
-    "Registration is required; it opens about 3 weeks before the skate date."
-   ],
-   "id": "he-free-public-skate",
-   "lat": 36.03125,
-   "lng": -114.98229
-  },
-  {
    "name": "WinterFest Tree Lighting & Drone Show",
    "category": "Holiday",
    "place": "Water Street Plaza",
@@ -244,37 +207,6 @@
    "lng": -114.97544
   },
   {
-   "name": "Holiday Artisan Night Market",
-   "category": "Art & Craft",
-   "place": "Water Street District",
-   "time": "5pm–9pm",
-   "free": true,
-   "source": "https://www.linkedin.com/posts/discoverhenderson_waterstreetdistrict-hendersonholidays-activity-7504675696032702464-GlrA",
-   "date": "2026-11-20",
-   "note": "Local makers, acoustic music, hot cocoa. Same night as the Army Street Farmers Market.",
-   "description": "An evening holiday market under the string lights of downtown Henderson's Water Street District. Local makers sell jewelry, ceramics, candles and seasonal treats, with live acoustic music and a hot cocoa stand.",
-   "id": "he-holiday-artisan-night-market",
-   "lat": 36.03243,
-   "lng": -114.98308
-  },
-  {
-   "name": "Shop Small Henderson",
-   "category": "Art & Craft",
-   "place": "Henderson Events Plaza, 240 S. Water St",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://vegaseventsandmore.ourhoasite.com/event_details.php?eid=1905045526880165",
-   "date": "2026-11-28",
-   "note": "10th annual Small Business Saturday market. Free admission.",
-   "description": "The 10th annual Small Business Saturday market at Water Street Plaza, hosted with the City of Henderson and the Water Street District Business Association. Shop small businesses, artisans, makers, crafters and food trucks.",
-   "know": [
-    "Outdoor event."
-   ],
-   "id": "he-shop-small-henderson",
-   "lat": 36.02975,
-   "lng": -114.98255
-  },
-  {
    "name": "Water Street Holiday Artisan Fair",
    "category": "Holiday",
    "place": "Water Street Plaza",
@@ -303,20 +235,6 @@
    "lng": -114.95156
   },
   {
-   "name": "Holiday Tree Lighting at The District",
-   "category": "Holiday",
-   "place": "The District at Green Valley Ranch, 2240 Village Walk Dr, Henderson",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/annual-holiday-tree-lighting-tickets-2002481832065",
-   "date": "2026-11-21",
-   "note": "Free; Santa lights the tree.",
-   "description": "The District at Green Valley Ranch's annual tree lighting with snowfall, the Snow Prince and Princess, live holiday music and sweet treats. Shop local artisans at Market in The Alley, then watch Santa light the tree.",
-   "id": "he-holiday-tree-lighting-at-the-district-eb",
-   "lat": 36.02178,
-   "lng": -115.08659
-  },
-  {
    "name": "Meet Me At The Park",
    "category": "Outdoors & Nature",
    "place": "Arroyo Grande Sports Complex & Pittman Wash Trail, 298 N Arroyo Grande Blvd, Henderson",
@@ -329,25 +247,6 @@
    "id": "he-meet-me-at-the-park-eb",
    "lat": 36.04882,
    "lng": -115.05521
-  },
-  {
-   "name": "Official F1 Las Vegas Grand Prix Watch Party",
-   "category": "Festival",
-   "place": "Water Street Plaza, 240 S. Water St",
-   "date": "2026-11-21",
-   "time": "7pm–10pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/residents/special-interest/f1-watch-party/",
-   "note": "Free City of Henderson watch party on the 42-ft screen.",
-   "description": "Watch the Las Vegas Grand Prix on Water Street Plaza's giant screen with a live DJ, free food and swag giveaways (while supplies last), lawn games, putt-putt and contests. The party starts at 7pm and the race at 8pm.",
-   "know": [
-    "Outdoor event; dress warm, a few heaters on site.",
-    "Free parking at the Water Street garage, 235 S. Water St.",
-    "Pet supply donations accepted."
-   ],
-   "id": "he-f1-watch-party-water-street",
-   "lat": 36.02975,
-   "lng": -114.98255
   },
   {
    "name": "Whitney Mesa Solstice Sunset Hike",
@@ -393,7 +292,6 @@
    "source": "https://shopthedistrictgvr.com/events/the-district-at-green-valley-ranch-the-makers-hive-market-946de5cf-26b1-45dc-9e4b-dd81384512e9/",
    "rule": {
     "dates": [
-     "2026-11-28",
      "2026-12-19"
     ]
    },
@@ -402,18 +300,6 @@
    "id": "he-makers-hive-market",
    "lat": 36.02129,
    "lng": -115.08621
-  },
-  {
-   "name": "Thanksgiving Market",
-   "category": "Market",
-   "place": "Pumpkin Park, Henderson",
-   "time": "9am–12pm",
-   "free": true,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=361509209&Module=AR",
-   "date": "2026-11-21",
-   "note": "Free.",
-   "description": "Thanksgiving Market at Pumpkin Park, Henderson. Free.",
-   "id": "he-thanksgiving-market"
   },
   {
    "name": "Great Migratory Elf Hunt",
@@ -473,25 +359,6 @@
    "id": "he-ugly-sweater-winter-carnival",
    "lat": 36.01819,
    "lng": -115.09892
-  },
-  {
-   "name": "Bird Mobile Tour with Santa",
-   "category": "Family",
-   "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr",
-   "time": "10am–noon",
-   "free": false,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=361508964&Module=AR",
-   "price": "$5 adults / $10 ages 5–17",
-   "date": "2026-11-28",
-   "note": "$5 adults, $10 ages 5–17; registration required.",
-   "description": "A Bird Mobile tour with a visit from Santa at the Henderson Bird Viewing Preserve. The Bird Mobile runs every 15 minutes.",
-   "know": [
-    "Children must be accompanied by a registered adult.",
-    "Register ahead through Henderson Parks & Recreation."
-   ],
-   "id": "he-bird-mobile-tour-with-santa-2026-11-28",
-   "lat": 36.07102,
-   "lng": -115.01013
   },
   {
    "name": "Chabad Menorah Lighting at The District",
@@ -570,14 +437,6 @@
    "source": "https://henderson.libnet.info/event/16329166",
    "rule": {
     "dates": [
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-23",
-     "2026-11-24",
-     "2026-11-25",
-     "2026-11-28",
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
@@ -594,20 +453,6 @@
    "id": "he-library-tree-lane-seasonal-boutique",
    "lat": 36.01729,
    "lng": -115.08007
-  },
-  {
-   "name": "Sloan Canyon: Desert-Adapted Plants Talk",
-   "category": "Outdoors & Nature",
-   "place": "West Henderson Library",
-   "time": "10:30am–11:30am",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17170801",
-   "date": "2026-11-19",
-   "note": "Ages 5+ with caregivers. Passes first-come, first-served.",
-   "description": "Sloan Canyon National Conservation Area staff show how native, desert-adapted plants conserve water, support pollinators and connect neighborhoods to nearby public lands.",
-   "id": "he-sloan-canyon-desert-adapted-plants-talk",
-   "lat": 35.93982,
-   "lng": -115.13038
   },
   {
    "name": "Pop-Up Gingerbread Houses",
@@ -710,20 +555,6 @@
    "lng": -114.92941
   },
   {
-   "name": "LivingWell Senior Expo",
-   "category": "Shows & Expos",
-   "place": "Sun City MacDonald Ranch, 2020 W Horizon Ridge Pkwy",
-   "time": "10am–1pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/livingwell-senior-expo-the-art-of-living-well-tickets-1980326298267",
-   "date": "2026-11-20",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "A senior and veteran expo with local resources, raffles and giveaways.",
-   "id": "he-livingwell-senior-expo",
-   "lat": 36.00849,
-   "lng": -115.07713
-  },
-  {
    "name": "Family First Fridays at West Henderson Hospital",
    "category": "Family",
    "place": "West Henderson Hospital, 1155 Raiders Way",
@@ -798,23 +629,6 @@
    "lat": 36.06735,
    "lng": -115.04265,
    "id": "he-holiday-storytime-at-galleria-at-sunset"
-  },
-  {
-   "name": "Breakfast & Bingo at Galleria at Sunset",
-   "category": "Family",
-   "date": "2026-11-25",
-   "place": "Galleria at Sunset Food Court, 1300 W Sunset Rd",
-   "time": "9am–10:30am",
-   "free": true,
-   "source": "https://www.galleriaatsunset.com/events",
-   "description": "A free morning of light breakfast bites and bingo for prizes in the Galleria at Sunset food court. Doors open at 9am; games start around 9:30.",
-   "note": "Free; first 100 attendees. Held the last Wednesday of each month.",
-   "know": [
-    "Children under 18 must be with an adult."
-   ],
-   "id": "he-breakfast-bingo-at-galleria-at-sunset",
-   "lat": 36.06735,
-   "lng": -115.04265
   },
   {
    "name": "Breakfast with Santa at Galleria at Sunset",
@@ -916,20 +730,6 @@
    "note": "Free to visit; donations optional.",
    "description": "Holiday vending machines where shoppers buy donated items such as groceries, infant care, warm clothing or livestock for local nonprofits (Baby's Bounty, EyeCare4Kids, The Just One Project, Salvation Army of Southern Nevada, Tyler Robinson Foundation) and international causes.",
    "id": "he-light-the-world-giving-machines-2026",
-   "lat": 36.02178,
-   "lng": -115.08659
-  },
-  {
-   "name": "Full Moon Yoga on The Green",
-   "category": "Outdoors & Nature",
-   "place": "The Green at The District at Green Valley Ranch (next to Whole Foods)",
-   "time": "5:30pm–6:30pm",
-   "free": true,
-   "source": "https://shopthedistrictgvr.com/events/the-district-at-green-valley-ranch-full-moon-yoga-2/",
-   "date": "2026-11-24",
-   "note": "Complimentary all-levels class with FIT4MOM Las Vegas. Registration required; space limited.",
-   "description": "An outdoor all-levels yoga class under the full moon on The Green at The District, led by Marina of FIT4MOM Las Vegas. Bring a mat and water.",
-   "id": "he-full-moon-yoga-on-the-green-2026-11-24",
    "lat": 36.02178,
    "lng": -115.08659
   },
@@ -1108,6 +908,64 @@
    "id": "he-2nd-sunday-swap-shop-at-atomic-motors",
    "lat": 36.06399,
    "lng": -115.02134
+  },
+  {
+   "name": "Gingerbread Houses at Green Valley Library",
+   "category": "Holiday",
+   "place": "Green Valley Library, 2797 N. Green Valley Pkwy",
+   "time": "4pm–4:45pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/17699401",
+   "date": "2026-12-02",
+   "description": "Kids ages 6–11 build a gingerbread house at Henderson Libraries' Green Valley branch.",
+   "know": [
+    "Ages 6–11 only; no younger children."
+   ],
+   "id": "he-gingerbread-houses-at-green-valley-libra",
+   "lat": 36.07073,
+   "lng": -115.08248
+  },
+  {
+   "name": "Gingerbread Houses at James I. Gibson Library",
+   "category": "Holiday",
+   "place": "James I. Gibson Library, 100 W. Lake Mead Pkwy",
+   "time": "4pm–4:45pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/17690171",
+   "date": "2026-12-03",
+   "description": "Kids ages 6–11 build a gingerbread house at Henderson Libraries' Gibson branch.",
+   "know": [
+    "Ages 6–11 only; no younger children."
+   ],
+   "id": "he-gingerbread-houses-at-james-i-gibson-lib",
+   "lat": 36.03267,
+   "lng": -115.02368
+  },
+  {
+   "name": "Jingle Jamboree at Church at Lake Mead",
+   "category": "Holiday",
+   "place": "Church at Lake Mead North Campus, 655 E. Lake Mead Pkwy",
+   "time": "1pm–4pm",
+   "free": true,
+   "source": "https://thecalm.org/events/christmas-2026/",
+   "date": "2026-12-12",
+   "description": "A free public holiday event with Christmas-themed trunk-or-treating, carnival games, cookie decorating, free popcorn and cocoa, and food trucks.",
+   "id": "he-jingle-jamboree-at-church-at-lake-mead",
+   "lat": 36.0672,
+   "lng": -114.95975
+  },
+  {
+   "name": "Somerset Stephanie Winter Craft Market",
+   "category": "Market",
+   "place": "Somerset Academy Stephanie Campus, Henderson",
+   "time": "10am–2pm",
+   "free": true,
+   "source": "https://www.somersetstephanie.org/apps/news/show_news.jsp?REC_ID=1039690&id=0",
+   "date": "2026-12-12",
+   "description": "A school community holiday market with fresh food, herbs, handmade crafts and finds from student and family vendors, supporting One Voice's clean-water work.",
+   "id": "he-somerset-stephanie-winter-craft-market",
+   "lat": 36.03239,
+   "lng": -115.04696
   }
  ],
  "center": [

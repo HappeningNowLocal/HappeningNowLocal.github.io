@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-11-18",
+ "checked": "2026-11-20",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -38,7 +38,9 @@
    "know": [
     "First-come, first-served seating; donations appreciated."
    ],
-   "id": "st-concerts-at-the-electric-color-country-c"
+   "id": "st-concerts-at-the-electric-color-country-c",
+   "lat": 37.10821,
+   "lng": -113.58673
   },
   {
    "name": "Kickoff to Christmas",
@@ -125,50 +127,6 @@
    "lng": -113.58231
   },
   {
-   "name": "Movie Meetup at Sand Hollow",
-   "category": "Movies & Music",
-   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
-   "time": "7pm–8:30pm",
-   "free": false,
-   "source": "https://stateparks.utah.gov/event/movie-meetup-10/",
-   "price": "Park entry",
-   "date": "2026-11-18",
-   "note": "Outdoor movie; food vendors. Weather dependent.",
-   "description": "Sand Hollow State Park hosts an outdoor movie night; bring blankets and chairs. Food vendors will be on site, so come early for snacks.",
-   "id": "st-movie-meetup-at-sand-hollow-2026-11-18",
-   "lat": 37.11296,
-   "lng": -113.3748
-  },
-  {
-   "name": "Every Kid Outdoors: Share Nature with a Friend",
-   "category": "Family",
-   "place": "Sand Hollow State Park",
-   "time": "2pm–3pm",
-   "free": false,
-   "source": "https://stateparks.utah.gov/event/eko-share-nature-with-a-friend-2/",
-   "price": "Park entry",
-   "date": "2026-11-21",
-   "note": "Kids earn an EKO sticker.",
-   "description": "Join a park ranger for fun in the sand as part of the Share Nature With A Friend 'Every Kid Outdoors' challenge, and walk away with an EKO sticker.",
-   "id": "st-every-kid-outdoors-share-nature-with-a-fri",
-   "lat": 37.11296,
-   "lng": -113.3748
-  },
-  {
-   "name": "Full Moon Stroll",
-   "category": "Outdoors & Nature",
-   "place": "Sand Hollow State Park beach",
-   "time": "6pm–7:15pm",
-   "free": false,
-   "source": "https://stateparks.utah.gov/event/full-moon-stroll-3/",
-   "price": "Park entry",
-   "date": "2026-11-25",
-   "description": "Join a park ranger for a chat about the full moon while strolling along Sand Hollow's beach.",
-   "id": "st-full-moon-stroll-2026-11-25",
-   "lat": 37.11296,
-   "lng": -113.3748
-  },
-  {
    "name": "Holiday Lights at Red Hills Desert Garden",
    "category": "Holiday",
    "place": "Red Hills Desert Garden",
@@ -204,33 +162,6 @@
    "lng": -113.65873
   },
   {
-   "name": "Ivins Community Holiday Youth Market",
-   "category": "Market",
-   "place": "Mojave Estates Park, Ivins",
-   "time": "9am–1pm",
-   "free": true,
-   "source": "https://events.greaterzion.com/event/ivins-community-holiday-youth-market/",
-   "date": "2026-11-21",
-   "note": "Free.",
-   "description": "Ivins Community Holiday Youth Market at Mojave Estates Park, Ivins. Free.",
-   "id": "st-ivins-community-holiday-youth-market",
-   "lat": 37.16242,
-   "lng": -113.67978
-  },
-  {
-   "name": "Artisan Holiday Market",
-   "category": "Market",
-   "place": "Heritage Hall, Washington",
-   "time": "See site",
-   "free": true,
-   "source": "https://www.washingtoncityartscouncil.com/event-details/artisan-holiday-market-2",
-   "date": "2026-11-27",
-   "end": "2026-11-28",
-   "note": "Free.",
-   "description": "Artisan Holiday Market at Heritage Hall, Washington. Free.",
-   "id": "st-artisan-holiday-market"
-  },
-  {
    "name": "Christmas in Dixie Tree Lighting",
    "category": "Holiday",
    "place": "Veterans Park, Washington",
@@ -247,13 +178,13 @@
   {
    "name": "Samichlaus Abend",
    "category": "Holiday",
-   "place": "Across from Santa Clara Town Hall",
-   "time": "Evening",
+   "place": "Grass across from Santa Clara Town Hall, 2603 Santa Clara Dr",
+   "time": "7pm",
    "free": true,
    "source": "https://www.santaclarautah.gov/samichlaus-abend/",
    "date": "2026-12-06",
    "note": "Free.",
-   "description": "Samichlaus Abend at Across from Santa Clara Town Hall. Free.",
+   "description": "Santa Clara's Swiss Santa Night: the community welcomes Samichlaus (Swiss Santa) with complimentary hot chocolate and donuts, the town tree lighting and the annual collectible Christmas ornament for sale.",
    "id": "st-samichlaus-abend",
    "lat": 37.133,
    "lng": -113.654
@@ -268,7 +199,9 @@
    "date": "2026-12-07",
    "note": "Free.",
    "description": "Pearl Harbor & USS Utah Remembrance at Heritage Hall, Washington. Free.",
-   "id": "st-pearl-harbor-uss-utah-remembrance"
+   "id": "st-pearl-harbor-uss-utah-remembrance",
+   "lat": 37.13216,
+   "lng": -113.5098
   },
   {
    "name": "Washington City New Year's Eve Fireworks",
@@ -306,52 +239,9 @@
    "date": "2027-01-16",
    "note": "Free.",
    "description": "St. George Heritage Day (165th Birthday) at St. George Social Hall. Free.",
-   "id": "st-st-george-heritage-day-165th-birthday"
-  },
-  {
-   "category": "Outdoors & Nature",
-   "place": "Upper Galoot Picnic Area, Snow Canyon State Park",
-   "free": false,
-   "price": "Park entry",
-   "lat": 37.1957,
-   "lng": -113.64952,
-   "name": "Lunch and Learn at Snow Canyon",
-   "time": "12pm–1pm",
-   "source": "https://stateparks.utah.gov/event/lunch-and-learn/2026-11-20/",
-   "date": "2026-11-20",
-   "note": "Bring your lunch; topic changes each month.",
-   "description": "Pack a lunch and join a Snow Canyon naturalist at Upper Galoot Picnic Area to learn what makes the park unique. Topics change monthly.",
-   "id": "st-lunch-and-learn-at-snow-canyon-2026-11-20"
-  },
-  {
-   "category": "Outdoors & Nature",
-   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins",
-   "free": false,
-   "price": "Park entry",
-   "lat": 37.1957,
-   "lng": -113.64952,
-   "name": "Nature's Bounty Guided Hike",
-   "time": "9am–11am",
-   "source": "https://stateparks.utah.gov/event/natures-bounty/",
-   "date": "2026-11-21",
-   "note": "Registration required via Snow Canyon Visitor Center (435) 628-2255.",
-   "description": "A moderate ranger-led hike exploring human and plant relationships on Snow Canyon trails. Registration is required through the visitor center.",
-   "id": "st-natures-bounty-guided-hike-2026-11-21"
-  },
-  {
-   "category": "Outdoors & Nature",
-   "place": "Sand Dunes Picnic Area, Snow Canyon State Park",
-   "free": false,
-   "price": "Park entry",
-   "lat": 37.1957,
-   "lng": -113.64952,
-   "name": "Stretch and Sketch at Snow Canyon",
-   "time": "9am–10am",
-   "source": "https://stateparks.utah.gov/event/stretch-and-sketch/",
-   "date": "2026-11-28",
-   "note": "Bring a notebook and sketching utensil.",
-   "description": "Guided stretches and nature journaling at Sand Dunes Picnic Area in Snow Canyon. Bring a half-filled notebook and something to write or sketch with.",
-   "id": "st-stretch-and-sketch-at-snow-canyon-2026-11-28"
+   "id": "st-st-george-heritage-day-165th-birthday",
+   "lat": 37.11166,
+   "lng": -113.58186
   },
   {
    "category": "Outdoors & Nature",
@@ -367,23 +257,6 @@
    "note": "Bring your lunch; topic changes each month.",
    "description": "Pack a lunch and join a Snow Canyon naturalist at Upper Galoot Picnic Area to learn what makes the park unique. Topics change monthly.",
    "id": "st-lunch-and-learn-at-snow-canyon-2026-12-18"
-  },
-  {
-   "name": "Jubilee of Trees",
-   "category": "Holiday",
-   "place": "Dixie Convention Center, 1835 Convention Center Dr",
-   "time": "Wed/Thu/Sat 11am–9pm; Fri 11am–2pm",
-   "free": false,
-   "price": "See source (tickets on sale Nov 1)",
-   "source": "https://intermountainhealthcare.org/give/fundraising-events/jubilee-of-trees",
-   "date": "2026-11-18",
-   "end": "2026-11-21",
-   "note": "Designer trees and wreaths benefiting St. George Regional Hospital. Gala Dinner & Auction Fri Nov 20.",
-   "description": "Intermountain Health Foundation's Jubilee of Trees fills the Dixie Convention Center with professionally decorated trees and wreaths sold and auctioned to fund care at St. George Regional Hospital. Public hours Wed/Thu/Sat 11am–9pm; Friday closes at 2pm for the Gala.",
-   "id": "st-jubilee-of-trees-2026-11-18",
-   "convention": true,
-   "lat": 37.07713,
-   "lng": -113.5822
   },
   {
    "name": "Utah Tech Trailblazer Tree Lighting",
@@ -415,37 +288,6 @@
    "lng": -113.584
   },
   {
-   "name": "Roam Wild Food Fest",
-   "category": "Festival",
-   "place": "Historic Downtown St. George",
-   "time": "See site",
-   "free": false,
-   "source": "https://roamwildmarket.com/",
-   "price": "Price not listed",
-   "date": "2026-11-20",
-   "end": "2026-11-21",
-   "note": "Fri–Sat Nov 20–21. Hours and admission not listed.",
-   "description": "The November edition of the Roam Wild monthly market series in Historic Downtown St. George, with artisans, food vendors and live music.",
-   "id": "st-roam-wild-food-fest-2026-11-20"
-  },
-  {
-   "name": "Kanab Christmas Light Parade & Festival",
-   "category": "Holiday",
-   "place": "Downtown Kanab, UT (Kanab Center and US-89)",
-   "time": "Market 5pm–8pm; parade 7pm",
-   "free": false,
-   "source": "https://www.visitsouthernutah.com/kanabs-christmas-light-parade-and-festival/",
-   "price": "Price not listed",
-   "date": "2026-11-28",
-   "note": "Kanab, UT, about 80 miles east of St. George. Admission not stated. Mountain time.",
-   "description": "Kanab's holiday festival with a Mistletoe Market and food vendors (5–8pm), kids' activities and an ice rink (5–9pm), the tree lighting at 6:45pm and a light parade along US-89 at 7pm. This year's theme is Red & White Christmas.",
-   "know": [
-    "Tree lighting 6:45pm; parade 7pm along Hwy 89 between 200 S and 200 W.",
-    "Christmas concert 7:30–8:30pm."
-   ],
-   "id": "st-kanab-christmas-light-parade-festival-2026-11-28"
-  },
-  {
    "name": "Roam Wild Night Market",
    "category": "Market",
    "place": "Historic Downtown St. George",
@@ -457,7 +299,9 @@
    "end": "2027-01-23",
    "note": "Fri–Sat Jan 22–23, 2027. Hours and admission not listed.",
    "description": "The January Roam Night Market in the Roam Wild monthly series in Historic Downtown St. George.",
-   "id": "st-roam-wild-night-market-2027-01-22"
+   "id": "st-roam-wild-night-market-2027-01-22",
+   "lat": 37.10725,
+   "lng": -113.58492
   },
   {
    "name": "George Streetfest (First Friday)",
@@ -469,7 +313,9 @@
    "date": "2026-12-04",
    "note": "Season finale. Free street festival with live music, food trucks and makers.",
    "description": "A free monthly street festival that fills Main Street, Tabernacle Street and Green Gate Village with live music on several stages, food trucks, artisan and maker vendors, a gallery art walk and family activities.",
-   "id": "st-george-streetfest-first-friday"
+   "id": "st-george-streetfest-first-friday",
+   "lat": 37.10725,
+   "lng": -113.58492
   },
   {
    "name": "Live Nativity at Staheli Family Farm",
@@ -563,8 +409,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-11-27",
-     "2026-11-28",
      "2026-12-03",
      "2026-12-04",
      "2026-12-05",
@@ -635,14 +479,6 @@
    "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
    "rule": {
     "dates": [
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-21",
-     "2026-11-23",
-     "2026-11-24",
-     "2026-11-25",
-     "2026-11-28",
      "2026-11-30",
      "2026-12-01",
      "2026-12-02",
@@ -658,20 +494,6 @@
    "id": "st-artist-s-choice-southern-utah-art-guild",
    "lat": 37.11352,
    "lng": -113.57905
-  },
-  {
-   "name": "Chamber Thanksgiving Turkey Giveaway",
-   "category": "Family",
-   "place": "St. George Area Chamber of Commerce, 40 S 100 E",
-   "time": "10am–1pm",
-   "free": true,
-   "source": "https://sgwom.com/events/st-george-area-chamber-thanksgiving-turkey-giveaway-2026/",
-   "date": "2026-11-20",
-   "note": "300 grocery gift cards, first come, first served.",
-   "description": "The chamber's third annual Thanksgiving giveaway and open house. Bring non-perishable food to donate to the Utah Food Bank and Switchpoint.",
-   "id": "st-chamber-thanksgiving-turkey-giveaway",
-   "lat": 37.09886,
-   "lng": -113.58124
   },
   {
    "name": "Southern Utah Funday Market",
@@ -694,35 +516,6 @@
    "id": "st-southern-utah-funday-market",
    "lat": 37.10955,
    "lng": -113.59379
-  },
-  {
-   "name": "Community Thanksgiving Dinner at Red Rock Canyon School",
-   "category": "Holiday",
-   "place": "Red Rock Canyon School, 747 E St. George Blvd",
-   "time": "11am–4pm",
-   "free": true,
-   "source": "https://sgwom.com/events/community-thanksgiving-dinner-at-red-rock-canyon-school-2026/",
-   "date": "2026-11-26",
-   "note": "Free; everyone welcome.",
-   "description": "The 53rd annual free community Thanksgiving dinner, hosted by the Habibian family since 1973. Last year it served more than 3,000 meals.",
-   "id": "st-community-thanksgiving-dinner-at-red-roc",
-   "lat": 37.10971,
-   "lng": -113.56743
-  },
-  {
-   "name": "The Gobbler 10K, 5K & Kids 1K",
-   "category": "Outdoors & Nature",
-   "place": "Tech Ridge Pavilion, 475 Donlee Dr",
-   "time": "8am",
-   "free": false,
-   "price": "$25–$47",
-   "source": "https://sgwom.com/events/the-gobbler-10k-5k-and-kids-1k-thanksgiving-run-2026/",
-   "date": "2026-11-26",
-   "note": "Event opens 7am; races start 8am.",
-   "description": "St. George's Thanksgiving morning race around Tech Ridge. Strollers and leashed dogs are welcome, and finishers get a medal and a small pie.",
-   "id": "st-the-gobbler-10k-5k-kids-1k",
-   "lat": 37.09728,
-   "lng": -113.59411
   },
   {
    "name": "First Friday at Kayenta",
@@ -772,8 +565,6 @@
    "category": "Movies & Music",
    "rule": {
     "dates": [
-     "2026-11-21",
-     "2026-11-28",
      "2026-12-05",
      "2026-12-19",
      "2026-12-26"
@@ -920,6 +711,37 @@
    "id": "st-electric-film-series-december-2026-12-15",
    "lat": 37.10821,
    "lng": -113.58673
+  },
+  {
+   "name": "Santa Clara Adventsfenster (Advent Windows)",
+   "category": "Holiday",
+   "place": "Homes and businesses across Santa Clara (start at City Hall, 2603 Santa Clara Dr)",
+   "time": "New window revealed nightly at 7pm",
+   "free": true,
+   "source": "https://www.santaclarautah.gov/adventsfenster/",
+   "date": "2026-12-01",
+   "end": "2026-12-24",
+   "description": "A Swiss-inspired countdown to Christmas: each evening from Dec 1 to 24 a newly decorated window at a different Santa Clara home or business is unveiled at 7pm, building a town-wide holiday display.",
+   "know": [
+    "The city posts each night's window address on its Adventsfenster schedule."
+   ],
+   "id": "st-santa-clara-adventsfenster-advent-window",
+   "lat": 37.12879,
+   "lng": -113.64507
+  },
+  {
+   "name": "Light the World Giving Machines at Red Cliffs Mall",
+   "category": "Holiday",
+   "place": "Red Cliffs Mall, 1770 E. Red Cliffs Dr",
+   "time": "Mall hours",
+   "free": true,
+   "source": "https://www.stgeorgeutah.com/life/st-george-one-of-125-cities-worldwide-to-host-light-the-world-giving-machines-this/article_9b23d5c3-3a9b-460e-b1e1-e209f9710a17.html",
+   "date": "2026-11-20",
+   "end": "2026-12-31",
+   "description": "Charity vending machines where shoppers buy clothing, food, hygiene kits, school supplies and more for local and global nonprofits; 100% of each donation goes to the charities.",
+   "id": "st-light-the-world-giving-machines-at-red-c",
+   "lat": 37.11599,
+   "lng": -113.54562
   }
  ],
  "center": [
