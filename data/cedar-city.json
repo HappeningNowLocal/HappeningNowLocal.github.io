@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -455,6 +455,36 @@
    "id": "ce-the-community-nutcracker",
    "lat": 37.71243,
    "lng": -113.06668
+  },
+  {
+   "name": "Cedar City Christmas Lane",
+   "category": "Holiday",
+   "place": "400 E 1250 North, Cedar City",
+   "time": "Nightly after dark",
+   "free": true,
+   "source": "https://cedarcitytimes.com/cedar-citys-christmas-lane-plans-nov-27-walk-through-opening-drive-through-nights-through-dec-31/",
+   "date": "2026-11-30",
+   "end": "2026-12-31",
+   "note": "Free drive-through nightly through Dec 31.",
+   "description": "A community light display you can drive through for free every night through New Year's Eve.",
+   "id": "ce-cedar-city-christmas-lane",
+   "lat": 37.69963,
+   "lng": -113.05585,
+   "featured": true,
+   "why": "Free nightly drive-through lights"
+  },
+  {
+   "name": "Spirit of Christmas Festival",
+   "category": "Holiday",
+   "place": "Stratum Real Estate, 365 S Main St, Cedar City",
+   "time": "1pm–5pm",
+   "free": true,
+   "source": "https://go-do.live/event/spirit-of-christmas-festival-stratum-real-estate-office-cedar-city-ut-b3159ae31194c915/",
+   "date": "2026-12-12",
+   "description": "The 11th annual free holiday festival on Main Street with treats, kids' crafts and visits with Santa.",
+   "id": "ce-spirit-of-christmas-festival",
+   "lat": 37.69079,
+   "lng": -113.06198
   }
  ],
  "center": [

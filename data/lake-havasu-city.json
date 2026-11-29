@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "center": [
   34.4839,
   -114.3225
@@ -268,7 +268,7 @@
    "free": true,
    "source": "https://riverscenemagazine.com/events/the-night-market-3/",
    "date": "2026-12-04",
-   "note": "Free to attend. Held with First Friday Havasu downtown.",
+   "note": "Free to attend. Dec 4 is \"The Most Wonderful Friday of the Year\" downtown, with a tree lighting at 6:30pm at Main Street Commons.",
    "description": "Havasu Together's evening market of local vendors, makers and food with live music, held alongside First Friday Havasu, downtown's monthly celebration of local art, music and food.",
    "id": "lh-the-night-market-2026-12-04",
    "lat": 34.47474,
@@ -353,6 +353,21 @@
    "id": "lh-missing-gingerbread-people-hunt",
    "lat": 34.47381,
    "lng": -114.34461
+  },
+  {
+   "name": "Sledding with Santa",
+   "category": "Holiday",
+   "place": "Rotary Community Skatepark, 1400 S Smoketree Ave, Lake Havasu City",
+   "time": "5pm–7pm",
+   "free": true,
+   "source": "https://riverscenemagazine.com/events/sledding-with-santa-6/",
+   "date": "2026-12-18",
+   "description": "Lake Havasu City Parks and Recreation's annual evening of sledding, hot cocoa, crafts and pictures with Santa.",
+   "id": "lh-sledding-with-santa",
+   "lat": 34.46767,
+   "lng": -114.33992,
+   "featured": true,
+   "why": "Real sledding in the desert"
   }
  ]
 }

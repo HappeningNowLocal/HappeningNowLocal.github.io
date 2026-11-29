@@ -264,6 +264,19 @@
    "id": "lau-new-year-s-eve-storytime-celebration",
    "lat": 35.14551,
    "lng": -114.62487
+  },
+  {
+   "name": "Jingle & Mingle Kids' Holiday Party",
+   "category": "Family",
+   "place": "Bullhead City Library, 1170 Hancock Rd, Bullhead City",
+   "time": "2pm–4pm",
+   "free": true,
+   "source": "https://www.mohavecountylibrary.us/2026-holiday-events/",
+   "date": "2026-12-04",
+   "description": "A free holiday party for kids at the Bullhead City Library.",
+   "id": "lau-jingle-mingle-kids-holiday-party",
+   "lat": 35.10784,
+   "lng": -114.60634
   }
  ],
  "center": [

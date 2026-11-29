@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -311,6 +311,32 @@
    "id": "hu-story-time-christmas-party-at-hurricane",
    "lat": 37.17503,
    "lng": -113.28989
+  },
+  {
+   "name": "Toquerville Tree Lighting",
+   "category": "Holiday",
+   "place": "Toquerville City Hall, 212 N Toquerville Blvd, Toquerville",
+   "time": "7pm",
+   "free": true,
+   "source": "https://www.toquerville.utah.gov/media/4081",
+   "date": "2026-11-30",
+   "description": "Toquerville's community Christmas tree lighting at City Hall.",
+   "id": "hu-toquerville-tree-lighting",
+   "lat": 37.25495,
+   "lng": -113.28456
+  },
+  {
+   "name": "Toquerville Wreaths Across America",
+   "category": "Holiday",
+   "place": "Toquerville Cemetery, 1200 S Toquer Blvd, Toquerville",
+   "time": "10am",
+   "free": true,
+   "source": "https://www.wreathsacrossamerica.org/pages/161449/Overview/?relatedId=47561",
+   "date": "2026-12-19",
+   "description": "A ceremony laying wreaths on veterans' graves for National Wreaths Across America Day; volunteers welcome.",
+   "id": "hu-toquerville-wreaths-across-america",
+   "lat": 37.22812,
+   "lng": -113.28251
   }
  ],
  "center": [

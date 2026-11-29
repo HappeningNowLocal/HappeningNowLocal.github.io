@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Bighorn Sheep Guzzler Cleanup",
@@ -110,14 +110,16 @@
   {
    "name": "Santa's Picture Party",
    "category": "Holiday",
-   "place": "Bicentennial Park Gazebo, Boulder City",
+   "place": "Bicentennial Park Gazebo, 999 Colorado St, Boulder City",
    "time": "11am–1pm",
    "free": true,
    "source": "https://www.chamberorganizer.com/Calendar/moreinfo.php?eventid=210917",
    "date": "2026-12-05",
    "note": "Free.",
    "description": "Santa's Picture Party at Bicentennial Park Gazebo, Boulder City. Free.",
-   "id": "bc-santa-s-picture-party"
+   "id": "bc-santa-s-picture-party",
+   "lat": 35.97954,
+   "lng": -114.8339
   },
   {
    "name": "Santa's Electric Night Parade",
@@ -394,6 +396,35 @@
    "id": "bc-story-time-trains",
    "lat": 35.97882,
    "lng": -114.84508
+  },
+  {
+   "name": "48th Annual Parade of Lights",
+   "category": "Holiday",
+   "place": "Boulder Beach, Lake Mead National Recreation Area",
+   "time": "6:15pm (voting 5pm–8pm)",
+   "free": true,
+   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
+   "date": "2026-12-05",
+   "note": "Lake Mead entrance fee may apply.",
+   "description": "Decorated boats cruise past Boulder Beach in Lake Mead's long-running holiday boat parade; watch from the shore and vote for your favorite.",
+   "id": "bc-48th-annual-parade-of-lights",
+   "lat": 36.03607,
+   "lng": -114.80194,
+   "featured": true,
+   "why": "Big annual Lake Mead boat parade"
+  },
+  {
+   "name": "Christmas Toy Drive Car Show",
+   "category": "Holiday",
+   "place": "Travel Nevada Adventure Center, 102 Nevada Way, Boulder City",
+   "time": "9am–1pm",
+   "free": true,
+   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
+   "date": "2026-12-05",
+   "description": "A classic car show that doubles as a toy drive; bring a $20 toy or gift card to get raffle tickets.",
+   "id": "bc-christmas-toy-drive-car-show",
+   "lat": 35.98812,
+   "lng": -114.83105
   }
  ],
  "center": [

@@ -16,8 +16,14 @@ CATS = {"Holiday", "Market", "Outdoors & Nature", "Shows & Expos", "Family", "Fe
         "Art & Craft", "Movies & Music", "Food"}
 RULE_KEYS = {"dow", "dates", "from", "until", "nth", "skip"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-# Personal info that must never appear on this site.
-BANNED = re.compile(r"sam'?s ?table|samstable|sam greene|greene", re.I)
+# Personal terms that must never appear on this site. Kept outside the repo
+# (one regex per line) so the list itself is not published.
+_BP = os.environ.get("HNL_BANNED", "/workspace/happeningnow-private/banned.txt")
+_BT = [l.strip() for l in open(_BP)] if os.path.exists(_BP) else []
+_BT = [t for t in _BT if t and not t.startswith("#")]
+if not _BT:
+    print(f"WARNING: banned-terms file {_BP} missing; personal-info check skipped")
+BANNED = re.compile("|".join(_BT), re.I) if _BT else re.compile(r"(?!x)x")
 MAX_FEATURED = 6   # per city
 
 args = sys.argv[1:]

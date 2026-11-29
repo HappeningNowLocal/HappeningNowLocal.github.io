@@ -1,6 +1,6 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-11-20",
+ "checked": "2026-11-29",
  "events": [
   {
    "name": "Mingle Jingle Christmas Bazaar",
@@ -277,6 +277,81 @@
    "id": "ki-arizona-collectibles-and-firearms-show",
    "lat": 35.2105,
    "lng": -114.02902
+  },
+  {
+   "name": "Kingman Farmers Market at Thunder-Rode",
+   "category": "Market",
+   "place": "Thunder-Rode Event Center, 102 E Beale St, Kingman",
+   "time": "9am",
+   "free": true,
+   "source": "https://www.explorekingman.com/2026-event-kingman-farmers-market-at-thunder-rode",
+   "rule": {
+    "dates": [
+     "2026-12-05",
+     "2026-12-12",
+     "2026-12-19",
+     "2026-12-26"
+    ]
+   },
+   "note": "Saturdays in December.",
+   "description": "A nonprofit Saturday farmers market downtown with local produce, baked goods and handmade items.",
+   "id": "ki-kingman-farmers-market-at-thunder-rode",
+   "lat": 35.18755,
+   "lng": -114.04291
+  },
+  {
+   "name": "Crafts, Cookies & Caroling with Mrs. Claus",
+   "category": "Family",
+   "place": "Centennial Park Community Center, 3345 Harrison St, Kingman",
+   "time": "9:30am–12pm (ages 5–7); 12:30pm–3pm (ages 7–9)",
+   "free": false,
+   "source": "https://www.explorekingman.com/2026-12-event-crafts-cookies-and-caroling",
+   "date": "2026-12-12",
+   "price": "$45; registration required",
+   "description": "A Kingman Parks & Rec holiday workshop where kids make crafts, decorate cookies and sing carols with Mrs. Claus.",
+   "id": "ki-crafts-cookies-caroling-with-mrs-claus",
+   "lat": 35.22367,
+   "lng": -114.02487
+  },
+  {
+   "name": "Santa at the Kingman Railroad Museum",
+   "category": "Holiday",
+   "place": "Kingman Railroad Museum, 402 E Andy Devine Ave",
+   "time": "4pm",
+   "free": true,
+   "source": "https://www.explorekingman.com/2026-12-event-santa-at-the-kingman-railroad-museum",
+   "date": "2026-12-20",
+   "note": "Free; donations welcome.",
+   "description": "Santa visits the railroad museum in the historic Powerhouse area, with a free gift for kids while supplies last.",
+   "id": "ki-santa-at-the-kingman-railroad-museum",
+   "lat": 35.18825,
+   "lng": -114.05251
+  },
+  {
+   "name": "Wreaths Across America – Kingman",
+   "category": "Holiday",
+   "place": "Mountain View Cemetery, 1301 Stockton Hill Rd, Kingman",
+   "time": "10am",
+   "free": true,
+   "source": "https://www.explorekingman.com/2026-12-event-wreaths-across-america",
+   "date": "2026-12-19",
+   "description": "A community ceremony placing wreaths on veterans' graves as part of National Wreaths Across America Day; volunteers welcome.",
+   "id": "ki-wreaths-across-america-kingman",
+   "lat": 35.20076,
+   "lng": -114.03312
+  },
+  {
+   "name": "Sale-A-Brations Vendor Fair",
+   "category": "Market",
+   "place": "Beale Celebrations, 201 N 4th St, Kingman",
+   "time": "10am",
+   "free": true,
+   "source": "https://www.explorekingman.com/2026-event-sale-a-brations-vendor-fair",
+   "date": "2026-12-12",
+   "description": "A holiday vendor fair downtown with local crafters and small businesses, good for gift shopping.",
+   "id": "ki-sale-a-brations-vendor-fair",
+   "lat": 35.18974,
+   "lng": -114.05301
   }
  ],
  "center": [

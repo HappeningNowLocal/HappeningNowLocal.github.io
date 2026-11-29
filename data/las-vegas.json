@@ -2419,6 +2419,20 @@
    "id": "la-new-year-s-at-noon-at-sahara-west-librar",
    "lat": 36.14505,
    "lng": -115.30547
+  },
+  {
+   "name": "Holiday Float Fest",
+   "category": "Family",
+   "place": "Municipal Pool, 431 E Bonanza Rd",
+   "time": "12:30pm–2:30pm",
+   "free": false,
+   "source": "https://lasvegassun.com/news/2026/nov/18/las-vegas-henderson-fill-holiday-calendars-with-fr/",
+   "date": "2026-12-05",
+   "price": "$5 per person",
+   "description": "A holiday pool party debuting an in-water inflatable trampoline (swim test required), plus deck and shallow-water games for non-swimmers.",
+   "id": "la-holiday-float-fest",
+   "lat": 36.17484,
+   "lng": -115.13929
   }
  ],
  "center": [

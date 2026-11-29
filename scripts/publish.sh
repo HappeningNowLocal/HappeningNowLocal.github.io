@@ -2,7 +2,7 @@
 # Validate, commit and push Happening Now Local, then switch gh back.
 # Usage: scripts/publish.sh "Commit message"
 # Why: the Nov 20/22 refresh edits never went live because gh's active account
-# was SamsTableKitchen, so `git push` got a 403 and the run stopped with a dirty tree.
+# was a different account, so `git push` got a 403 and the run stopped with a dirty tree.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 msg="${1:?commit message required}"

@@ -990,6 +990,36 @@
    "lng": -115.04239,
    "featured": true,
    "why": "Free and family-friendly"
+  },
+  {
+   "name": "Heritage Holidays at Clark County Museum",
+   "category": "Holiday",
+   "place": "Clark County Museum, 1830 S Boulder Hwy, Henderson",
+   "time": "5pm–8pm",
+   "free": true,
+   "source": "https://www.clarkcountynv.gov/news/111626-heritage-holidays",
+   "date": "2026-12-11",
+   "end": "2026-12-12",
+   "description": "The only nights you can see Heritage Street's historic homes lit up for the holidays, with strolling carolers, a kids' craft tent, Santa and hot chocolate.",
+   "id": "he-heritage-holidays-at-clark-county-museum",
+   "lat": 35.99877,
+   "lng": -114.93595,
+   "featured": true,
+   "why": "Historic homes lit up, 2 nights only"
+  },
+  {
+   "name": "Winter Solstice Festival at the Bird Preserve",
+   "category": "Outdoors & Nature",
+   "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr",
+   "time": "2pm–4pm",
+   "free": false,
+   "source": "https://lasvegassun.com/news/2026/nov/18/las-vegas-henderson-fill-holiday-calendars-with-fr/",
+   "date": "2026-12-20",
+   "price": "$15; registration required (ages 8+)",
+   "description": "A self-guided, after-hours visit to the bird preserve with seasonal crafts and refreshments.",
+   "id": "he-winter-solstice-festival-at-the-bird-pre",
+   "lat": 36.07102,
+   "lng": -115.01013
   }
  ],
  "center": [

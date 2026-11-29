@@ -68,7 +68,13 @@ function renderPop(){const el=$("#pop");if(!el)return;if(st.view!="list"){el.hid
  o.sort((x,y)=>x.d-y.d||x.ev.name.localeCompare(y.ev.name));if(!o.length){el.hidden=true;return}el.hidden=false;const t0=today();
  const rel=d=>{const n=Math.round((d-t0)/864e5);return n<=0?"Today":n==1?"Tomorrow":n<7?D[d.getDay()]:`${D[d.getDay()]}, ${M[d.getMonth()]} ${d.getDate()}`};
  el.innerHTML=`<div class="wk-h"><div><h2>Don't miss</h2><p>Popular events in ${esc(cityPhrase())} over the next few weeks</p></div></div><div class="pop-row">${o.slice(0,8).map(({ev:e,d})=>`<article class="popc card" tabindex="0" role="button" aria-haspopup="dialog" data-id="${e.id}" data-d="${iso(d)}" style="--c:${CV[e.category]||"var(--c-festival)"}"><div class="popc-top"><span class="popc-ico" aria-hidden="true">${CI[e.category]||"📍"}</span><span class="popc-d">${rel(d)}</span></div><span class="popc-why">★ ${esc(e.why||"Popular")}</span><h3>${esc(e.name)}</h3><span class="wk-p">${I.pin}${esc(e.place)}</span><span class="wk-f">${e._c&&st.cities.length>1?`<span class="tag">${esc((CITY_NAME[e._c]||"").split(",")[0])}</span>`:""}${isFree(e)?'<span class="price free">Free</span>':""}</span></article>`).join("")}</div>`}
-function renderQuick(){const el=$("#qcats");if(!el)return;el.innerHTML=QC.map(([k,l])=>{const on=k=="weekend"?st.tab=="weekend":k=="free"?st.free:st.cat==k;return `<button type="button" class="qchip" data-q="${esc(k)}" aria-pressed="${on}">${k=="weekend"?"📅 ":k=="free"?"":(CI[k]||"")+" "}${l}</button>`}).join("")}
+function renderQuick(){const el=$("#qcats");if(!el)return;const qk=QC.map(x=>x[0]),ex=[];
+ if(st.tab=="week"||st.tab=="month")ex.push(["when",st.tab=="week"?"Next 7 days":"This month"]);
+ if(st.cat!="All"&&!qk.includes(st.cat))ex.push(["cat",(CI[st.cat]||"")+" "+st.cat]);
+ if(st.near)ex.push(["near","Near me"]);if(st.conv)ex.push(["conv","Convention shows"]);
+ const any=ex.length||st.cat!="All"||st.free||(st.tab=="weekend"&&!st.auto);
+ const x='<span class="qx" aria-hidden="true">×</span>';
+ el.innerHTML=(any?`<button type="button" class="qchip qclear" data-act="clear">Clear all</button>`:"")+ex.map(([k,l])=>`<button type="button" class="qchip" data-x="${k}" aria-pressed="true" aria-label="Remove filter: ${esc(l.trim())}">${esc(l.trim())}${x}</button>`).join("")+QC.map(([k,l])=>{const on=k=="weekend"?st.tab=="weekend":k=="free"?st.free:st.cat==k;return `<button type="button" class="qchip" data-q="${esc(k)}" aria-pressed="${on}">${k=="weekend"?"📅 ":k=="free"?"":(CI[k]||"")+" "}${l}${on?x:""}</button>`}).join("");if(any&&!el.dataset.any)el.scrollLeft=0;el.dataset.any=any?"1":""}
 function cityPhrase(){if(!ALL.length||st.cities.length==allIds().length)return "all locations";if(st.state)return ST_NAME[st.state];if(st.cities.length==1)return (CITY_NAME[st.cities[0]]||"").split(",")[0];if(st.cities.length==2)return st.cities.map(c=>(CITY_NAME[c]||c).split(",")[0]).join(" and ");return st.cities.length+" cities"}
 function renderWk(){const el=$("#wk");if(!el)return;if(st.view!="list"){el.hidden=true;return}
  const o=[];const seen=new Set();st.events.filter(e=>pass(e)&&!e.industry).forEach(ev=>{const[a,b]=wkRange(evTz(ev));for(let d=new Date(a);d<=b;d=add(d,1))if(on(ev,d)&&!seen.has(ev.id)){seen.add(ev.id);o.push({ev,d:new Date(d)})}});
@@ -97,7 +103,7 @@ function updateChips(){const el=$("#activeFilters"),n=$("#filtN");if(n){const c=
  if(st.free)chips.push(`<button type="button" class="achip" data-x="free">Free <span aria-hidden="true">×</span></button>`);
  if(st.near)chips.push(`<button type="button" class="achip" data-x="near">Near me <span aria-hidden="true">×</span></button>`);
  if(st.conv)chips.push(`<button type="button" class="achip" data-x="conv">Convention shows <span aria-hidden="true">×</span></button>`);
- el.innerHTML=chips.join("");el.hidden=!chips.length}
+ el.innerHTML="";el.hidden=true}
 let fd={};
 function snapshotFilt(){fd={tab:st.tab,cat:st.cat,free:st.free,conv:st.conv,near:st.near}}
 function paintFilterSheet(){$$("#fsWhen button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab==fd.tab));
@@ -300,6 +306,6 @@ async function doInstall(){if(BIP){BIP.prompt();const r=await BIP.userChoice;BIP
  if(IOS_SAFARI)show(`${icon}<div><b>Add to your Home Screen</b><span>Tap ${SHARE_I(16)} Share, then <b>Add to Home Screen</b>.</span></div>`);
  el.addEventListener("click",e=>{if(e.target.closest("[data-act=installX]")){el.hidden=true;ls.hnlInstallX="1"}if(e.target.closest("[data-act=install]"))doInstall()})})();
 updSavedCount();
-document.addEventListener("click",e=>{const b=e.target.closest(".qchip");if(!b)return;const k=b.dataset.q;st.auto=false;
+document.addEventListener("click",e=>{const b=e.target.closest(".qchip");if(!b||b.dataset.act)return;st.auto=false;if(b.dataset.x){const x=b.dataset.x;if(x=="when")setTab("today");else if(x=="cat")st.cat="All";else if(x=="near"){st.near=false;const ns=$("#nearSort");if(ns)ns.setAttribute("aria-pressed","false")}else if(x=="conv"){st.conv=false;localStorage.hnlConv="0"}render();return}const k=b.dataset.q;
  if(k=="weekend")setTab(st.tab=="weekend"?"today":"weekend");else if(k=="free")st.free=!st.free;else st.cat=st.cat==k?"All":k;
  if(st.view=="saved")setView("list");else render()});

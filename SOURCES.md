@@ -411,3 +411,18 @@ Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s 
 | SGWOM events | https://sgwom.com/events/ | St. George area event pages (Children's Museum, balloon festival) | Reachable |
 | StGeorge.us events | https://www.stgeorge.us/events/ | St. George annual events (Winter Bird Festival, Washington City NYE fireworks) | Reachable |
 | Las Vegas-Clark County Library JSON | https://events.thelibrarydistrict.org/eeventcaldata?event_type=0&req={"private":false,"date":"YYYY-MM-DD","days":56,"locations":[],"ages":[],"types":[]} | Every LVCCLD branch event (incl. Laughlin Library); filter by keyword | Reachable |
+
+## Added 2026-11-29 (round 2)
+| City | Source | Notes |
+|---|---|---|
+| Kingman | https://www.explorekingman.com/ (event pages) | City visitor site; per-event pages |
+| Boulder City / Laughlin | https://press.lvcva.com/ (Boulder City, Laughlin & Mesquite holiday release) | Parade of Lights, toy drive car show |
+| Cedar City | https://cedarcitytimes.com/ | Local news; Christmas Lane |
+| Cedar City | https://go-do.live/ | Event aggregator; verify against organizer when possible |
+| Hurricane area | https://www.toquerville.utah.gov/ | Toquerville city news |
+| Hurricane / Kingman | https://www.wreathsacrossamerica.org/ | Location pages for Dec 19 ceremonies |
+| Lake Havasu City | https://riverscenemagazine.com/events/ | Local events calendar |
+| Bullhead City (Laughlin) / Kingman / LHC | https://www.mohavecountylibrary.us/2026-holiday-events/ | Library holiday programs |
+| Henderson | https://www.clarkcountynv.gov/news/ | County press releases (Clark County Museum) |
+| Henderson / Las Vegas | https://lasvegassun.com/ (holiday calendar roundups) | Summarizes city calendars |
+| Zion | https://www.nps.gov/planyourvisit/event-details.htm | NPS events API (DEMO_KEY) for ranger programs |

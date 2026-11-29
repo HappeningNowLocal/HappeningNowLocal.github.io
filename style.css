@@ -324,3 +324,6 @@ dialog#sheet::backdrop,dialog#citySheet::backdrop,dialog#suggestSheet::backdrop,
 .empty button.alt{background:var(--surf);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .card .heart{top:6px;right:6px}
 @media(prefers-color-scheme:dark){.popc-why,.pop-f{color:#FDBA8C}.price.free{background:rgba(74,222,128,.12)}.popc-d{color:#1C1A17}}
+.qx{margin-left:6px;font-weight:800;opacity:.8}
+.qclear{background:var(--acc);color:#fff;box-shadow:0 0 0 6px var(--bg);position:sticky;left:0;z-index:2}
+.qclear:hover{box-shadow:0 0 0 6px var(--bg);background:var(--accd)}
