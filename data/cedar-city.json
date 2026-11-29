@@ -485,6 +485,54 @@
    "id": "ce-spirit-of-christmas-festival",
    "lat": 37.69079,
    "lng": -113.06198
+  },
+  {
+   "id": "ce-voices-votes-smithsonian-frontier-homestead-2027",
+   "name": "Voices & Votes: Democracy in America (Smithsonian Exhibit)",
+   "category": "Family",
+   "place": "Frontier Homestead State Park Museum, 635 N Main St",
+   "time": "Mon–Sat 9am–5pm, Sun 10am–4pm",
+   "free": true,
+   "source": "https://www.upr.org/community-calendar/event/the-voices-votes-democracy-in-america-tour-of-utah-11-03-2026-22-16-55",
+   "date": "2027-01-09",
+   "end": "2027-03-28",
+   "note": "Final Utah stop of the Smithsonian traveling exhibit.",
+   "description": "The Smithsonian's traveling Voices & Votes exhibition makes its last Utah stop at Frontier Homestead, paired with local companion exhibits and programs on how Utah's people and stories connect to American democracy. Part of the America250 commemoration.",
+   "lat": 37.68838,
+   "lng": -113.06193
+  },
+  {
+   "id": "ce-utah-farm-food-conference-2027-01-14",
+   "name": "11th Annual Utah Farm & Food Conference",
+   "category": "Food",
+   "place": "Heritage Center, Cedar City",
+   "time": "Multi-day; see organizer",
+   "free": false,
+   "price": "Registration (public farmers market and flapjack breakfast open to all)",
+   "source": "https://www.stgeorgeutah.com/announcements/harvesting-possibilities-11th-annual-utah-farm-food-conference-comes-to-cedar-city-jan-14-16/article_6555f1a4-8c8f-4de7-9494-4704c0f7fdc6.html",
+   "date": "2027-01-14",
+   "end": "2027-01-16",
+   "note": "Theme: Harvesting Possibilities. 300+ attendees.",
+   "description": "Red Acre Center's three-day gathering for farmers, ranchers, gardeners and food lovers, with keynotes, workshops on soil health, permaculture and food preservation, a barn dance, seed exchange and a film screening. The Friday Farmer Flapjack Fundraiser and Saturday State-Wide Farmers' Market are open to the public.",
+   "know": [
+    "Farmer Flapjack Fundraiser open to the public Friday.",
+    "State-Wide Farmers' Market open to the public Saturday."
+   ],
+   "lat": 37.67927,
+   "lng": -113.06059
+  },
+  {
+   "id": "ce-suu-honor-orchestra-concert-2027-01-30",
+   "name": "SUU High School Honor Orchestra Concert",
+   "category": "Movies & Music",
+   "place": "Eccles Music Center, Southern Utah University",
+   "time": "4pm",
+   "free": true,
+   "source": "https://www.suu.edu/pva/music/honororchestra.html",
+   "date": "2027-01-30",
+   "description": "High school musicians from around the region perform with the SUU festival orchestra under Dr. Xun Sun after a day of rehearsals. The concert is free and open to the public.",
+   "lat": 37.67797,
+   "lng": -113.0676
   }
  ],
  "center": [

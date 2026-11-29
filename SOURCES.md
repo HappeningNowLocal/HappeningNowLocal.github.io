@@ -423,6 +423,32 @@ Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s 
 | Hurricane / Kingman | https://www.wreathsacrossamerica.org/ | Location pages for Dec 19 ceremonies |
 | Lake Havasu City | https://riverscenemagazine.com/events/ | Local events calendar |
 | Bullhead City (Laughlin) / Kingman / LHC | https://www.mohavecountylibrary.us/2026-holiday-events/ | Library holiday programs |
-| Henderson | https://www.clarkcountynv.gov/news/ | County press releases (Clark County Museum) |
+| Henderson | https://www.clarkcountynv.gov/newslist | County press releases (Clark County Museum); /news/ now 404s, use /newslist |
 | Henderson / Las Vegas | https://lasvegassun.com/ (holiday calendar roundups) | Summarizes city calendars |
 | Zion | https://www.nps.gov/planyourvisit/event-details.htm | NPS events API (DEMO_KEY) for ranger programs |
+
+## Added 2026-11-29 (Nov 29 scheduled refresh)
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://www.lvhomeshows.com/attendees | Las Vegas Home Show at M Pavilion (Jan) |
+| Henderson | https://www.vegas24seven.com/ | Local news; The District at GVR December events, market closures |
+| Las Vegas | https://www.lasvegasevents.com/signature-events/ | Las Vegas Events signature events (America's Party NYE) |
+| Las Vegas | https://nlvnews.com/ | North Las Vegas city news; holiday event lineups |
+| Boulder City | https://bouldercityreview.com/ | Local paper; "Mark your calendars" monthly roundups |
+| Cedar City | https://www.upr.org/community-calendar | Utah Public Radio community calendar (Frontier Homestead exhibit) |
+| Phoenix | https://www.eatgreatchili.com/ | Great American Chili Fest, WestWorld-area Jan festival |
+| Phoenix | https://www.fhjewishfestival.com/ | Fountain Hills Jewish Heritage Food Festival |
+| Phoenix | https://www.copperstatebeerfest.com/ | Copper State Beer Festival (Tempe, Jan) |
+| Phoenix | https://gameonexpo.com/ | Game On Expo, Phoenix Convention Center |
+| Phoenix | https://www.arizonaweddingshow.com/ | Arizona Wedding Show dates |
+| Phoenix | https://travelshows.com/shows/phoenix/ | Phoenix Travel & Adventure Show |
+| Salt Lake City | https://www.utahstemexpo.org/ | Utah STEM Expo (free, Jan) |
+| San Diego | https://www.sandiegorestaurantweek.com/press/ | Restaurant Week dates |
+| San Diego | https://www.viridianproductions.com/ | Vista night markets |
+| San Diego / Kingman | https://allevents.in/ (city pages, e.g. /kingman/all) | Aggregator; verify details, skip church services and classes |
+| Los Angeles | https://parks.lacounty.gov/fishing-derby/ | LA County Parks youth fishing derbies |
+| Los Angeles | https://exploresouthbayla.com/events/ | South Bay / San Pedro events (night market) |
+| Los Angeles | https://www.eventbrite.com/e/vegan-street-fair-los-angeles-monthly-the-free-vegan-event-for-everyone-tickets-1988593567893 | Monthly Vegan Street Fair (Westwood) |
+| Hurricane | https://www.discgolfscene.com/ (search Hurricane, UT) | Disc golf tournaments at Grandpa's Pond (charity bowl) |
+
+Notes from 2026-11-29 (scheduled refresh): No dead sources found. Re-checked all SOURCES.md links: 403/520/no-response ones are known bot blocks. clarkcountynv.gov/news/ now 404s, so the link points to /newslist. kingmanarena.com is Kingman, KANSAS, so don't use it. stateparks.utah.gov blocks curl (Cloudflare) but WebFetch works. Cattail Cove star party: the chamber calendar said Dec 29, but azstateparks.com says Jan 2, 2027, so use the park page. Farmers Market at The District is closed Dec 24 and Dec 31.

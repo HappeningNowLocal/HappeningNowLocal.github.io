@@ -337,6 +337,21 @@
    "id": "hu-toquerville-wreaths-across-america",
    "lat": 37.22812,
    "lng": -113.28251
+  },
+  {
+   "id": "hu-southern-utah-winter-charity-bowl-2027-01-23",
+   "name": "Southern Utah Winter Charity Bowl (Disc Golf & Chili Cook-Off)",
+   "category": "Outdoors & Nature",
+   "place": "Grandpa's Pond Park, Hurricane",
+   "time": "Check-in 8am; rounds 9:30am–3pm",
+   "free": false,
+   "price": "$35–$40 to play; chili cook-off entry free",
+   "source": "https://www.discgolfscene.com/tournament/Southern_Utah_Winter_Charity_Bowl_2027",
+   "date": "2027-01-23",
+   "note": "Fundraiser for the Utah Food Bank.",
+   "description": "A one-day, two-round charity disc golf tournament benefiting the Utah Food Bank, with a custom disc for every player, hot chocolate, a hot chili lunch and a Best Chili award for cook-off contestants. Players can buy 'string' to extend throws, with all proceeds going to the food bank.",
+   "lat": 37.17706,
+   "lng": -113.37647
   }
  ],
  "center": [

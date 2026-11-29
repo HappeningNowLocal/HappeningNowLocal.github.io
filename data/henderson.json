@@ -88,9 +88,13 @@
    "rule": {
     "dow": [
      4
+    ],
+    "skip": [
+     "2026-12-24",
+     "2026-12-31"
     ]
    },
-   "note": "Every Thursday.",
+   "note": "Every Thursday. Closed Dec 24 and Dec 31.",
    "description": "A weekly Thursday farmers market at The District at Green Valley Ranch, run by Las Vegas Farmers' Market.",
    "id": "he-farmers-market-at-the-district",
    "lat": 36.02178,
@@ -1020,6 +1024,62 @@
    "id": "he-winter-solstice-festival-at-the-bird-pre",
    "lat": 36.07102,
    "lng": -115.01013
+  },
+  {
+   "id": "he-las-vegas-home-show-m-pavilion-2027-01-23",
+   "name": "Las Vegas Home Show at M Pavilion",
+   "category": "Shows & Expos",
+   "place": "M Pavilion at M Resort, 12300 Las Vegas Blvd S",
+   "time": "Sat 10am–5pm, Sun 10am–4pm",
+   "free": true,
+   "source": "https://www.lvhomeshows.com/attendees",
+   "date": "2027-01-23",
+   "end": "2027-01-24",
+   "convention": true,
+   "note": "Open to the public. Home improvement show.",
+   "description": "A home improvement show with exhibitors for kitchens and baths, flooring, solar, pools and spas, patios and landscaping, BBQs and grills, and more. Master Gardeners give free landscaping and desert-plant advice.",
+   "know": [
+    "Open to the public.",
+    "Master Gardeners on site with free advice."
+   ],
+   "lat": 35.96522,
+   "lng": -115.16922
+  },
+  {
+   "id": "he-santa-at-the-district-gvr-2026",
+   "name": "Free Santa Photos at The District",
+   "category": "Holiday",
+   "place": "The District at Green Valley Ranch (near Sephora, Suite 181), 2240 Village Walk Dr",
+   "time": "Thu 10am–1pm; Sat Dec 19 1pm–4pm",
+   "free": true,
+   "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
+   "rule": {
+    "dates": [
+     "2026-12-03",
+     "2026-12-10",
+     "2026-12-17",
+     "2026-12-19"
+    ]
+   },
+   "note": "Free; one printed 4x6 photo per family plus a digital copy.",
+   "description": "Santa visits The District on Thursdays during the farmers market and on Dec 19 during the Makers Hive Market. The visit is free, and each family gets one printed 4x6 photo plus a digital copy by email.",
+   "lat": 36.02178,
+   "lng": -115.08659
+  },
+  {
+   "id": "he-paint-with-santa-color-me-mine-2026-12-13",
+   "name": "Paint with Santa at Color Me Mine",
+   "category": "Holiday",
+   "place": "Color Me Mine, The District at Green Valley Ranch, 2240 Village Walk Dr",
+   "time": "9am–10:30am",
+   "free": false,
+   "price": "$45 per person",
+   "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
+   "date": "2026-12-13",
+   "note": "Registration required ($19 deposit).",
+   "description": "Families paint a mini Santa or reindeer ceramic and a 4-inch ornament while enjoying cookies and milk and photos with Santa. Registration through Color Me Mine Henderson.",
+   "lat": 36.02178,
+   "lng": -115.08659
   }
  ],
  "center": [

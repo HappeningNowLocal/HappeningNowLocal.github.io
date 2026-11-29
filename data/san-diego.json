@@ -628,6 +628,47 @@
    "id": "sd-noon-year-s-eve-at-coronado-library",
    "lat": 32.69115,
    "lng": -117.17766
+  },
+  {
+   "id": "sd-san-diego-restaurant-week-2027-01-24",
+   "name": "San Diego Restaurant Week",
+   "category": "Food",
+   "place": "Participating restaurants across San Diego County",
+   "time": "Lunch and dinner at participating restaurants",
+   "free": false,
+   "price": "Prix-fixe menus vary by restaurant",
+   "source": "https://www.sandiegorestaurantweek.com/press/",
+   "date": "2027-01-24",
+   "end": "2027-01-31",
+   "note": "Presented by the California Restaurant Association.",
+   "description": "San Diego County's week-long dining celebration with special prix-fixe menus at participating restaurants, from steakhouses and seafood spots to neighborhood favorites.",
+   "featured": true,
+   "why": "County-wide dining deals"
+  },
+  {
+   "id": "sd-vista-sustainable-night-market-2027-01-15",
+   "name": "Vista Sustainable Night Market",
+   "category": "Market",
+   "place": "The Boochyard, Vista",
+   "time": "5pm–9pm",
+   "free": true,
+   "source": "https://www.viridianproductions.com/",
+   "date": "2027-01-15",
+   "note": "Monthly Viridian Productions market.",
+   "description": "A monthly evening market at The Boochyard in Vista with eco-friendly food, local makers and sustainable products from Viridian Productions."
+  },
+  {
+   "id": "sd-made-with-love-market-2027-01-30",
+   "name": "Made with Love Market (Valentine's Edition)",
+   "category": "Market",
+   "place": "San Diego Made Factory, 2031 Commercial St",
+   "time": "Noon–5pm",
+   "free": true,
+   "source": "https://allevents.in/san-diego/made-with-love-market/100002004977569884",
+   "date": "2027-01-30",
+   "description": "Little Miracles Co. celebrates two years with a Valentine's pop-up market of 30+ local vendors selling handmade goods, gifts and treats. Free admission, all ages.",
+   "lat": 32.70496,
+   "lng": -117.14534
   }
  ],
  "center": [

@@ -352,6 +352,35 @@
    "id": "ki-sale-a-brations-vendor-fair",
    "lat": 35.18974,
    "lng": -114.05301
+  },
+  {
+   "id": "ki-college-park-community-center-craft-fair-2026-12-05",
+   "name": "College Park Community Center Craft Fair",
+   "category": "Art & Craft",
+   "place": "College Park Community Center, 1990 Jagerson Ave",
+   "time": "9am–2pm",
+   "free": false,
+   "price": "Admission not listed",
+   "source": "https://allevents.in/kingman/college-park-comm-center-craft-fair/200031077068837",
+   "date": "2026-12-05",
+   "description": "An annual holiday craft fair at the College Park Community Center with a large variety of vendors.",
+   "lat": 35.26841,
+   "lng": -114.02932
+  },
+  {
+   "id": "ki-donuts-with-santa-dunkin-2026-12-12",
+   "name": "Donuts With Santa",
+   "category": "Holiday",
+   "place": "Dunkin', 3535 N Stockton Hill Rd Unit A",
+   "time": "Noon–2pm",
+   "free": false,
+   "source": "https://allevents.in/kingman/donuts-with-santa/200031151095126",
+   "date": "2026-12-12",
+   "note": "Listing shows 1–3pm in one spot; organizer text says noon–2pm.",
+   "description": "Santa visits Dunkin' on Stockton Hill Road, with a kids' donut decorating contest.",
+   "price": "Not listed",
+   "lat": 35.22639,
+   "lng": -114.03714
   }
  ],
  "center": [

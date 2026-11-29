@@ -201,6 +201,20 @@
    "lng": -112.98686,
    "featured": true,
    "why": "Free daily ranger talks in Zion"
+  },
+  {
+   "id": "zi-james-palmer-piano-recital-2026-12-10",
+   "name": "James Palmer Piano Recital with Composer Sam Wu",
+   "category": "Movies & Music",
+   "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
+   "time": "6pm–8pm",
+   "free": true,
+   "source": "https://sgwom.com/events/james-palmer-piano-recital-with-composer-sam-wu-2026/",
+   "date": "2026-12-10",
+   "note": "Free; presented by Z-Arts.",
+   "description": "Award-winning pianist James Palmer plays music depicting America's social and physical landscapes, ending with the world premiere of a piece by former Zion Artist in Residence Sam Wu. Free and open to everyone.",
+   "lat": 37.19539,
+   "lng": -112.99831
   }
  ],
  "center": [

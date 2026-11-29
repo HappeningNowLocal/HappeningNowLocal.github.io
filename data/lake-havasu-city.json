@@ -368,6 +368,63 @@
    "lng": -114.33992,
    "featured": true,
    "why": "Real sledding in the desert"
+  },
+  {
+   "id": "lh-mohave-shines-havasu-campus-2026-12-03",
+   "name": "Mohave Shines Holiday Celebration",
+   "category": "Holiday",
+   "place": "Mohave Community College, 1977 Acoma Blvd W (Buildings 500 & 600)",
+   "time": "5:30pm–7:30pm",
+   "free": true,
+   "source": "https://www.havasunews.com/entertainment/mohave-college-to-celebrate-holidays-with-mohave-shines-event-dec-3/article_5a7dfff6-11c4-429d-88ab-8a7cbe4dd3a8.html",
+   "date": "2026-12-03",
+   "description": "Mohave College's annual holiday kickoff at its Lake Havasu City campus, with festive activities, visits with Santa and a gingerbread village. Free.",
+   "lat": 34.49693,
+   "lng": -114.34172
+  },
+  {
+   "id": "lh-christmas-on-the-colorado-riviera-marina-2026-12-05",
+   "name": "Christmas on the Colorado at Havasu Riviera Marina",
+   "category": "Holiday",
+   "place": "Havasu Riviera Marina, Lake Havasu City",
+   "time": "4:30pm–9pm",
+   "free": false,
+   "price": "Not listed; bring a toy for the toy drive",
+   "source": "https://www.havasunews.com/news/havasu-riviera-marina-seeks-boaters-volunteers-for-christmas-celebration/article_93ca982a-dbc9-43ed-b4e1-6d2c8894e945.html",
+   "date": "2026-12-05",
+   "description": "A waterfront holiday celebration with boats dressed in holiday lights, a Christmas car show, children's activities and a toy drive at Havasu Riviera Marina."
+  },
+  {
+   "id": "lh-cattail-cove-star-party-2027-01-02",
+   "name": "Star Party at Cattail Cove State Park",
+   "category": "Outdoors & Nature",
+   "place": "Cattail Cove State Park boat parking lot, Hwy 95 (15 mi south of Lake Havasu City)",
+   "time": "5:30pm",
+   "free": false,
+   "price": "Free with paid park entry",
+   "source": "https://azstateparks.com/cattail-cove/events/cattail-star-party",
+   "date": "2027-01-02",
+   "note": "Bring a chair. Free hot chocolate.",
+   "description": "Havasu Astronomy Club members bring telescopes to the park's boat parking lot for a night of stargazing over Lake Havasu. Free with paid park entry; bring your own chair and enjoy free hot chocolate.",
+   "lat": 34.36115,
+   "lng": -114.16832
+  },
+  {
+   "id": "lh-london-bridge-rc-boat-race-2027-01-29",
+   "name": "Annual RC Boat Race (London Bridge Model Boat Club)",
+   "category": "Outdoors & Nature",
+   "place": "Bridgewater Channel, Lake Havasu City",
+   "time": "Noon–6pm",
+   "free": true,
+   "source": "https://riverscenemagazine.com/events/24th-annual-rc-boat-race-london-bridge-model-boat-club/",
+   "date": "2027-01-29",
+   "end": "2027-01-31",
+   "note": "Open to spectators along the shoreline.",
+   "description": "The London Bridge Model Boat Club's annual radio-controlled boat race brings high-speed racing and a wide variety of model boats to the Bridgewater Channel. Spectators can watch from the shoreline.",
+   "lat": 34.47156,
+   "lng": -114.34763,
+   "featured": true,
+   "why": "24th annual RC boat race"
   }
  ]
 }

@@ -589,6 +589,86 @@
    "id": "lac-venice-canals-holiday-toy-drive-with-san",
    "lat": 33.98483,
    "lng": -118.46662
+  },
+  {
+   "id": "lac-vegan-street-fair-westwood",
+   "name": "Vegan Street Fair (Westwood)",
+   "category": "Food",
+   "place": "Westwood Village, 1036 Broxton Ave",
+   "time": "11am–4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/vegan-street-fair-los-angeles-monthly-the-free-vegan-event-for-everyone-tickets-1988593567893",
+   "rule": {
+    "dates": [
+     "2026-12-20",
+     "2027-01-31"
+    ]
+   },
+   "note": "Free entry; family and dog friendly.",
+   "description": "The monthly Vegan Street Fair brings 30+ vegan and vegan-friendly food vendors, sustainable brands, DJs, kids' activities and a 21+ beer garden to Westwood Village. Free entry for vegans and non-vegans alike.",
+   "lat": 34.06189,
+   "lng": -118.44647
+  },
+  {
+   "id": "lac-downtown-san-pedro-night-market",
+   "name": "Downtown San Pedro Night Market",
+   "category": "Market",
+   "place": "300 W 6th St, San Pedro",
+   "time": "From 5pm",
+   "free": true,
+   "source": "https://exploresouthbayla.com/events/united-states/california/los-angeles/downtown-san-pedro-night-market-san-pedro-and-la-harbor-waterfront/",
+   "rule": {
+    "dates": [
+     "2026-12-03",
+     "2027-01-07"
+    ]
+   },
+   "note": "First Thursday of the month. Street parking.",
+   "description": "San Pedro's monthly evening market downtown with local food vendors and food trucks, artisans, handmade goods and live music and performances.",
+   "lat": 33.77404,
+   "lng": -118.19519
+  },
+  {
+   "id": "lac-fishing-derby-belvedere-2026-12-05",
+   "name": "Youth Fishing Derby at Belvedere Park",
+   "category": "Outdoors & Nature",
+   "place": "Belvedere Community Regional Park, 4801 E 3rd St",
+   "time": "6:30am–11am",
+   "free": true,
+   "source": "https://parks.lacounty.gov/fishing-derby/",
+   "date": "2026-12-05",
+   "note": "Ages 5–15. Bring a pole; loaners while supplies last. Free parking.",
+   "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes for top catches, fishing clinics, nature activities, resource booths and free food.",
+   "lat": 34.03385,
+   "lng": -118.16062
+  },
+  {
+   "id": "lac-fishing-derby-whittier-narrows-2026-12-19",
+   "name": "Youth Fishing Derby at Whittier Narrows",
+   "category": "Outdoors & Nature",
+   "place": "Whittier Narrows Recreation Area, 750 S Santa Anita Ave, South El Monte",
+   "time": "7am–noon",
+   "free": true,
+   "source": "https://parks.lacounty.gov/fishing-derby/",
+   "date": "2026-12-19",
+   "note": "Ages 5–15. Parking $10.",
+   "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes, fishing clinics, nature activities and free food. Bring your own pole; loaners while supplies last.",
+   "lat": 34.13184,
+   "lng": -118.03118
+  },
+  {
+   "id": "lac-fishing-derby-kenneth-hahn-2027-01-09",
+   "name": "Youth Fishing Derby at Kenneth Hahn",
+   "category": "Outdoors & Nature",
+   "place": "Kenneth Hahn State Recreation Area, 4100 S La Cienega Blvd",
+   "time": "8am–noon",
+   "free": true,
+   "source": "https://parks.lacounty.gov/fishing-derby/",
+   "date": "2027-01-09",
+   "note": "Ages 5–15. Parking $10. No adult fishing.",
+   "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes, fishing clinics, nature activities and free food. Bring your own pole; loaners while supplies last.",
+   "lat": 34.0096,
+   "lng": -118.37291
   }
  ],
  "center": [

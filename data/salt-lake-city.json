@@ -470,6 +470,69 @@
    "lng": -111.88937,
    "featured": true,
    "why": "Free and family-friendly"
+  },
+  {
+   "id": "sl-umfa-third-saturday-clay-sculptures-2027-01-16",
+   "name": "Third Saturday for Families: Clay Sculptures",
+   "category": "Family",
+   "place": "Utah Museum of Fine Arts, 410 Campus Center Dr",
+   "time": "1pm–4pm",
+   "free": true,
+   "source": "https://umfa.utah.edu/event/third-saturday-for-families-clay-sculptures/",
+   "date": "2027-01-16",
+   "note": "Free museum admission every third Saturday.",
+   "description": "Free admission day at the UMFA with a family art-making activity: look at ceramics like Robert Arneson's Breathless, then sculpt your own creation from clay.",
+   "lat": 40.76021,
+   "lng": -111.84328
+  },
+  {
+   "id": "sl-back-to-bach-family-concert-2027-01-30",
+   "name": "Back to Bach! Cathedral Family Concert",
+   "category": "Family",
+   "place": "Cathedral of the Madeleine, 331 E South Temple",
+   "time": "2pm",
+   "free": true,
+   "source": "https://ecclesorganfestival.weebly.com/",
+   "date": "2027-01-30",
+   "note": "Free Eccles Organ Festival series; for ages 3–10 and families.",
+   "description": "'Mr. Bach' comes to life with narrative, theatrical humor and the Madeleine Choir School choristers to pull back the curtain on the pipe organ. Made for kids ages 3 to 10 and their families.",
+   "lat": 40.76974,
+   "lng": -111.88143
+  },
+  {
+   "id": "sl-clark-planetarium-sensory-friendly-saturday-2027",
+   "name": "Sensory Friendly Saturday at Clark Planetarium",
+   "category": "Family",
+   "place": "Clark Planetarium, 110 S 400 W",
+   "time": "9:30am–11:30am",
+   "free": true,
+   "source": "https://slco.trumba.com/salt-lake-county-events-calendar-planetarium/Sensory-Friendly-Saturday/E183060910",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "from": "2026-12-05",
+    "until": "2027-01-30"
+   },
+   "note": "Every Saturday. No registration.",
+   "description": "Every Saturday morning the planetarium adjusts lights and sounds in the free exhibit area and the Dome and IMAX theaters for visitors with sensory needs. Free, no registration.",
+   "lat": 40.74262,
+   "lng": -111.90256
+  },
+  {
+   "id": "sl-utah-stem-expo-2027-01-30",
+   "name": "Utah STEM Expo",
+   "category": "Family",
+   "place": "Mountain America Expo Center Hall 1, 9579 S State St, Sandy",
+   "time": "See organizer",
+   "free": true,
+   "source": "https://www.utahstemexpo.org/",
+   "date": "2027-01-30",
+   "convention": true,
+   "note": "Free and open to the public.",
+   "description": "A free public expo of K-12 student demonstrations in science, technology, engineering, art and math, with university, business and organization exhibitors.",
+   "lat": 40.76762,
+   "lng": -111.88832
   }
  ],
  "center": [

@@ -277,6 +277,21 @@
    "id": "lau-jingle-mingle-kids-holiday-party",
    "lat": 35.10784,
    "lng": -114.60634
+  },
+  {
+   "id": "lau-15th-christmas-tree-silent-auction-2026",
+   "name": "15th Annual Christmas Tree Silent Auction",
+   "category": "Holiday",
+   "place": "Aquarius Casino Resort, Laughlin",
+   "time": "During resort hours",
+   "free": true,
+   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
+   "date": "2026-11-29",
+   "end": "2026-12-15",
+   "note": "Also at Edgewater Casino Resort. Benefits Feed A Family.",
+   "description": "Nine uniquely themed, fully decorated Christmas trees (Polar Express, Wizard of Oz, Mickey Mouse, A Coffee House Christmas and more) are up for silent auction at the Aquarius and Edgewater, supporting the Feed A Family initiative. Free to view.",
+   "lat": 35.1632,
+   "lng": -114.5725
   }
  ],
  "center": [
