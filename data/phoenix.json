@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "First Friday Art Walk",
@@ -775,6 +775,32 @@
    "description": "More than 250 destinations, tour companies and cruise lines, plus 60+ travel seminars and talks by Andrew McCarthy and Peter Greenberg, with show-only deals and giveaways.",
    "lat": 33.44934,
    "lng": -112.06938
+  },
+  {
+   "name": "Celebration of Fine Art",
+   "category": "Art & Craft",
+   "place": "Big white tents, Hayden Rd & Mayo Blvd, Scottsdale",
+   "time": "10am–6pm daily",
+   "free": false,
+   "source": "https://celebrateart.com/the-show/",
+   "rule": {
+    "dow": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "until": "2027-03-28",
+    "from": "2027-01-16"
+   },
+   "note": "Daily Jan 16–Mar 28. $12 adults, $10 seniors/military, under 12 free; the ticket works all season.",
+   "description": "A 10-week show in Scottsdale's big white tents where 100 artists work in open studios, so you can watch art being made and buy from the artists. Free Art Discovery talks Fridays at 4pm.",
+   "id": "ph-celebration-of-fine-art",
+   "lat": 33.6563,
+   "lng": -111.8875
   }
  ],
  "center": [

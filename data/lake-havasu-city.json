@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "center": [
   34.4839,
   -114.3225
@@ -176,21 +176,6 @@
    "id": "lh-havasu-western-winter-blast",
    "lat": 34.432,
    "lng": -114.26
-  },
-  {
-   "name": "Havasu Art Guild Holiday Shoppe",
-   "category": "Art & Craft",
-   "place": "Lake Havasu City Aquatics Center, 100 Park Ave",
-   "time": "Sat 8am–4pm; Sun 10am–2pm",
-   "free": true,
-   "source": "https://sites.google.com/site/havasuartguild/new-events",
-   "date": "2026-11-28",
-   "end": "2026-11-29",
-   "note": "Free and open to the public. Sat Nov 28 and Sun Nov 29. Times are Arizona time.",
-   "description": "Fine art, pottery, fiber arts, jewelry, woodwork, glass and paintings from local artisans, plus a bake sale and raffle.",
-   "id": "lh-havasu-art-guild-holiday-shoppe-2026-11-28",
-   "lat": 34.46348,
-   "lng": -114.33667
   },
   {
    "name": "Lake Havasu Farmers Market",
@@ -425,6 +410,63 @@
    "lng": -114.34763,
    "featured": true,
    "why": "24th annual RC boat race"
+  },
+  {
+   "name": "First Friday: The Most Wonderful Friday of the Year",
+   "category": "Holiday",
+   "place": "Main Street Commons, 2117 McCulloch Blvd N",
+   "time": "6pm–9pm",
+   "free": true,
+   "source": "https://www.firstfridayhavasu.com/calendar",
+   "date": "2026-12-04",
+   "note": "Times are Arizona time.",
+   "description": "Downtown Lake Havasu City's December First Friday with a 6:30pm tree lighting at Main Street Commons, 125+ local artists, 55 merchants, live entertainment, holiday shopping, free hot cocoa and kids' activities from Parks & Rec.",
+   "know": [
+    "The Night Market runs at the same time at The Kaws, 2144 McCulloch Blvd N."
+   ],
+   "id": "lh-first-friday-the-most-wonderful-friday-o",
+   "lat": 34.47559,
+   "lng": -114.32852,
+   "featured": true,
+   "why": "City tree lighting"
+  },
+  {
+   "name": "Holiday Craft Classes at the Aquatic Center",
+   "category": "Art & Craft",
+   "place": "Lake Havasu Aquatic Center, 100 Park Ave",
+   "time": "All ages 5:15–6:45pm (Tue); adults 1–2:30pm (Wed)",
+   "free": false,
+   "source": "https://www.golakehavasu.com/events/holiday-craft-classes-at-the-aquatic-center/",
+   "rule": {
+    "dates": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-29",
+     "2026-12-30"
+    ]
+   },
+   "note": "$8 per class. Register at register.lhcaz.gov. Times are Arizona time.",
+   "description": "Lake Havasu City Parks & Recreation holiday crafts with all supplies included: mini trees (Dec 8–9), ornaments (Dec 15–16) and painted candles (Dec 29–30).",
+   "id": "lh-holiday-craft-classes-at-the-aquatic-cen",
+   "lat": 34.46348,
+   "lng": -114.33667
+  },
+  {
+   "name": "Lake Havasu Home & Garden Expo",
+   "category": "Shows & Expos",
+   "place": "Lake Havasu Aquatic Center, 100 Park Ave",
+   "time": "9am–5pm",
+   "free": true,
+   "source": "https://www.golakehavasu.com/events/lake-havasu-home-garden-expo-spring-show/",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "note": "Free to the public. Times are Arizona time.",
+   "description": "An indoor home and garden show with 70+ exhibits, billed as the largest home show in the Mohave County area.",
+   "id": "lh-lake-havasu-home-garden-expo",
+   "lat": 34.46348,
+   "lng": -114.33667
   }
  ]
 }

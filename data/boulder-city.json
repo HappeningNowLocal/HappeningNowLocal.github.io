@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Bighorn Sheep Guzzler Cleanup",
@@ -495,6 +495,20 @@
    "description": "A festive 12-mile smooth-water Colorado River tour aboard motor-assisted rafts, learning about the region's history and wildlife and ending with music and photos with Santa at Willow Beach Marina. Each guest gets a boxed lunch, souvenir cooler bag and a Christmas ornament.",
    "lat": 35.86978,
    "lng": -114.66007
+  },
+  {
+   "name": "DAM Ultra 50M, 50K & Half Marathon",
+   "category": "Outdoors & Nature",
+   "place": "River Mountain Loop Trail, 998 Canyon Rd",
+   "time": "50M 5am; 50K 7am; half 9am",
+   "free": false,
+   "source": "https://runsignup.com/Race/NV/BoulderCity/DAMUltra50KHalfMarathon",
+   "date": "2027-01-30",
+   "note": "Inaugural race. Entry from $95 (50K) and $150 (50M); prices go up after Dec 31.",
+   "description": "A new ultra and half marathon on the fully paved River Mountain Loop Trail in Boulder City, benefiting St. Jude's Ranch for Children.",
+   "id": "bc-dam-ultra-50m-50k-half-marathon",
+   "lat": 35.97998,
+   "lng": -114.8541
   }
  ],
  "center": [

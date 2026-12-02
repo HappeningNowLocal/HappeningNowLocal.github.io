@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -533,6 +533,89 @@
    "description": "A free public expo of K-12 student demonstrations in science, technology, engineering, art and math, with university, business and organization exhibitors.",
    "lat": 40.76762,
    "lng": -111.88832
+  },
+  {
+   "name": "Hogle Holidays: A ZooLights Experience",
+   "category": "Holiday",
+   "place": "Utah's Hogle Zoo, 2600 Sunnyside Ave",
+   "time": "5:30pm–9pm",
+   "free": false,
+   "source": "https://www.hoglezoo.org/hogle-holidays/",
+   "rule": {
+    "dates": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-06",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-26",
+     "2026-12-27",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-02"
+    ]
+   },
+   "note": "$19.95–$24.95. Nightly Dec 3–31 (closed Dec 24–25) and Jan 2.",
+   "description": "An after-hours holiday light walk at Hogle Zoo with glowing displays, hot cocoa, the Oasis Dance Party and interactive games. Most animal habitats are dark at night.",
+   "know": [
+    "Dec 2–5 a $40 parking fee applies to cars without zoo tickets (Christkindlmarkt next door).",
+    "Carousel rides $3.50."
+   ],
+   "id": "sl-hogle-holidays-a-zoolights-experience",
+   "lat": 40.74944,
+   "lng": -111.81609
+  },
+  {
+   "name": "Luminaria at Thanksgiving Point",
+   "category": "Holiday",
+   "place": "Ashton Gardens, Thanksgiving Point, 3900 N. Garden Dr, Lehi",
+   "time": "Timed entry from 4pm or 5pm",
+   "free": false,
+   "source": "https://thanksgivingpoint.org/events/luminaria/",
+   "rule": {
+    "dow": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "until": "2027-01-09",
+    "skip": [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    "from": "2026-12-02"
+   },
+   "note": "Mon–Sat through Jan 9; closed Sundays, Dec 24 and Dec 25. Prices vary by date.",
+   "description": "Utah's big holiday light walk: 10 million lights across 50 acres of Ashton Gardens, the Merry Mosaic light-and-music show, the new Ignite the Night show, a dance party, firepits and mini donuts.",
+   "know": [
+    "About 30 miles south of Salt Lake City in Lehi."
+   ],
+   "id": "sl-luminaria-at-thanksgiving-point",
+   "lat": 40.43409,
+   "lng": -111.91081,
+   "featured": true,
+   "why": "Big holiday light show"
   }
  ],
  "center": [

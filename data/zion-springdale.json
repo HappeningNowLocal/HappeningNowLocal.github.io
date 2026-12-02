@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Springdale Light Parade & Sweets Social",
@@ -213,6 +213,20 @@
    "date": "2026-12-10",
    "note": "Free; presented by Z-Arts.",
    "description": "Award-winning pianist James Palmer plays music depicting America's social and physical landscapes, ending with the world premiere of a piece by former Zion Artist in Residence Sam Wu. Free and open to everyone.",
+   "lat": 37.19539,
+   "lng": -112.99831
+  },
+  {
+   "name": "Carlos y Charlos at Canyon Community Center",
+   "category": "Movies & Music",
+   "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
+   "time": "7pm–10pm",
+   "free": false,
+   "source": "https://events.greaterzion.com/event/carlos-y-charlos/",
+   "date": "2027-01-24",
+   "note": "Tickets $15. Presented by Z-Arts.",
+   "description": "Norteño polkas and waltzes from Carlos y Charlos at Springdale's community center, part of Zion Canyon Arts & Humanities (Z-Arts) programming.",
+   "id": "zi-carlos-y-charlos-at-canyon-community-cen",
    "lat": 37.19539,
    "lng": -112.99831
   }

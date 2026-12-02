@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -54,22 +54,6 @@
    "id": "lac-sparkle-dtla-light-show-2026-11-14",
    "lat": 34.04818,
    "lng": -118.25883
-  },
-  {
-   "name": "Hollywood Christmas Parade",
-   "category": "Holiday",
-   "place": "Hollywood Blvd starting at Orange Dr",
-   "time": "Evening (time TBA)",
-   "free": true,
-   "source": "https://thehollywoodchristmasparade.org/",
-   "date": "2026-11-29",
-   "note": "Curbside viewing free; grandstands paid.",
-   "description": "The 94th Hollywood Christmas Parade brings floats, marching bands, performances and Santa down Hollywood Boulevard. Toys for Tots is the official charity.",
-   "id": "lac-hollywood-christmas-parade-2026-11-29",
-   "lat": 34.1016,
-   "lng": -118.34597,
-   "featured": true,
-   "why": "Big annual parade"
   },
   {
    "name": "Belmont Shore Christmas Parade",
@@ -381,20 +365,6 @@
    "lng": -118.33235
   },
   {
-   "name": "Chanukah Party: Sand Menorahs & Donuts",
-   "category": "Holiday",
-   "date": "2026-12-01",
-   "place": "Silver Lake Branch Library, 2411 Glendale Blvd",
-   "time": "4:30pm–5:30pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/sand-menorah-making-donuts-at-the-silver-lake-library-tickets-2003940895162",
-   "description": "A family Chanukah party from Jewish Silver Lake at the library, with sand menorah making, donut decorating and a Chanukah storybook.",
-   "note": "Free; RSVP on Eventbrite (optional donation tier).",
-   "id": "lac-chanukah-party-sand-menorahs-donuts",
-   "lat": 34.10038,
-   "lng": -118.25962
-  },
-  {
    "name": "Holidayfest on South Lake Avenue",
    "category": "Holiday",
    "place": "South Lake Avenue District, Pasadena",
@@ -407,26 +377,6 @@
    "id": "lac-holidayfest-south-lake-avenue-2026-12-05",
    "lat": 34.139,
    "lng": -118.13301
-  },
-  {
-   "name": "LA Auto Show 2026",
-   "category": "Shows & Expos",
-   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
-   "time": "Daily; see show hours",
-   "free": false,
-   "price": "Tickets online",
-   "source": "https://laautoshow.com/",
-   "date": "2026-11-20",
-   "end": "2026-11-29",
-   "note": "OPEN TO THE PUBLIC · ticketed. LACC parking expected $40–45 due to construction.",
-   "description": "One of the world's most influential auto shows, with first looks at 2027 models, brand showcases, test drives and rides, The Underground custom car exhibit and special exhibits at the LA Convention Center.",
-   "know": [
-    "Consider transit: LACC parking is limited during the convention center construction project."
-   ],
-   "id": "lac-la-auto-show-2026",
-   "convention": true,
-   "lat": 34.0403,
-   "lng": -118.2696
   },
   {
    "name": "Killer Rides Christmas Show & Toy Drive",
@@ -669,6 +619,70 @@
    "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes, fishing clinics, nature activities and free food. Bring your own pole; loaners while supplies last.",
    "lat": 34.0096,
    "lng": -118.37291
+  },
+  {
+   "name": "Las Posadas on Olvera Street",
+   "category": "Holiday",
+   "place": "Olvera Street, starting at the Avila Adobe, 10 Olvera St",
+   "time": "6:30pm piñata; 7:15pm procession",
+   "free": true,
+   "source": "https://www.olveraevents.com/olvera-street-las-posadas",
+   "rule": {
+    "dates": [
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ]
+   },
+   "note": "Nightly Dec 16–24.",
+   "description": "A nine-night tradition on Olvera Street since 1930: a candlelit procession reenacting Mary and Joseph's search for shelter, with traditional songs, live string music and a children's piñata. Everyone gets free champurrado and pan dulce afterward.",
+   "know": [
+    "Live Mary and Joseph on Christmas Eve.",
+    "The piñata is canceled if it rains."
+   ],
+   "id": "lac-las-posadas-on-olvera-street",
+   "lat": 34.05725,
+   "lng": -118.23785,
+   "featured": true,
+   "why": "Olvera St tradition since 1930"
+  },
+  {
+   "name": "Enchanted: Forest of Light at Descanso Gardens",
+   "category": "Holiday",
+   "place": "Descanso Gardens, 1418 Descanso Dr, La Cañada Flintridge",
+   "time": "Evenings",
+   "free": false,
+   "source": "https://www.descansogardens.org/enchanted/",
+   "rule": {
+    "dow": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "until": "2027-01-09",
+    "skip": [
+     "2026-12-25"
+    ],
+    "from": "2026-12-02"
+   },
+   "note": "Through Jan 9; closed Dec 25. Adults $29–$52, kids $19–$37.",
+   "description": "Descanso Gardens' 10th annual nighttime light walk, with favorites like the Ancient Forest, a new laser light show with a snowfall finale and Giant Koi in the Japanese garden.",
+   "know": [
+    "Holiday Market with local craftspeople on the Main Lawn Dec 2–6."
+   ],
+   "id": "lac-enchanted-forest-of-light-at-descanso-ga",
+   "lat": 34.2017,
+   "lng": -118.2108
   }
  ],
  "center": [

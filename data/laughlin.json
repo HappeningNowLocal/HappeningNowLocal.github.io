@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "28th Annual CRWC Boom Box Parade",
@@ -292,6 +292,38 @@
    "description": "Nine uniquely themed, fully decorated Christmas trees (Polar Express, Wizard of Oz, Mickey Mouse, A Coffee House Christmas and more) are up for silent auction at the Aquarius and Edgewater, supporting the Feed A Family initiative. Free to view.",
    "lat": 35.1632,
    "lng": -114.5725
+  },
+  {
+   "name": "Christmas Nights in Oatman",
+   "category": "Holiday",
+   "place": "Oatman Historic Ghost Town, 234-100 Oatman Hwy, Oatman, AZ",
+   "time": "Fri 5–8pm; Sat from 3pm (Arizona time)",
+   "free": false,
+   "source": "https://www.bullheadcity.com/2026/12/11/667502/christmas-nights-in-oatman-holiday-fun-on-route-66/",
+   "date": "2026-12-11",
+   "end": "2026-12-12",
+   "note": "Santa arrives Saturday at 3pm with a fire-truck escort. Cost not listed. Times are Arizona time (one hour ahead of Laughlin).",
+   "description": "A holiday evening in the old Route 66 mining town of Oatman, about 30 miles from Laughlin.",
+   "id": "lau-christmas-nights-in-oatman",
+   "lat": 35.02639,
+   "lng": -114.38357
+  },
+  {
+   "name": "Kiwanis Sleigh Ride Poker Run",
+   "category": "Outdoors & Nature",
+   "place": "3426 Boundary Cone Rd, Fort Mohave, AZ",
+   "time": "Gates 7am; ride departs 9am (Arizona time)",
+   "free": false,
+   "source": "https://www.bullheadcity.com/2026/12/5/668055/kiwanis-sleigh-ride-poker-run-off-road-holiday-adventure/",
+   "date": "2026-12-05",
+   "note": "Registration required; entry includes two lunches and a poker hand.",
+   "description": "A noncompetitive, roughly 50-mile off-road holiday ride for all vehicle types and abilities, with poker stops, vendors and photos with Santa and the Grinch. Benefits Kiwanis of the Colorado River.",
+   "know": [
+    "Bring an unwrapped toy, diapers or wipes for a prize-drawing entry."
+   ],
+   "id": "lau-kiwanis-sleigh-ride-poker-run",
+   "lat": 35.0279,
+   "lng": -114.5966
   }
  ],
  "center": [

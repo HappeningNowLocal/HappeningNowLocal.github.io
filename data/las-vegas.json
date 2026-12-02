@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -208,41 +208,6 @@
    "id": "la-las-vegas-gun-show-mac-shows",
    "lat": 36.10534,
    "lng": -115.15617
-  },
-  {
-   "name": "Wilderness Hike: Limestone Arches",
-   "category": "Outdoors & Nature",
-   "place": "Rainbow Mountain Wilderness, Red Rock Canyon NCA",
-   "time": "8am–2pm",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/wilderness-hikes-limestone-arches/",
-   "date": "2026-11-29",
-   "note": "Strenuous 6-mile off-trail ranger hike. Registration required.",
-   "description": "A special off-trail BLM ranger hike into the Rainbow Mountain Wilderness to learn about wilderness areas and how to keep them wild. Expect about 6 miles, 1,500 ft of gain and some scrambling; for experienced hikers only.",
-   "know": [
-    "Register at redrockcanyonlvprograms.timetap.com."
-   ],
-   "id": "la-wilderness-hike-limestone-arches-2026-11-2",
-   "lat": 36.07882,
-   "lng": -115.51525
-  },
-  {
-   "name": "Sketch Scribble Discover (Nature Journaling)",
-   "category": "Outdoors & Nature",
-   "place": "Main Ranch House, Spring Mountain Ranch State Park",
-   "time": "8:45am",
-   "free": false,
-   "source": "https://parks.nv.gov/events/sketch-scribble-discover",
-   "price": "Park entry",
-   "date": "2026-11-30",
-   "note": "All ages; supplies provided.",
-   "description": "A gentle, creative hour exploring nature through words and sketches at Spring Mountain Ranch. No art or science experience needed and all art supplies are provided.",
-   "know": [
-    "Included with park entry ($10 NV / $15 non-resident vehicle)."
-   ],
-   "id": "la-sketch-scribble-discover-nature-journaling",
-   "lat": 36.06959,
-   "lng": -115.45759
   },
   {
    "name": "NFR Cowboy Christmas Gift Show",
@@ -807,20 +772,6 @@
    "lng": -115.99545
   },
   {
-   "name": "Small Business Weekend at Fergusons Downtown",
-   "category": "Market",
-   "place": "Fergusons Downtown, 1028 Fremont St",
-   "time": "11am–5pm",
-   "free": true,
-   "source": "https://www.fergusonsdowntown.com/events0/small-business-weekend-fergusons-downtown",
-   "date": "2026-11-27",
-   "end": "2026-11-29",
-   "description": "Shop local makers and small businesses at Fergusons Downtown over Thanksgiving weekend.",
-   "id": "la-small-business-weekend-at-fergusons-down",
-   "lat": 36.16704,
-   "lng": -115.13385
-  },
-  {
    "name": "702 Market: Pinkmas Market",
    "category": "Holiday",
    "place": "Fergusons Downtown, 1028 Fremont St",
@@ -1012,20 +963,6 @@
    "lng": -115.21211
   },
   {
-   "name": "UNLV Chamber Orchestra in Concert",
-   "category": "Movies & Music",
-   "place": "Clark County Library, 1401 E Flamingo Rd",
-   "time": "7:30pm–8:30pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16878257",
-   "date": "2026-12-01",
-   "note": "Free; first-come seating.",
-   "description": "UNLV student musicians play standard orchestral repertoire from early Baroque to contemporary, advised by UNLV Director of Orchestras Taras Krysa.",
-   "id": "la-unlv-chamber-orchestra-in-concert",
-   "lat": 36.11474,
-   "lng": -115.13434
-  },
-  {
    "name": "Winter \"Drive-In\" Movie for Kids",
    "category": "Family",
    "place": "Enterprise Library, 25 E Shelbourne Ave",
@@ -1125,7 +1062,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-11-29",
      "2026-12-03",
      "2026-12-04",
      "2026-12-05",
@@ -1269,21 +1205,6 @@
    "note": "Free; self-guided during daylight hours.",
    "description": "A self-guided holiday story walk with festive decor set in the park's maze of reeds, open daily from Nov 27 through Dec 31.",
    "id": "la-holiday-lane-story-walk-at-wetlands-park",
-   "lat": 36.10028,
-   "lng": -115.02224
-  },
-  {
-   "name": "Wetlands Park Nature Journaling Walk",
-   "category": "Outdoors & Nature",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "9am–11am",
-   "free": false,
-   "price": "$5",
-   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
-   "date": "2026-11-29",
-   "note": "$5, ages 8+; advance registration required.",
-   "description": "Stop along the trails to observe plants and wildlife and record what you see with simple sketches and notes. Journals and pencils are provided.",
-   "id": "la-wetlands-park-nature-journaling-walk",
    "lat": 36.10028,
    "lng": -115.02224
   },
@@ -1705,20 +1626,6 @@
    "id": "la-las-vegas-antique-arms-show"
   },
   {
-   "name": "Del Frisco's Motorcar Gathering",
-   "category": "Shows & Expos",
-   "place": "Del Frisco's Double Eagle Steakhouse, 3925 Paradise Rd",
-   "time": "1pm–4pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/ccg-presents-the-del-friscos-steakhouse-motorcar-gathering-tickets-2004046016583",
-   "date": "2026-11-29",
-   "note": "Free spectator RSVP on Eventbrite; paid options for show cars.",
-   "description": "A Sunday afternoon car gathering in the Del Frisco's lot on Paradise Road with standout cars and fellow enthusiasts, presented by CCG.",
-   "id": "la-del-friscos-motorcar-gathering-2026-11-29",
-   "lat": 36.11718,
-   "lng": -115.15297
-  },
-  {
    "name": "Nevada Bridal & Wedding Expo",
    "category": "Shows & Expos",
    "place": "Las Vegas Convention Center, Hall S3A, 3150 Paradise Rd",
@@ -2016,19 +1923,6 @@
    "id": "la-enchant-christmas-at-las-vegas-ballpa-2026-11-20",
    "lat": 36.1527,
    "lng": -115.32949
-  },
-  {
-   "name": "Community Tree Lighting on Missouri Avenue",
-   "category": "Holiday",
-   "place": "Whitney Recreation Center area, E. Missouri Ave",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://familyfun.vegas/event/annual-community-tree-lighting-on-missouri-avenue-2026/",
-   "date": "2026-11-30",
-   "description": "An annual neighborhood tree lighting hosted by Clark County's Whitney Recreation Center and Commissioner Jim Gibson, with Christmas carols, decorations and hot chocolate.",
-   "id": "la-community-tree-lighting-on-missouri-aven",
-   "lat": 36.09569,
-   "lng": -115.04784
   },
   {
    "name": "Flick N Float at Hollywood Aquatic Center",
@@ -2564,6 +2458,216 @@
    "description": "The Virgin Valley Artists Association's annual Christmas Boutique at the Mesquite Fine Arts Center features one-of-a-kind gifts, pottery, stationery, art and handmade treasures by local artists.",
    "lat": 36.80428,
    "lng": -114.06848
+  },
+  {
+   "name": "UnCommons Holiday Market",
+   "category": "Market",
+   "place": "Etho Wellness Park, UnCommons, 6880 Helen Toland St",
+   "time": "5pm–8pm",
+   "free": true,
+   "source": "https://uncommons.com/event/uncommons-holiday-market-2/2026-12-04/",
+   "rule": {
+    "dates": [
+     "2026-12-04",
+     "2026-12-05",
+     "2026-12-11",
+     "2026-12-12"
+    ]
+   },
+   "note": "Dec 4, 5, 11 and 12. Curated by Market in the Alley.",
+   "description": "Four evenings of holiday shopping at UnCommons with local artisans, live music, carolers, hot chocolate and fire pits for roasting s'mores.",
+   "know": [
+    "Dec 12 also has the New Vista Wine Walk (ticketed, benefits New Vista)."
+   ],
+   "id": "la-uncommons-holiday-market",
+   "lat": 36.06379,
+   "lng": -115.27803
+  },
+  {
+   "name": "Puppies & Prosecco at Tivoli Village",
+   "category": "Family",
+   "place": "The Piazza, Tivoli Village, 400 S. Rampart Blvd",
+   "time": "11am–2pm",
+   "free": true,
+   "source": "https://tivolivillagelv.com/events/tivoli-village-puppies-prosecco-cb358da3-14ac-44e8-951c-a6a11746a636/",
+   "date": "2026-12-05",
+   "description": "A holiday pet-adoption afternoon with local rescues: adoptable dogs, cats and guinea pigs, live music, photos with Santa, an ugly sweater contest, face painting and complimentary prosecco or sparkling cider while supplies last.",
+   "id": "la-puppies-prosecco-at-tivoli-village",
+   "lat": 36.16746,
+   "lng": -115.28733
+  },
+  {
+   "name": "Horse-Drawn Carriage Rides at Tivoli Village",
+   "category": "Holiday",
+   "place": "Tivoli Village, 400 S. Rampart Blvd",
+   "time": "4pm–8pm",
+   "free": false,
+   "source": "https://tivolivillagelv.com/events/tivoli-village-horse-drawn-carriage-rides-2026/",
+   "rule": {
+    "dow": [
+     4,
+     5,
+     6
+    ],
+    "until": "2026-12-19",
+    "from": "2026-12-03"
+   },
+   "note": "Thu–Sat, Dec 3–19. $20 per ride for up to five people.",
+   "description": "Holiday carriage rides around Tivoli Village on Thursday, Friday and Saturday evenings. All proceeds go to Make-A-Wish Nevada.",
+   "know": [
+    "Maximum combined weight of 350 lbs per ride."
+   ],
+   "id": "la-horse-drawn-carriage-rides-at-tivoli-vil",
+   "lat": 36.16657,
+   "lng": -115.28628
+  },
+  {
+   "name": "Winter Market at Cactus Joe's",
+   "category": "Market",
+   "place": "Cactus Joe's Blue Diamond Nursery, 12740 Blue Diamond Rd",
+   "time": "9am–3pm",
+   "free": true,
+   "source": "https://cactusjoeslv.com/classes-workshops/winter-market",
+   "date": "2026-12-05",
+   "description": "A holiday market at Cactus Joe's Blue Diamond Nursery with handmade gifts and seasonal finds from local makers, artisans and small businesses.",
+   "id": "la-winter-market-at-cactus-joe-s",
+   "lat": 36.04018,
+   "lng": -115.36656
+  },
+  {
+   "name": "Treasures of the Southwest Trunk Show",
+   "category": "Art & Craft",
+   "place": "Nevada State Museum, 309 S. Valley View Blvd",
+   "time": "11am–3pm",
+   "free": false,
+   "source": "https://nvmuseums.org/nevada-museums-holiday-events-2026/",
+   "date": "2026-12-05",
+   "note": "Museum admission applies.",
+   "description": "Shop turquoise jewelry, handcrafted pottery and artwork from the Lost City Museum Store, hosted at the Nevada State Museum in Las Vegas. Same day as the museum's Holidays Around the World family event.",
+   "id": "la-treasures-of-the-southwest-trunk-show",
+   "lat": 36.17216,
+   "lng": -115.19027
+  },
+  {
+   "name": "Holidays Around the World at Nevada State Museum",
+   "category": "Family",
+   "place": "Nevada State Museum, 309 S. Valley View Blvd",
+   "time": "11am–3pm",
+   "free": false,
+   "source": "https://nvmuseums.org/nevada-museums-holiday-events-2026/",
+   "date": "2026-12-05",
+   "note": "Museum admission applies.",
+   "description": "An all-ages day exploring holiday traditions from different cultures with activities, crafts and live performances.",
+   "id": "la-holidays-around-the-world-at-nevada-stat",
+   "lat": 36.17216,
+   "lng": -115.19027
+  },
+  {
+   "name": "Holoholo City Lights Market",
+   "category": "Market",
+   "place": "Fergusons Downtown, 1028 E. Fremont St",
+   "time": "4pm–8pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/holoholo-city-lights-tickets-2004931097885",
+   "date": "2026-12-12",
+   "description": "A free holiday market inspired by Honolulu City Lights, with Hawaiian and Pacific Island food, local vendors, live music, poetry and a taiko performance.",
+   "id": "la-holoholo-city-lights-market",
+   "lat": 36.16704,
+   "lng": -115.13385
+  },
+  {
+   "name": "A Very Merry Makeke at Silverton",
+   "category": "Market",
+   "place": "Silverton Casino Lodge, 3333 Blue Diamond Rd",
+   "time": "12pm–6pm",
+   "free": true,
+   "source": "https://alohaspecialties.com/pages/events",
+   "date": "2026-12-19",
+   "description": "An island-style holiday market with 70+ local vendors, Santa photos, train rides, a petting zoo, character meet-and-greets, food and music.",
+   "id": "la-a-very-merry-makeke-at-silverton",
+   "lat": 36.04172,
+   "lng": -115.18423
+  },
+  {
+   "name": "Downtown PARC Car Gathering",
+   "category": "Shows & Expos",
+   "place": "Doberman Drawing Room, 1025 S 1st St",
+   "time": "7am–11am",
+   "free": false,
+   "source": "https://www.18b.org/event-details/downtown-parc-2027-01-16-07-00",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "until": "2027-01-30",
+    "from": "2026-12-05"
+   },
+   "note": "Every Saturday. Cost not listed.",
+   "description": "A weekly curated car gathering in the Arts District with enthusiast cars of all makes, local artists and businesses, coffee, food and music.",
+   "id": "la-downtown-parc-car-gathering",
+   "lat": 36.15994,
+   "lng": -115.15215
+  },
+  {
+   "name": "Nevada BBQ Association Monthly Meeting",
+   "category": "Food",
+   "place": "Premier Barbecue & Fire, 4425 Dean Martin Dr",
+   "time": "7pm",
+   "free": true,
+   "source": "https://www.nvbbq.org/",
+   "rule": {
+    "dates": [
+     "2026-12-16",
+     "2027-01-20"
+    ]
+   },
+   "note": "3rd Wednesday of each month. Open to the public.",
+   "description": "The Nevada BBQ Association's monthly meetup for barbecue fans of every level, with demos, tastings and talk about upcoming contests. Meetings are open to the public.",
+   "id": "la-nevada-bbq-association-monthly-meeting",
+   "lat": 36.09838,
+   "lng": -115.18126
+  },
+  {
+   "name": "Gingerbread & Jingle Bells",
+   "category": "Holiday",
+   "place": "Paradise Recreation Center, 4775 McLeod Dr",
+   "time": "5pm–6:30pm",
+   "free": false,
+   "source": "https://vegaslatest.com/calendar/2026/december",
+   "date": "2026-12-22",
+   "note": "$2 per person. Registration required.",
+   "description": "Decorate a gingerbread house with guided instruction and take photos with Santa at this Clark County holiday evening.",
+   "id": "la-gingerbread-jingle-bells",
+   "lat": 36.0989,
+   "lng": -115.1101
+  },
+  {
+   "name": "Gingerbread House Creations (NLV Libraries)",
+   "category": "Family",
+   "place": "City Hall Library, 2250 Las Vegas Blvd N, North Las Vegas",
+   "time": "4pm–5pm",
+   "free": true,
+   "source": "https://www.8newsnow.com/news/local-news/list-family-friendly-holiday-programs-from-north-las-vegas-library-district/",
+   "date": "2026-12-03",
+   "note": "Also Dec 9 at Aliante Library and Dec 16 (4–6pm) at Alexander Library. Ages 2–18.",
+   "description": "North Las Vegas Library District gingerbread house workshops for kids and teens, held at three branches.",
+   "id": "la-gingerbread-house-creations-nlv-librarie",
+   "lat": 36.20055,
+   "lng": -115.12145
+  },
+  {
+   "name": "Polar Express Storytime",
+   "category": "Family",
+   "place": "Alexander Library, 1755 W. Alexander Rd, North Las Vegas",
+   "time": "7pm–7:30pm",
+   "free": true,
+   "source": "https://www.8newsnow.com/news/local-news/list-family-friendly-holiday-programs-from-north-las-vegas-library-district/",
+   "date": "2026-12-17",
+   "note": "Ages 5–11.",
+   "description": "An evening Polar Express storytime at the North Las Vegas Library District's Alexander Library.",
+   "id": "la-polar-express-storytime",
+   "lat": 36.21885,
+   "lng": -115.16717
   }
  ],
  "center": [

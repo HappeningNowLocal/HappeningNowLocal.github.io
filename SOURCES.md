@@ -432,7 +432,7 @@ Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s 
 |---|---|---|
 | Henderson | https://www.lvhomeshows.com/attendees | Las Vegas Home Show at M Pavilion (Jan) |
 | Henderson | https://www.vegas24seven.com/ | Local news; The District at GVR December events, market closures |
-| Las Vegas | https://www.lasvegasevents.com/signature-events/ | Las Vegas Events signature events (America's Party NYE) |
+| Las Vegas | https://www.lasvegasevents.com/ | Las Vegas Events (America's Party NYE: /signature-events/181/americas-party); the /signature-events/ index now 404s |
 | Las Vegas | https://nlvnews.com/ | North Las Vegas city news; holiday event lineups |
 | Boulder City | https://bouldercityreview.com/ | Local paper; "Mark your calendars" monthly roundups |
 | Cedar City | https://www.upr.org/community-calendar | Utah Public Radio community calendar (Frontier Homestead exhibit) |
@@ -452,3 +452,35 @@ Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s 
 | Hurricane | https://www.discgolfscene.com/ (search Hurricane, UT) | Disc golf tournaments at Grandpa's Pond (charity bowl) |
 
 Notes from 2026-11-29 (scheduled refresh): No dead sources found. Re-checked all SOURCES.md links: 403/520/no-response ones are known bot blocks. clarkcountynv.gov/news/ now 404s, so the link points to /newslist. kingmanarena.com is Kingman, KANSAS, so don't use it. stateparks.utah.gov blocks curl (Cloudflare) but WebFetch works. Cattail Cove star party: the chamber calendar said Dec 29, but azstateparks.com says Jan 2, 2027, so use the park page. Farmers Market at The District is closed Dec 24 and Dec 31.
+
+## Added 2026-12-02 (Dec 2 scheduled refresh)
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://tvllvatthevillage.com/events | The Village at Lake Las Vegas (free Saturday night concerts, holiday events) |
+| Henderson / Las Vegas | https://lasvegasweekly.com/ae/ (weekly Superguide) | Weekly roundup; confirm each item with the organizer |
+| Las Vegas | https://vegaslatest.com/calendar/ (e.g. /calendar/2026/12) | Community calendar; future months may 404 until posted |
+| Las Vegas | https://nvmuseums.org/ (Nevada State Museum, Las Vegas events) | Holiday trunk show, Holidays Around the World |
+| Las Vegas | https://alohaspecialties.com/pages/events | Holoholo and Makeke Hawaiian markets |
+| Las Vegas | https://www.cactusjoeslv.com/ | Cactus Joe's Winter Market (southwest valley) |
+| Las Vegas | https://nvbbq.org/ | Nevada BBQ Association monthly meetings |
+| Las Vegas | https://www.8newsnow.com/news/local-news/ (NLV library holiday program lists) | North Las Vegas library holiday programs |
+| Las Vegas | https://www.18b.org/ | 18b Arts District events (Downtown PARC car gathering) |
+| Cedar City | https://ironcountynews.com/ | LOW CONFIDENCE: AI-generated news site; use only as a lead and verify elsewhere |
+| St. George | https://catcountryutah.com/ (Southern Utah event guides) | Holiday roundups; confirm with organizer |
+| St. George | https://www.stgeorgecarshows.com/ | Car show calendar (TLS fails from this box; WebFetch works) |
+| Lake Havasu City | https://www.firstfridayhavasu.com/calendar | First Friday street events and tree lighting |
+| Kingman | https://thebee.news/ | Local news; republishes City of Kingman press releases (Street of Lights updates) |
+| Hurricane | https://hvchamber.com/ | Hurricane Valley Chamber events |
+| Boulder City | https://runsignup.com/ (Boulder City races, e.g. DAM Ultra) | Trail and road races |
+| Salt Lake City | https://www.hoglezoo.org/ | Hogle Holidays ZooLights |
+| Salt Lake City | https://thanksgivingpoint.org/ | Luminaria and seasonal events (Lehi) |
+| Los Angeles | https://olveraevents.com/ | Olvera Street Las Posadas and festivals |
+| Los Angeles | https://www.descansogardens.org/ | Enchanted Forest of Light |
+| San Diego | https://timesofsandiego.com/ | Community event roundups (Encinitas Holiday Parade) |
+| San Diego | https://zoo.sandiegozoo.org/ | Jungle Bells |
+| San Diego | https://libertystation.com/events/ | Liberty Station events (menorah lighting) |
+| San Diego | https://www.sandiego.gov/event/ (Parks & Rec event pages) | Rec center festivals (Merry & Bright Fest) |
+| Henderson | https://festivalnet.com/ (Henderson craft shows) | Craft show listings (Tinsel & Treasures, M Resort) |
+| Phoenix | https://celebrateart.com/ | Celebration of Fine Art (Scottsdale, Jan–Mar) |
+
+Notes from 2026-12-02 (scheduled refresh): No dead sources removed. The lasvegasevents.com /signature-events/ index now 404s, so that row points to the homepage (the America's Party event page still works). TLS failures from this box (allthegunshows, poway.org, stgeorgecarshows, kingmanchamber, events.suu.edu) are proxy issues, not dead sites. Liberty Station menorah lighting moved to Dec 6 (5–8pm) per libertystation.com. havasunews article text is obfuscated in raw HTML; use firstfridayhavasu.com instead. ironcountynews.com is AI-generated; do not use it as an event source. The geocode cache returns the freeway for "100 W. Lake Mead Pkwy, Henderson" (Gibson Library); use 36.03976, -114.98903. Lake Havasu 4x4 Winter Jamboree stays Jan 20–23 per the official site (lake.com shows wrong dates).

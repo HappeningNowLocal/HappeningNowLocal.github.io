@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -43,25 +43,6 @@
    "lng": -113.58673
   },
   {
-   "name": "Kickoff to Christmas",
-   "category": "Holiday",
-   "place": "Downtown St. George (Town Square)",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://www.sgcityutah.gov/activity/special_events/kickoff_to_christmas.php",
-   "date": "2026-11-30",
-   "note": "Santa photos, choirs, cookies and cocoa. Children's museum open late.",
-   "description": "St. George's yearly holiday kickoff on the Monday after Thanksgiving. Santa visits for pictures, school choirs and local talent perform, hot chocolate and cookies are served while supplies last, and the Children's Museum stays open late with crafts.",
-   "know": [
-    "The event is free, but standard carousel fees apply."
-   ],
-   "id": "st-kickoff-to-christmas",
-   "lat": 37.11101,
-   "lng": -113.58395,
-   "featured": true,
-   "why": "City flagship holiday event"
-  },
-  {
    "name": "Dickens' Christmas Festival",
    "category": "Shows & Expos",
    "place": "Dixie Convention Center, 1835 Convention Center Dr",
@@ -80,7 +61,9 @@
    "id": "st-dickens-christmas-festival",
    "convention": true,
    "lat": 37.07713,
-   "lng": -113.5822
+   "lng": -113.5822,
+   "featured": true,
+   "why": "Big annual holiday festival"
   },
   {
    "name": "North Pole Express",
@@ -164,20 +147,6 @@
    "id": "st-tuacahn-saturday-market",
    "lat": 37.19034,
    "lng": -113.65873
-  },
-  {
-   "name": "Christmas in Dixie Tree Lighting",
-   "category": "Holiday",
-   "place": "Veterans Park, Washington",
-   "time": "6pm",
-   "free": true,
-   "source": "https://washingtonutah.gov/community/celebrations/treelight",
-   "date": "2026-11-30",
-   "note": "Free.",
-   "description": "Christmas in Dixie Tree Lighting at Veterans Park, Washington. Free.",
-   "id": "st-christmas-in-dixie-tree-lighting",
-   "lat": 37.1316,
-   "lng": -113.5089
   },
   {
    "name": "Samichlaus Abend",
@@ -485,8 +454,6 @@
    "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
    "rule": {
     "dates": [
-     "2026-11-30",
-     "2026-12-01",
      "2026-12-02",
      "2026-12-03",
      "2026-12-04",
@@ -580,7 +547,7 @@
    "time": "2pm–4pm",
    "free": true,
    "source": "https://washco.libcal.com/event/16132537",
-   "description": "The Washington County Library's free Saturday afternoon movie matinee at the St. George branch. Nov 14 is the live-action Moana.",
+   "description": "The Washington County Library's free Saturday afternoon movie matinee at the St. George branch.",
    "note": "Most Saturdays. Free.",
    "lat": 37.10685,
    "lng": -113.58507,
@@ -855,6 +822,59 @@
    "description": "A group art exhibition exploring rupture in landscape and meaning, pairing each artist's abstract landscape work with a question about form versus metaphor. Features Shely Coleman, Micah Henrie, Tyler Tane Huntzinger, Aaron Cordell Johnson, David Mensing, Matt Pectol, Barry Scharf and Steve Sheffield.",
    "lat": 37.10475,
    "lng": -113.56852
+  },
+  {
+   "name": "SUNYFL American Legion Car Show",
+   "category": "Shows & Expos",
+   "place": "Desert Hills Middle School, 936 Desert Hills Dr",
+   "time": "10am–2pm",
+   "free": false,
+   "source": "https://carcruisefinder.com/car-show/sunyfl-american-legion-car-show/",
+   "date": "2027-01-16",
+   "note": "Show cars $25 to enter (register 8–11am). Spectator cost not listed.",
+   "description": "A charity car show hosted by the Classic Garage of Southern Utah Car Club with 17 vehicle classes, a 6-foot Best in Show trophy, a youth football showcase, local food, music and family activities. Benefits SUNYFL youth football and the American Legion.",
+   "id": "st-sunyfl-american-legion-car-show",
+   "lat": 37.05188,
+   "lng": -113.56807
+  },
+  {
+   "name": "World's Largest Jigsaw Puzzle Display",
+   "category": "Family",
+   "place": "St. George Branch Library, 88 W 100 S (Forsyth Community Room B)",
+   "time": "10am–7:45pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/18131571",
+   "date": "2026-12-10",
+   "description": "See Eric Dowdle's \"What a Wonderful World,\" billed as the world's largest jigsaw puzzle: 60 assembled 1,000-piece panels joined into a 30-foot display that features St. George among places around the world. One day only.",
+   "id": "st-world-s-largest-jigsaw-puzzle-display",
+   "lat": 37.10685,
+   "lng": -113.58507
+  },
+  {
+   "name": "Judaism 101: Hanukkah",
+   "category": "Holiday",
+   "place": "St. George Branch Library, 88 W 100 S (Joy Atkin Conference Room A)",
+   "time": "5pm–7:45pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/18048192",
+   "date": "2026-12-08",
+   "description": "An adult community program at the St. George library introducing Hanukkah and its traditions.",
+   "id": "st-judaism-101-hanukkah",
+   "lat": 37.10685,
+   "lng": -113.58507
+  },
+  {
+   "name": "St. George Astronomy Group Meetup",
+   "category": "Outdoors & Nature",
+   "place": "Washington Branch Library, 220 N 300 E, Washington",
+   "time": "5pm–7:30pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/18046683",
+   "date": "2027-01-09",
+   "description": "The St. George Astronomy Group's community gathering at the Washington branch library, listed as a community event on the library calendar.",
+   "id": "st-st-george-astronomy-group-meetup",
+   "lat": 37.13439,
+   "lng": -113.50436
   }
  ],
  "center": [

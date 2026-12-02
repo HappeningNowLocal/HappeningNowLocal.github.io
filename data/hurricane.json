@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -18,21 +18,6 @@
    "lng": -113.3363
   },
   {
-   "name": "Hurricane City Christmas Tree Lighting",
-   "category": "Holiday",
-   "place": "Hurricane Community Center & Splash Pad, 63 S 100 W",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://sgwom.com/events/hurricane-city-christmas-tree-lighting-2026/",
-   "date": "2026-11-30",
-   "description": "Hurricane's community tree lighting with donuts and hot cocoa, a live nativity, horse-drawn carriage rides and a visit from Santa.",
-   "id": "hu-hurricane-city-christmas-tree-lighting-2026-11-30",
-   "lat": 37.17559,
-   "lng": -113.28952,
-   "featured": true,
-   "why": "City flagship holiday event"
-  },
-  {
    "name": "Hurricane Valley Christmas Tree Festival",
    "category": "Holiday",
    "place": "Hurricane Community Center, 63 S 100 W",
@@ -44,7 +29,9 @@
    "description": "Decorated Christmas trees up for auction, a bake sale, local vendors, Christmas trains, nativity displays, raffles and live entertainment, plus Santa. Proceeds benefit the Hurricane Police Department's Shop with a Cop program.",
    "id": "hu-hurricane-valley-christmas-tree-festival-2026-12-10",
    "lat": 37.17559,
-   "lng": -113.28952
+   "lng": -113.28952,
+   "featured": true,
+   "why": "City holiday festival"
   },
   {
    "name": "Southern Utah Market Christmas Pop-Up",
@@ -313,19 +300,6 @@
    "lng": -113.28989
   },
   {
-   "name": "Toquerville Tree Lighting",
-   "category": "Holiday",
-   "place": "Toquerville City Hall, 212 N Toquerville Blvd, Toquerville",
-   "time": "7pm",
-   "free": true,
-   "source": "https://www.toquerville.utah.gov/media/4081",
-   "date": "2026-11-30",
-   "description": "Toquerville's community Christmas tree lighting at City Hall.",
-   "id": "hu-toquerville-tree-lighting",
-   "lat": 37.25495,
-   "lng": -113.28456
-  },
-  {
    "name": "Toquerville Wreaths Across America",
    "category": "Holiday",
    "place": "Toquerville Cemetery, 1200 S Toquer Blvd, Toquerville",
@@ -352,6 +326,19 @@
    "description": "A one-day, two-round charity disc golf tournament benefiting the Utah Food Bank, with a custom disc for every player, hot chocolate, a hot chili lunch and a Best Chili award for cook-off contestants. Players can buy 'string' to extend throws, with all proceeds going to the food bank.",
    "lat": 37.17706,
    "lng": -113.37647
+  },
+  {
+   "name": "Noon Year's Eve Party at Hildale Library",
+   "category": "Family",
+   "place": "Hildale Branch Library, Hildale",
+   "time": "11am–12pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/17365831",
+   "date": "2026-12-30",
+   "description": "Ring in the new year early with treats, games and a countdown to noon with a balloon drop. For kids.",
+   "id": "hu-noon-year-s-eve-party-at-hildale-library",
+   "lat": 37.00605,
+   "lng": -112.96371
   }
  ],
  "center": [

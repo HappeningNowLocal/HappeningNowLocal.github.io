@@ -1,6 +1,6 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Mingle Jingle Christmas Bazaar",
@@ -28,7 +28,12 @@
    "lat": 35.19454,
    "lng": -114.07334,
    "featured": true,
-   "why": "Big annual festival"
+   "why": "Big annual festival",
+   "know": [
+    "The city confirmed on Dec 1 that the event is on as planned.",
+    "Beale St is closed between 1st and 6th Streets from noon to 9pm.",
+    "The tree lighting debuts a new 26-foot LED tree synced to music with the historic train."
+   ]
   },
   {
    "name": "Downtown Cookie Crawl",

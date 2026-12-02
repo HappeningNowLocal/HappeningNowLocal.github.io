@@ -1,6 +1,6 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Balboa Park December Nights",
@@ -129,15 +129,18 @@
   {
    "name": "Liberty Station Menorah Lighting",
    "category": "Holiday",
-   "place": "Liberty Station Central Promenade",
-   "time": "See source",
+   "place": "Liberty Station Central Promenade, 2850 Roosevelt Rd",
+   "time": "5pm–8pm",
    "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-12-04",
-   "description": "A public menorah lighting for the first night of Hanukkah, with the Chabads of Downtown San Diego and Pacific Beach.",
+   "source": "https://libertystation.com/events/salute-the-season/menorah-lighting",
+   "date": "2026-12-06",
+   "description": "A free, family-friendly Hanukkah celebration with live entertainment, packaged treats and the traditional menorah lighting, next to the Rady Children's Ice Rink. Hosted with the Chabads of Downtown San Diego and Pacific Beach.",
    "id": "sd-liberty-station-menorah-lighting-2026-12-0",
    "lat": 32.73873,
-   "lng": -117.215
+   "lng": -117.215,
+   "know": [
+    "The menorah stays lit each night of Hanukkah."
+   ]
   },
   {
    "name": "Starlight Parade & Festival",
@@ -669,6 +672,61 @@
    "description": "Little Miracles Co. celebrates two years with a Valentine's pop-up market of 30+ local vendors selling handmade goods, gifts and treats. Free admission, all ages.",
    "lat": 32.70496,
    "lng": -117.14534
+  },
+  {
+   "name": "Jungle Bells at the San Diego Zoo",
+   "category": "Holiday",
+   "place": "San Diego Zoo, 2920 Zoo Dr, Balboa Park",
+   "time": "Until 8pm",
+   "free": false,
+   "source": "https://zoo.sandiegozoo.org/jungle-bells",
+   "rule": {
+    "dow": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "until": "2027-01-03",
+    "skip": [
+     "2026-12-24"
+    ],
+    "from": "2026-12-19"
+   },
+   "note": "Dec 19–Jan 3 (not Dec 24). Included with zoo admission.",
+   "description": "The zoo stays open until 8pm with holiday light trails, the Holiday Forest, brass and a cappella performers, Reindeer Games and holiday treats.",
+   "id": "sd-jungle-bells-at-the-san-diego-zoo",
+   "lat": 32.73599,
+   "lng": -117.15065
+  },
+  {
+   "name": "Encinitas Holiday Parade",
+   "category": "Holiday",
+   "place": "S. Coast Highway 101 between D and J Streets, Encinitas",
+   "time": "5:30pm",
+   "free": true,
+   "source": "https://timesofsandiego.com/community/2026/11/25/christmas-holiday-celebrations-parades-san-diego-county/",
+   "date": "2026-12-05",
+   "description": "North County's largest holiday parade, themed \"40 and Still Fabulous\" for the city's 40th birthday. It usually opens with a tree lighting and Santa at The Lumberyard; 10,000+ spectators expected.",
+   "id": "sd-encinitas-holiday-parade",
+   "lat": 33.0428,
+   "lng": -117.293
+  },
+  {
+   "name": "Merry & Bright Fest",
+   "category": "Family",
+   "place": "San Carlos Recreation Center, 6445 Lake Badin Ave",
+   "time": "5pm–7pm",
+   "free": true,
+   "source": "https://www.sandiego.gov/event/merry-bright-fest-san-carlos-recreation-center",
+   "date": "2026-12-11",
+   "description": "A free indoor holiday night at a city rec center with holiday crafts and a visit from a special guest.",
+   "id": "sd-merry-bright-fest",
+   "lat": 32.79833,
+   "lng": -117.02204
   }
  ],
  "center": [

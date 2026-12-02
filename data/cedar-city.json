@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-11-29",
+ "checked": "2026-12-02",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -25,24 +25,6 @@
    "lng": -113.07993,
    "featured": true,
    "why": "Big holiday market"
-  },
-  {
-   "name": "Holiday Tree Jubilee",
-   "category": "Holiday",
-   "place": "Cedar City",
-   "time": "Nov 28 3–8pm; Nov 30–Dec 1 5–8pm",
-   "free": false,
-   "source": "https://www.duckcreekvillageinn.com/southern-utah-events",
-   "date": "2026-11-28",
-   "end": "2026-12-01",
-   "price": "See source",
-   "description": "Cedar City's Holiday Tree Jubilee, open Nov 28 and Nov 30–Dec 1.",
-   "know": [
-    "Hours: Nov 28 3–8pm; Nov 30–Dec 1 5–8pm."
-   ],
-   "id": "ce-holiday-tree-jubilee",
-   "lat": 37.67742,
-   "lng": -113.06183
   },
   {
    "name": "SUMA Exhibition: Tooveep (The Land)",
@@ -533,6 +515,47 @@
    "description": "High school musicians from around the region perform with the SUU festival orchestra under Dr. Xun Sun after a day of rehearsals. The concert is free and open to the public.",
    "lat": 37.67797,
    "lng": -113.0676
+  },
+  {
+   "name": "Cedar City Junior Ballet: The Nutcracker",
+   "category": "Holiday",
+   "place": "Heritage Theater, 105 N. 100 East",
+   "time": "7:30pm",
+   "free": true,
+   "source": "https://www.cedarcityut.gov/Calendar.aspx?view=list",
+   "date": "2026-12-04",
+   "end": "2026-12-05",
+   "note": "Free tickets from Cedar City Junior Ballet; reserve through the company's ticket link on the city listing.",
+   "description": "Cedar City Junior Ballet's holiday Nutcracker at the Heritage Theater, with free tickets offered as a thank-you to the community.",
+   "id": "ce-cedar-city-junior-ballet-the-nutcracker",
+   "lat": 37.68031,
+   "lng": -113.06014
+  },
+  {
+   "name": "SUU Guitar Studio Showcase",
+   "category": "Movies & Music",
+   "place": "Okerlund Concert Hall, Eccles Music Center, SUU",
+   "time": "12pm–1:30pm",
+   "free": true,
+   "source": "https://go-do.live/event/guitar-studio-showcase-performance-eccles-music-center-cedar-city-ut-9902c56aae889b9b/",
+   "date": "2026-12-03",
+   "description": "Southern Utah University guitar students play solo pieces from the semester in a free lunchtime showcase open to all.",
+   "id": "ce-suu-guitar-studio-showcase",
+   "lat": 37.67485,
+   "lng": -113.0731
+  },
+  {
+   "name": "Iron County Hobby Hop",
+   "category": "Family",
+   "place": "Festival Hall / Heritage Center, 105 N. 100 East",
+   "time": "6pm–8pm",
+   "free": true,
+   "source": "https://go-do.live/event/hobby-hop-festival-hall-heritage-center-conference-cedar-city-ut-b583260773c00955/",
+   "date": "2027-01-27",
+   "description": "Meet local clubs, hobby groups, volunteer opportunities and community organizations in one place. Free and open to everyone.",
+   "id": "ce-iron-county-hobby-hop",
+   "lat": 37.68031,
+   "lng": -113.06014
   }
  ],
  "center": [
