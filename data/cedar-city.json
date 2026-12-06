@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -145,52 +145,6 @@
    "lng": -112.834
   },
   {
-   "name": "Cedar City Farmers Market (North)",
-   "category": "Market",
-   "place": "Design & Flooring parking lot, 2232 N Main St",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
-   "rule": {
-    "dow": [
-     6
-    ],
-    "until": "2026-12-05"
-   },
-   "note": "Saturdays through Dec 5.",
-   "description": "Farm products, prepared foods and handmade goods at the north Cedar City Saturday market.",
-   "id": "ce-cedar-city-farmers-market-north",
-   "lat": 37.71816,
-   "lng": -113.05911
-  },
-  {
-   "name": "SUMA First Friday",
-   "category": "Art & Craft",
-   "place": "Southern Utah Museum of Art, 13 S 300 W",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://sgwom.com/events/suma-first-friday-december-2026/",
-   "date": "2026-12-04",
-   "description": "A free First Friday evening at the Southern Utah Museum of Art on the SUU campus.",
-   "id": "ce-suma-first-friday",
-   "lat": 37.67703,
-   "lng": -113.06616
-  },
-  {
-   "name": "A Very SUMA Holiday Sale",
-   "category": "Holiday",
-   "place": "Southern Utah Museum of Art, 13 S 300 W",
-   "time": "10am–6pm",
-   "free": true,
-   "source": "https://sgwom.com/events/a-very-suma-holiday-2026/",
-   "date": "2026-11-28",
-   "end": "2026-12-05",
-   "description": "A holiday art and gift sale at the Southern Utah Museum of Art.",
-   "id": "ce-a-very-suma-holiday-sale",
-   "lat": 37.67703,
-   "lng": -113.06616
-  },
-  {
    "name": "86th Annual Handel's Messiah",
    "category": "Holiday",
    "place": "Heritage Center Theater, 105 N 100 East",
@@ -216,7 +170,6 @@
    "source": "https://www.duckcreekvillageinn.com/cedar-city-events",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-12",
      "2026-12-19"
     ]
@@ -288,21 +241,6 @@
    "id": "ce-winter-solstice-at-suma"
   },
   {
-   "name": "SUU Ceramics Guild Holiday Sale",
-   "category": "Art & Craft",
-   "date": "2026-12-01",
-   "end": "2026-12-02",
-   "place": "Sharwan Smith Student Center (Living Room), Southern Utah University",
-   "time": "9am–5pm",
-   "free": true,
-   "source": "https://events.suu.edu/event/ceramics-guild-fall-sale",
-   "description": "SUU ceramics students sell one-of-a-kind handmade pottery and ceramic art, just in time for holiday gifts.",
-   "note": "Free to browse; prices vary per piece.",
-   "id": "ce-suu-ceramics-guild-holiday-sale",
-   "lat": 37.6755,
-   "lng": -113.07134
-  },
-  {
    "name": "Bryce Canyon Visitor Center Ranger Talk",
    "category": "Outdoors & Nature",
    "place": "Bryce Canyon Visitor Center (plaza or exhibit area)",
@@ -322,7 +260,6 @@
     "from": "2026-11-16",
     "until": "2027-04-03",
     "skip": [
-     "2026-12-02",
      "2026-12-09",
      "2026-12-10",
      "2026-12-25"
@@ -339,20 +276,6 @@
    "lng": -112.1696
   },
   {
-   "name": "Red Acre Christmas",
-   "category": "Holiday",
-   "place": "Red Acre Farm, 2322 W 4375 N, Cedar City",
-   "time": "11am–3pm",
-   "free": true,
-   "source": "https://www.redacrefarmcsa.org/event-details/14th-annual-red-acre-christmas",
-   "date": "2026-12-05",
-   "note": "No admission fee. Farm stand open until 5pm.",
-   "description": "The 14th annual holiday open house at Red Acre Farm: complimentary hot cider, marshmallow roasting by the fire, farm walks, a farm stand of pies and baked goods, artisan gifts, fresh-cut Christmas trees and handmade wreaths.",
-   "id": "ce-red-acre-christmas-2026-12-05",
-   "lat": 37.75678,
-   "lng": -113.09297
-  },
-  {
    "name": "Santa Claus Is Coming to Town (The Forge)",
    "category": "Family",
    "place": "The Forge at Cedar Fun Center, 170 E Fiddlers Canyon Rd",
@@ -362,7 +285,6 @@
    "source": "https://www.theforgearts.com/event-details/santa-claus-is-coming-to-town-2026-12-12-14-00",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-11",
      "2026-12-12",
      "2026-12-14"
@@ -422,21 +344,6 @@
    "lng": -112.8504,
    "featured": true,
    "why": "New Year's fireworks"
-  },
-  {
-   "name": "The Community Nutcracker",
-   "category": "Holiday",
-   "place": "Canyon View High School Auditorium, 166 W. 1925 N",
-   "time": "Fri 7pm; Sat 1pm & 7pm",
-   "free": false,
-   "price": "$10 adults, $6 ages 2–18",
-   "source": "https://www.stgeorgeutah.com/announcements/the-community-nutcracker-returns-to-cedar-city-dec-4-and-5/article_bd6a8781-b43f-4716-a650-2bef738a48ba.html",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "description": "Cedar City's community production of The Nutcracker, a holiday tradition since 2022 featuring more than 200 local performers.",
-   "id": "ce-the-community-nutcracker",
-   "lat": 37.71243,
-   "lng": -113.06668
   },
   {
    "name": "Cedar City Christmas Lane",
@@ -517,34 +424,6 @@
    "lng": -113.0676
   },
   {
-   "name": "Cedar City Junior Ballet: The Nutcracker",
-   "category": "Holiday",
-   "place": "Heritage Theater, 105 N. 100 East",
-   "time": "7:30pm",
-   "free": true,
-   "source": "https://www.cedarcityut.gov/Calendar.aspx?view=list",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "note": "Free tickets from Cedar City Junior Ballet; reserve through the company's ticket link on the city listing.",
-   "description": "Cedar City Junior Ballet's holiday Nutcracker at the Heritage Theater, with free tickets offered as a thank-you to the community.",
-   "id": "ce-cedar-city-junior-ballet-the-nutcracker",
-   "lat": 37.68031,
-   "lng": -113.06014
-  },
-  {
-   "name": "SUU Guitar Studio Showcase",
-   "category": "Movies & Music",
-   "place": "Okerlund Concert Hall, Eccles Music Center, SUU",
-   "time": "12pm–1:30pm",
-   "free": true,
-   "source": "https://go-do.live/event/guitar-studio-showcase-performance-eccles-music-center-cedar-city-ut-9902c56aae889b9b/",
-   "date": "2026-12-03",
-   "description": "Southern Utah University guitar students play solo pieces from the semester in a free lunchtime showcase open to all.",
-   "id": "ce-suu-guitar-studio-showcase",
-   "lat": 37.67485,
-   "lng": -113.0731
-  },
-  {
    "name": "Iron County Hobby Hop",
    "category": "Family",
    "place": "Festival Hall / Heritage Center, 105 N. 100 East",
@@ -554,6 +433,56 @@
    "date": "2027-01-27",
    "description": "Meet local clubs, hobby groups, volunteer opportunities and community organizations in one place. Free and open to everyone.",
    "id": "ce-iron-county-hobby-hop",
+   "lat": 37.68031,
+   "lng": -113.06014
+  },
+  {
+   "name": "14th Annual Pink Christmas",
+   "category": "Holiday",
+   "place": "Heritage Center Theater, 105 N 100 E",
+   "time": "6pm–9:30pm",
+   "free": false,
+   "price": "Fundraiser; see Brave Ribbon Foundation",
+   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
+   "date": "2026-12-08",
+   "description": "The Brave Ribbon Foundation's annual holiday fundraiser for local families fighting cancer, with a silent auction, bake sale, local dance company performances and Santa.",
+   "id": "ce-14th-annual-pink-christmas-2026-12-08",
+   "lat": 37.68031,
+   "lng": -113.06014
+  },
+  {
+   "name": "Holiday Hoopla: Breakfast with Santa",
+   "category": "Family",
+   "place": "Cross Hollows Event Center, 11 S Cross Hollows Dr",
+   "time": "8:30am–10:30am",
+   "free": false,
+   "price": "$10 adults; $8 kids; $32 family of 4; 2 and under free",
+   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
+   "date": "2026-12-12",
+   "note": "Limited tickets; reserve at (435) 531-9368 or (435) 233-5862. Indoors.",
+   "description": "An indoor community Christmas celebration with breakfast with Santa.",
+   "id": "ce-holiday-hoopla-breakfast-with-santa-2026-12-12",
+   "lat": 37.67786,
+   "lng": -113.10829
+  },
+  {
+   "name": "Yuletide! Christmas Dance Production",
+   "category": "Holiday",
+   "place": "Heritage Center Theater, 105 N 100 E",
+   "time": "7:30pm–9pm",
+   "free": false,
+   "price": "$25; seniors & students $15",
+   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
+   "rule": {
+    "dates": [
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-21",
+     "2026-12-22"
+    ]
+   },
+   "description": "John Mead Dance Company's original, family-friendly Christmas-themed dance production, choreographed by Mr. Mead.",
+   "id": "ce-yuletide-christmas-dance-production-r",
    "lat": 37.68031,
    "lng": -113.06014
   }

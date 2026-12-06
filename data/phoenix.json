@@ -1,25 +1,7 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
-  {
-   "name": "First Friday Art Walk",
-   "category": "Art & Craft",
-   "place": "Downtown Phoenix (Tap That Downtown, 909 N 5th St)",
-   "time": "5pm",
-   "free": true,
-   "source": "https://dtphx.org/do/first-friday-1",
-   "rule": {
-    "dates": [
-     "2026-12-04"
-    ]
-   },
-   "note": "No cover.",
-   "description": "A neighborhood celebration with art, street vendors, live music, entertainment, food and craft beer. No cover.",
-   "id": "ph-first-friday-art-walk",
-   "lat": 33.45806,
-   "lng": -112.0672
-  },
   {
    "name": "Pickers Playground Vintage Market",
    "category": "Market",
@@ -55,26 +37,6 @@
    "id": "ph-kerm-s-phx",
    "lat": 33.4525,
    "lng": -112.06897
-  },
-  {
-   "name": "APS Electric Light Parade",
-   "category": "Holiday",
-   "place": "Starts Central Ave. & Montebello Ave.",
-   "time": "7pm",
-   "free": true,
-   "source": "https://www.phoenix.gov/administration/departments/parks/classes-programs/featured-events/aps-electric-light-parade.html",
-   "date": "2026-12-05",
-   "note": "Free; arrive early for curb spots.",
-   "description": "The City of Phoenix's 39th annual light parade, where families, neighborhood groups and businesses celebrate the season. The route runs from Central and Montebello to 7th St. and Indian School Rd.",
-   "know": [
-    "Roads close 5–11pm.",
-    "Coolers OK; no alcohol or glass."
-   ],
-   "id": "ph-aps-electric-light-parade-2026-12-05",
-   "lat": 33.51936,
-   "lng": -112.07385,
-   "featured": true,
-   "why": "Big annual parade"
   },
   {
    "name": "Tempe Festival of the Arts",
@@ -134,7 +96,6 @@
    "price": "$10–$20/vehicle",
    "rule": {
     "dates": [
-     "2026-12-04",
      "2026-12-18"
     ]
    },
@@ -176,20 +137,6 @@
    "id": "ph-mesa-temple-christmas-lights",
    "lat": 33.41276,
    "lng": -111.81967
-  },
-  {
-   "name": "Chandler Tumbleweed Tree Lighting & Parade of Lights",
-   "category": "Holiday",
-   "place": "Downtown Chandler",
-   "time": "4:30pm–9pm",
-   "free": true,
-   "source": "https://www.chandleraz.gov/events/tumbleweed-tree-lighting-ceremony",
-   "date": "2026-12-05",
-   "note": "Free.",
-   "description": "Chandler Tumbleweed Tree Lighting & Parade of Lights at Downtown Chandler. Free.",
-   "id": "ph-chandler-tumbleweed-tree-lighting-parade",
-   "lat": 33.2929,
-   "lng": -111.84256
   },
   {
    "name": "Moon Valley Hanukkah Festival",
@@ -357,7 +304,6 @@
    "category": "Festival",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2027-01-02"
     ]
    },
@@ -605,9 +551,6 @@
    "source": "https://dbg.org/events/seasonal-events/",
    "rule": {
     "dates": [
-     "2026-11-29",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-06",
      "2026-12-11",
      "2026-12-12",
@@ -649,7 +592,6 @@
    "source": "https://www.experiencescottsdale.com/event/winter-at-the-waterfront/374951/",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-12",
      "2026-12-19"
     ]
@@ -801,6 +743,87 @@
    "id": "ph-celebration-of-fine-art",
    "lat": 33.6563,
    "lng": -111.8875
+  },
+  {
+   "name": "16th Annual Arizona Balloon Classic",
+   "category": "Festival",
+   "place": "Wild Horse Pass Festival Grounds, 19593 S 48th St, Chandler",
+   "time": "Fri from 4pm; Sat–Sun 7am–9pm",
+   "free": false,
+   "price": "GA $18–$22; kids 12 and under free; parking $10",
+   "source": "https://abcfest.com/guides/things-to-do-phoenix-chandler-january-2027",
+   "date": "2027-01-15",
+   "end": "2027-01-17",
+   "note": "Morning launches Sat–Sun 7:30–8:30am; evening desert glows 7–9pm. Weather permitting.",
+   "description": "Hot air balloon festival with morning launches, tethered rides, evening balloon glows, a classic car show, food fest, live music and a free Family Fun Zone.",
+   "know": [
+    "Military, veterans, first responders and nurses free with ID.",
+    "Tethered rides $30 adults, $15 kids."
+   ],
+   "id": "ph-16th-annual-arizona-balloon-classic-2027-01-15",
+   "lat": 33.26797,
+   "lng": -111.96541
+  },
+  {
+   "name": "The Arizona Wine Festival",
+   "category": "Food",
+   "place": "Heritage & Science Park, 113 N 6th St",
+   "time": "11am–7pm",
+   "free": false,
+   "price": "$25",
+   "source": "https://dtphx.org/do/the-arizona-wine-festival-1",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "description": "Arizona wineries, craft and artisan vendors, food trucks and live entertainment at Heritage & Science Park in downtown Phoenix.",
+   "id": "ph-the-arizona-wine-festival-2027-01-30",
+   "lat": 33.44937,
+   "lng": -112.06629
+  },
+  {
+   "name": "AZ Soup Festival",
+   "category": "Food",
+   "place": "Heritage & Science Park, 113 N 6th St",
+   "time": "12pm–3pm (VIP from 11am)",
+   "free": false,
+   "price": "GA $55; VIP $70",
+   "source": "https://exceptionalvibe.ticketsauce.com/e/2027-az-soup-festival",
+   "date": "2027-01-24",
+   "note": "21+ only. Unlimited soup samples and 8 drink tickets.",
+   "description": "Unlimited soup samples from Arizona restaurants and chefs, from chili and pho to pozole and French onion, plus drink tastings from local breweries and distilleries.",
+   "id": "ph-az-soup-festival-2027-01-24",
+   "lat": 33.44937,
+   "lng": -112.06629
+  },
+  {
+   "name": "Desert Sol Festival at Desert Botanical Garden",
+   "category": "Festival",
+   "place": "Desert Botanical Garden, 1201 N Galvin Pkwy",
+   "time": "10am–10pm",
+   "free": false,
+   "price": "Garden admission; see dbg.org",
+   "source": "https://dbg.org/events/desert-sol-festival/2027-01-15/",
+   "rule": {
+    "dates": [
+     "2027-01-15",
+     "2027-01-16",
+     "2027-01-17",
+     "2027-01-18",
+     "2027-01-22",
+     "2027-01-23",
+     "2027-01-24",
+     "2027-01-29",
+     "2027-01-30",
+     "2027-01-31",
+     "2027-02-05",
+     "2027-02-06",
+     "2027-02-07"
+    ]
+   },
+   "note": "Six weekends through Feb 21.",
+   "description": "A new winter festival at the Desert Botanical Garden: live music from day into night, food and drinks, indigenous artisan demos, Super Bloom immersive art and a glowing Winter Garden After Dark.",
+   "id": "ph-desert-sol-festival-at-desert-botanical-r",
+   "lat": 33.46206,
+   "lng": -111.945
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -141,44 +141,6 @@
    "lng": -115.12532
   },
   {
-   "name": "WinterFest Tree Lighting & Drone Show",
-   "category": "Holiday",
-   "place": "Water Street Plaza",
-   "time": "5pm–7:30pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/residents/special-interest/winterfest",
-   "date": "2026-12-03",
-   "description": "Night one of Henderson's WinterFest: the annual tree lighting on Water Street Plaza with music from The Swingles and local chorus groups, food vendors, and a drone show. It kicks off the city's holiday season.",
-   "know": [
-    "Free parking at the Water Street and City Hall garages and nearby lots; no shuttle, so arrive early.",
-    "Schedule subject to change."
-   ],
-   "id": "he-winterfest-tree-lighting-drone-show",
-   "lat": 36.03031,
-   "lng": -114.98094,
-   "featured": true,
-   "why": "City flagship holiday event"
-  },
-  {
-   "name": "WinterFest Electric Light Parade",
-   "category": "Holiday",
-   "place": "Water Street, Basic Rd to Victory Rd",
-   "time": "6:30pm–8:30pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/residents/special-interest/winterfest",
-   "date": "2026-12-04",
-   "description": "Night two of WinterFest: glowing floats, bands, cheer teams and costumes travel along Water Street between Basic Road and Victory Road. The parade runs about 90 minutes.",
-   "know": [
-    "Free parking at the Water Street and City Hall garages; no shuttle.",
-    "Street closures will be posted closer to the event."
-   ],
-   "id": "he-winterfest-electric-light-parade",
-   "lat": 36.03001,
-   "lng": -114.97951,
-   "featured": true,
-   "why": "Big annual parade"
-  },
-  {
    "name": "Reindeer Dash 5K",
    "category": "Holiday",
    "place": "Cornerstone Park",
@@ -198,23 +160,6 @@
    "lng": -115.053
   },
   {
-   "name": "Puppy Pictures with Santa",
-   "category": "Holiday",
-   "place": "Black Mountain Recreation Center",
-   "time": "11am–12pm",
-   "free": false,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT",
-   "date": "2026-12-05",
-   "price": "$3",
-   "description": "Santa visits Black Mountain Recreation Center to pose for pictures with your dog. A digital photo is emailed to you, and you can bring your own camera too.",
-   "know": [
-    "Registration through the city; $3 fee."
-   ],
-   "id": "he-puppy-pictures-with-santa",
-   "lat": 36.01311,
-   "lng": -114.97544
-  },
-  {
    "name": "Water Street Holiday Artisan Fair",
    "category": "Holiday",
    "place": "Water Street Plaza",
@@ -227,34 +172,6 @@
    "id": "he-water-street-holiday-artisan-fair",
    "lat": 36.03031,
    "lng": -114.98094
-  },
-  {
-   "name": "Upscale Craft & Yard Sale",
-   "category": "Art & Craft",
-   "place": "Heritage Park Senior Facility, 300 S. Racetrack Rd",
-   "time": "9am–12pm",
-   "free": true,
-   "source": "https://www.cityofhenderson.com/residents/special-interest/garage-sales",
-   "date": "2026-12-05",
-   "note": "Crafts and yard-sale finds. Free to shop.",
-   "description": "A city-run craft and yard sale at Heritage Park Senior Facility. Admission is free and all ages are welcome to shop.",
-   "id": "he-upscale-craft-yard-sale",
-   "lat": 36.03294,
-   "lng": -114.95156
-  },
-  {
-   "name": "Meet Me At The Park",
-   "category": "Outdoors & Nature",
-   "place": "Arroyo Grande Sports Complex & Pittman Wash Trail, 298 N Arroyo Grande Blvd, Henderson",
-   "time": "12pm–2pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/meet-me-at-the-park-tickets-2003556061113",
-   "date": "2026-12-05",
-   "note": "Free; RSVP so hosts can plan.",
-   "description": "A free, relaxed meetup for anyone who wants to meet new people in person. Join a group walk on the paved Pittman Wash Trail or hang out in the picnic area. Bring water, sunscreen and a blanket.",
-   "id": "he-meet-me-at-the-park-eb",
-   "lat": 36.04882,
-   "lng": -115.05521
   },
   {
    "name": "Whitney Mesa Solstice Sunset Hike",
@@ -326,21 +243,6 @@
    "id": "he-great-migratory-elf-hunt",
    "lat": 36.07868,
    "lng": -115.00119
-  },
-  {
-   "name": "Pictures with Santa – Black Mountain",
-   "category": "Holiday",
-   "place": "Black Mountain Recreation Center, Henderson",
-   "time": "9am–11am",
-   "free": false,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=361505645&Module=AR",
-   "price": "$3",
-   "date": "2026-12-05",
-   "note": "$3.",
-   "description": "Pictures with Santa – Black Mountain at Black Mountain Recreation Center, Henderson. $3.",
-   "id": "he-pictures-with-santa-black-mountain",
-   "lat": 36.01311,
-   "lng": -114.97544
   },
   {
    "name": "Toys for Tots Fill the Truck",
@@ -439,30 +341,6 @@
    "lng": -115.04265
   },
   {
-   "name": "Library Tree Lane Seasonal Boutique",
-   "category": "Holiday",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "10am–4pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/16329166",
-   "rule": {
-    "dates": [
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04"
-    ]
-   },
-   "note": "Friends of Henderson Libraries holiday gift boutique. Free to browse.",
-   "description": "The Friends of Henderson Libraries sell holiday gift baskets, book bundles and more at Paseo Verde Library, with chance-drawing tickets for $1 each or 6 for $5. All proceeds go to Henderson Libraries.",
-   "know": [
-    "Chance drawing tickets: $1 each or 6 for $5.",
-    "Not held Sundays or Thanksgiving week Thu–Fri."
-   ],
-   "id": "he-library-tree-lane-seasonal-boutique",
-   "lat": 36.01729,
-   "lng": -115.08007
-  },
-  {
    "name": "Friends of Henderson Libraries Used Book Sale",
    "category": "Market",
    "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
@@ -493,20 +371,6 @@
    "id": "he-witches-wizards-bash",
    "lat": 36.01729,
    "lng": -115.08007
-  },
-  {
-   "name": "Cadence Winter Festival",
-   "category": "Holiday",
-   "place": "Cadence Central Park",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.cadencecommunityassociation.com/community-calendar/?cat=&month=12&view=month&year=2026",
-   "date": "2026-12-05",
-   "note": "Details still to be announced by the Cadence Community Association.",
-   "description": "A winter festival in Cadence's Central Park hosted by the Cadence Community Association. The association says more details are coming.",
-   "id": "he-cadence-winter-festival",
-   "lat": 36.05885,
-   "lng": -114.97577
   },
   {
    "name": "Lake Las Vegas Chanukah Celebration",
@@ -549,48 +413,6 @@
    "lng": -114.92941,
    "featured": true,
    "why": "Free New Year's fireworks"
-  },
-  {
-   "name": "Family First Fridays at West Henderson Hospital",
-   "category": "Family",
-   "place": "West Henderson Hospital, 1155 Raiders Way",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/west-henderson-hospital-family-first-fridays-tickets-2004016913535",
-   "date": "2026-12-04",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "An evening for all ages with music, entertainment, food trucks and games on the West Henderson Hospital campus.",
-   "id": "he-family-first-fridays-at-west-henderson-h",
-   "lat": 35.97991,
-   "lng": -115.14902
-  },
-  {
-   "name": "Library Tree Lane Gala & Auction",
-   "category": "Holiday",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "6pm–9pm",
-   "free": false,
-   "price": "$75 advance / $90 at the door",
-   "source": "https://henderson.libnet.info/event/16329311",
-   "date": "2026-12-04",
-   "description": "The Friends of Henderson Libraries' festive evening with fine food, drinks and a silent auction of gift baskets. Proceeds benefit Henderson Libraries.",
-   "id": "he-library-tree-lane-gala-auction",
-   "lat": 36.01729,
-   "lng": -115.08007
-  },
-  {
-   "name": "Holiday Sip & Shop at Vegas Valley Winery",
-   "category": "Market",
-   "place": "Vegas Valley Winery, 7360 Eastgate Rd, Ste 125",
-   "time": "11am–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/holiday-sip-shop-at-vegas-valley-winery-tickets-2003031965529",
-   "date": "2026-12-05",
-   "note": "Free entry; drinks sold separately.",
-   "description": "Shop holiday vendors and sip something seasonal at Vegas Valley Winery.",
-   "id": "he-holiday-sip-shop-at-vegas-valley-winery",
-   "lat": 36.06018,
-   "lng": -115.02011
   },
   {
    "name": "Market in the Alley at The District",
@@ -639,38 +461,6 @@
    "lat": 36.06735,
    "lng": -115.04265,
    "id": "he-breakfast-with-santa-at-galleria-at-sunset"
-  },
-  {
-   "name": "Inspirada Winter Festival & Tree Lighting",
-   "category": "Holiday",
-   "date": "2026-12-05",
-   "place": "Solista Park, 2000 Via Firenze",
-   "time": "1pm–5pm",
-   "free": true,
-   "source": "https://forward.rtcsnv.com/rtc-event/inspirada-winter-festival-annual-tree-lighting/",
-   "description": "Inspirada's annual winter festival and community tree lighting at Solista Park, one of the master-planned community's biggest gatherings of the year.",
-   "note": "Open to the public.",
-   "id": "he-inspirada-winter-festival-tree-lighting",
-   "lat": 35.95172,
-   "lng": -115.12532
-  },
-  {
-   "name": "Lotus Flower Lantern-Making with Meditation",
-   "category": "Art & Craft",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "1pm–2:30pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17603610",
-   "rule": {
-    "dates": [
-     "2026-12-05"
-    ]
-   },
-   "note": "Ages 16+. Registration recommended. Also Dec 5 10am at Gibson Library and Dec 9 4pm at Green Valley Library.",
-   "description": "A relaxed, hands-on library workshop that pairs simple meditation with crafting a lotus flower lantern, guided by Jason Kim of Oneness Meditation Center.",
-   "id": "he-lotus-flower-lantern-making-2026-12-05",
-   "lat": 36.01729,
-   "lng": -115.08007
   },
   {
    "name": "Sensory Museum at the Library",
@@ -730,20 +520,6 @@
    "lng": -115.08659
   },
   {
-   "name": "Second Time Around Vintage Market",
-   "category": "Market",
-   "place": "The District at Green Valley Ranch, 2240 Village Walk Dr",
-   "time": "Daytime (check event page)",
-   "free": true,
-   "source": "https://shopthedistrictgvr.com/events/the-district-at-green-valley-ranch-second-time-around-vintage-market-5a3a8038-5cc6-4e96-b43b-5e73a1e8a383/",
-   "date": "2026-12-05",
-   "note": "Free to browse. Bring your market receipt to Settebello for 10% off a meal.",
-   "description": "A curated vintage market at The District with classic wardrobe staples and one-of-a-kind finds from decades past, sourced by local vintage curators.",
-   "id": "he-second-time-around-vintage-market-2026-12-05",
-   "lat": 36.02178,
-   "lng": -115.08659
-  },
-  {
    "name": "Christmas Baking with Bluey",
    "category": "Family",
    "place": "Henderson Multigenerational Center, 250 S Green Valley Pkwy",
@@ -753,7 +529,6 @@
    "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
    "rule": {
     "dates": [
-     "2026-12-02",
      "2026-12-09",
      "2026-12-16"
     ]
@@ -906,38 +681,6 @@
    "lng": -115.02134
   },
   {
-   "name": "Gingerbread Houses at Green Valley Library",
-   "category": "Holiday",
-   "place": "Green Valley Library, 2797 N. Green Valley Pkwy",
-   "time": "4pm–4:45pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17699401",
-   "date": "2026-12-02",
-   "description": "Kids ages 6–11 build a gingerbread house at Henderson Libraries' Green Valley branch.",
-   "know": [
-    "Ages 6–11 only; no younger children."
-   ],
-   "id": "he-gingerbread-houses-at-green-valley-libra",
-   "lat": 36.07073,
-   "lng": -115.08248
-  },
-  {
-   "name": "Gingerbread Houses at James I. Gibson Library",
-   "category": "Holiday",
-   "place": "James I. Gibson Library, 100 W. Lake Mead Pkwy",
-   "time": "4pm–4:45pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17690171",
-   "date": "2026-12-03",
-   "description": "Kids ages 6–11 build a gingerbread house at Henderson Libraries' Gibson branch.",
-   "know": [
-    "Ages 6–11 only; no younger children."
-   ],
-   "id": "he-gingerbread-houses-at-james-i-gibson-lib",
-   "lat": 36.03976,
-   "lng": -114.98903
-  },
-  {
    "name": "Jingle Jamboree at Church at Lake Mead",
    "category": "Holiday",
    "place": "Church at Lake Mead North Campus, 655 E. Lake Mead Pkwy",
@@ -1039,7 +782,6 @@
    "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
    "rule": {
     "dates": [
-     "2026-12-03",
      "2026-12-10",
      "2026-12-17",
      "2026-12-19"
@@ -1078,23 +820,6 @@
    "id": "he-booze-district-winter-wonder-market",
    "lat": 36.05448,
    "lng": -115.01943
-  },
-  {
-   "name": "Tinsel & Treasures Show",
-   "category": "Art & Craft",
-   "place": "Milan Ballroom, M Resort Spa Casino, 12300 S. Las Vegas Blvd",
-   "time": "10am–6pm",
-   "free": true,
-   "source": "https://festivalnet.com/102477/Henderson-Nevada/Craft-Shows/Tinsel-Treasures-Show",
-   "date": "2026-12-05",
-   "note": "Free admission. Santa visits 11am–2pm.",
-   "description": "A one-day holiday craft and gift show in the Milan Ballroom at M Resort, with local makers and vendors. Santa stops by from 11am to 2pm.",
-   "know": [
-    "Also listed in the Review-Journal's holiday market roundup."
-   ],
-   "id": "he-tinsel-treasures-show",
-   "lat": 35.96522,
-   "lng": -115.16922
   },
   {
    "name": "Free Saturday Night Concerts at The Village",
@@ -1158,6 +883,49 @@
    "id": "he-library-spotlight-adults-18",
    "lat": 36.03976,
    "lng": -114.98903
+  },
+  {
+   "name": "Six Ways of Seeing: Nevada Arts Council Fellows Exhibit",
+   "category": "Art & Craft",
+   "place": "Henderson City Hall, 240 S Water St",
+   "time": "Mon–Thu 7:30am–5:30pm",
+   "free": true,
+   "source": "https://neon.reviewjournal.com/goguide/event-details/six-ways-of-seeing--3929/",
+   "date": "2026-12-07",
+   "end": "2027-01-26",
+   "note": "Open during City Hall business hours, Monday–Thursday.",
+   "description": "A free art exhibition in downtown Henderson featuring work by the 2026 Nevada Arts Council Visual Arts Fellows, part of the Nevada Touring Initiative. Six artists offer six different ways of seeing.",
+   "id": "he-six-ways-of-seeing-nevada-arts-council-f-2026-12-07",
+   "lat": 36.02975,
+   "lng": -114.98255
+  },
+  {
+   "name": "Starboard Kind of Blue at CSN Art Gallery",
+   "category": "Art & Craft",
+   "place": "CSN Center of Excellence Art Gallery, 2200 Via Inspirada",
+   "time": "Mon–Fri 8am–5pm",
+   "free": true,
+   "source": "https://news.csn.edu/event/starboard-kind-of-blue/2027-01-15/",
+   "date": "2026-12-07",
+   "end": "2027-03-13",
+   "note": "Closed weekends, state holidays and between academic terms.",
+   "description": "The College of Southern Nevada Art Galleries present Starboard Kind of Blue at the Center of Excellence gallery in Inspirada. CSN galleries are free, family-friendly and open to the public.",
+   "id": "he-starboard-kind-of-blue-at-csn-art-galler-2026-12-07",
+   "lat": 35.95955,
+   "lng": -115.13898
+  },
+  {
+   "name": "Henderson Symphony Holiday Spectacular",
+   "category": "Holiday",
+   "place": "Coronado High School, 1001 Coronado Center Dr",
+   "time": "7pm–9pm",
+   "free": true,
+   "source": "https://hendersonsymphonynv.com/event/henderson-symphony-holiday-spectacular/",
+   "date": "2026-12-12",
+   "description": "The Henderson Symphony Orchestra's annual family holiday concert, conducted by Timothy Thomas, with carols, festive holiday songs and classical Christmas favorites. Tagged as a free performance.",
+   "id": "he-henderson-symphony-holiday-spectacular-2026-12-12",
+   "lat": 35.99512,
+   "lng": -115.11176
   }
  ],
  "center": [

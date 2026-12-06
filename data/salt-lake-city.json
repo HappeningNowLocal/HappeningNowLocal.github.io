@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -31,7 +31,6 @@
    "source": "https://nowplayingutah.com/event/yule-fairs-at-crones-hollow/",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-12"
     ]
    },
@@ -42,38 +41,21 @@
    "lng": -111.8911
   },
   {
-   "name": "Christkindlmarkt SLC",
-   "category": "Holiday",
-   "place": "This Is The Place Heritage Park, 2601 E Sunnyside Ave",
-   "time": "11am–8pm",
-   "free": true,
-   "source": "https://www.christkindlmarkt-slc.com/market-faq",
-   "date": "2026-12-02",
-   "note": "Free, no tickets. Free offsite parking with shuttle; prepaid onsite parking. No pets.",
-   "description": "Inspired by Germany's famous Christmas markets, Christkindlmarkt SLC fills This Is The Place Heritage Park with vendors, food, performances, parades and a live nativity for four days. Free to the public.",
-   "id": "sl-christkindlmarkt-slc-2026-12-02",
-   "lat": 40.75094,
-   "lng": -111.81651,
-   "end": "2026-12-05",
-   "featured": true,
-   "why": "Big holiday market"
-  },
-  {
    "name": "Bird Walk at Fielding Garr Ranch",
    "category": "Outdoors & Nature",
    "place": "Fielding Garr Ranch, Antelope Island State Park",
    "time": "9am–10am",
    "free": false,
-   "source": "https://stateparks.utah.gov/event/bird-walk-at-fielding-garr-ranch-111/",
+   "source": "https://stateparks.utah.gov/event/bird-walk-at-fielding-garr-ranch-39/",
    "price": "Park entry",
    "rule": {
     "dow": [
      3
     ],
-    "from": "2026-11-04",
-    "until": "2027-01-13"
+    "from": "2027-01-06",
+    "until": "2027-01-27"
    },
-   "note": "Weekly Wednesdays; binoculars to borrow.",
+   "note": "Weekly Wednesdays from Jan 6 (none listed in Dec); binoculars to borrow.",
    "description": "Walk the ranch's densely populated wetland in search of your bucket-list bird. Binoculars are available to borrow; no extra charge beyond park entry.",
    "id": "sl-bird-walk-at-fielding-garr-ranch",
    "lat": 40.92508,
@@ -139,21 +121,6 @@
    "lng": -111.90308
   },
   {
-   "name": "Holiday Used Book Sale",
-   "category": "Market",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "place": "Salt Lake City Main Library, 210 E 400 S",
-   "time": "10am–6pm",
-   "free": true,
-   "source": "https://slcpl.libnet.info/event/17291120",
-   "description": "Friends of The City Library's holiday sale of used hardbacks, paperbacks, picture books, movies and more. Proceeds fund library programs.",
-   "note": "Free entry. Friends members-only preview Dec 3, 4:30–7:30pm.",
-   "id": "sl-holiday-used-book-sale",
-   "lat": 40.76069,
-   "lng": -111.85107
-  },
-  {
    "name": "Las Posadas Celebration",
    "category": "Holiday",
    "date": "2026-12-18",
@@ -194,23 +161,6 @@
    "id": "sl-eccles-organ-festival-jillian-gardner",
    "lat": 40.76974,
    "lng": -111.88143
-  },
-  {
-   "name": "Festival of Trees",
-   "category": "Holiday",
-   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
-   "time": "10am–9pm (Dec 5 until 7pm)",
-   "free": false,
-   "price": "$10 adults, $8 seniors, $7 kids 2–11",
-   "source": "https://www.intermountainhealth.org/give/fundraising-events/festival-of-trees",
-   "date": "2026-12-02",
-   "end": "2026-12-05",
-   "note": "56th annual; benefits Primary Children's Hospital. Tickets online.",
-   "description": "Utah's beloved holiday tradition: hundreds of decorated trees, handcrafted wreaths and gingerbread houses fill the expo center, with every ticket supporting Primary Children's Hospital.",
-   "id": "sl-festival-of-trees-2026",
-   "convention": true,
-   "lat": 40.5745,
-   "lng": -111.8907
   },
   {
    "name": "Veteran-Owned Business Holiday Market",
@@ -270,7 +220,6 @@
    "source": "https://slcpl.libnet.info/event/17843820",
    "rule": {
     "dates": [
-     "2026-11-30",
      "2026-12-10",
      "2026-12-14"
     ]
@@ -376,20 +325,6 @@
    "lng": -111.82866
   },
   {
-   "name": "Winter Celebrations Crafts at Whitmore Library",
-   "category": "Family",
-   "place": "Whitmore Library, 2197 E Fort Union Blvd, Cottonwood Heights",
-   "time": "11am–1pm",
-   "free": true,
-   "source": "https://events.slcolibrary.org/event/17068851",
-   "date": "2026-12-05",
-   "note": "Free drop-in crafts.",
-   "description": "Explore winter celebrations from many faith traditions through hands-on crafts.",
-   "id": "sl-winter-celebrations-crafts-at-whitmor-2026-12-05",
-   "lat": 40.62477,
-   "lng": -111.82802
-  },
-  {
    "name": "Craft Lake City Holiday Market",
    "category": "Market",
    "place": "Mountain America Expo Center, 9575 S. State St, Sandy",
@@ -423,20 +358,6 @@
    "id": "sl-utah-s-own-holiday-shoppes",
    "lat": 40.70033,
    "lng": -111.85246
-  },
-  {
-   "name": "Love Local Winter Market",
-   "category": "Market",
-   "place": "Wasatch Community Gardens, 629 E. 800 S",
-   "time": "12pm–6pm",
-   "free": false,
-   "price": "$5 (kids 5 and under free)",
-   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
-   "date": "2026-12-05",
-   "description": "Wasatch Community Gardens' winter market with 30+ local businesses selling food, handmade goods and garden-inspired gifts.",
-   "id": "sl-love-local-winter-market",
-   "lat": 40.75962,
-   "lng": -111.8868
   },
   {
    "name": "Always Queer Holiday Market (December)",
@@ -543,9 +464,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-06",
      "2026-12-07",
      "2026-12-08",
@@ -616,6 +534,101 @@
    "lng": -111.91081,
    "featured": true,
    "why": "Big holiday light show"
+  },
+  {
+   "name": "Cold Moon Full Moon Hike on Antelope Island",
+   "category": "Outdoors & Nature",
+   "place": "Fielding Garr Ranch, Antelope Island State Park, 4528 W 1700 S, Syracuse",
+   "time": "5:30pm–7:30pm",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/full-moon-hike-cold-moon-celebration/",
+   "date": "2026-12-23",
+   "note": "Family friendly, 1.5 miles round trip. Bring a flashlight or headlamp and warm layers.",
+   "description": "Rangers lead a 1.5-mile hike on the South Island trail under the December Cold Moon and explain how the island's wildlife survives long winter nights.",
+   "id": "sl-cold-moon-full-moon-hike-on-antelope-isl-2026-12-23",
+   "lat": 40.92508,
+   "lng": -112.16893
+  },
+  {
+   "name": "Fantasy at the Bay Light Show",
+   "category": "Holiday",
+   "place": "Willard Bay State Park, 900 W 650 N, Willard",
+   "time": "5pm–10pm nightly",
+   "free": false,
+   "price": "$20 per vehicle (up to 8 people)",
+   "source": "https://stateparks.utah.gov/event/fantasy-at-the-bay-light-show/2026-12-06/",
+   "date": "2026-12-06",
+   "end": "2026-12-24",
+   "note": "Drive-through, nightly through Dec 24. Tune to 88.3 FM. Park passes not accepted for this event.",
+   "description": "A drive-through holiday light display winding through Willard Bay's Cottonwood Campground, with displays and wrapped trees set up by park staff. 3-D glasses are sold at the entrance.",
+   "lat": 41.420829,
+   "lng": -112.057735,
+   "id": "sl-fantasy-at-the-bay-light-show-2026-12-06"
+  },
+  {
+   "name": "Gallivan Center Ice Rink",
+   "category": "Holiday",
+   "place": "Gallivan Center, 239 S Main St",
+   "time": "Sun 12–10pm; Mon–Thu 4–10pm; Fri–Sat 12pm–12am",
+   "free": false,
+   "price": "$15 adults; $12 ages 4–12; $5 ages 3 and under (skates included)",
+   "source": "https://thegallivancenter.com/ice-rink/",
+   "date": "2026-11-17",
+   "end": "2027-03-08",
+   "note": "Extended December hours Dec 14–30. Open New Year's Eve until 12:15am.",
+   "description": "Downtown Salt Lake City's outdoor ice rink under colorful lights, open to the public with no reservations needed. Hot chocolate and snacks at the concession stand.",
+   "id": "sl-gallivan-center-ice-rink-2026-11-17",
+   "lat": 40.76439,
+   "lng": -111.88959
+  },
+  {
+   "name": "Utah Symphony Access to Music (Sensory-Friendly Concert)",
+   "category": "Movies & Music",
+   "place": "Janet Quinney Lawson Capitol Theatre, 50 W 200 S",
+   "time": "7pm",
+   "free": true,
+   "source": "https://utahsymphony.org/event/id/40819/",
+   "date": "2027-01-21",
+   "note": "Free; registration required.",
+   "description": "Utah Symphony | Utah Opera's annual free, hour-long sensory-friendly concert for people with disabilities and their families. No expectation to stay seated or quiet; all ages welcome.",
+   "id": "sl-utah-symphony-access-to-music-sensory-fr-2027-01-21",
+   "lat": 40.76508,
+   "lng": -111.89252
+  },
+  {
+   "name": "31st Utah Travel Expo (Salt Lake Show)",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Fri 2pm–8pm; Sat 10am–5pm",
+   "free": false,
+   "price": "See site",
+   "source": "https://morriscolumbus.com/utah-travel-expo/",
+   "date": "2027-01-22",
+   "end": "2027-01-23",
+   "convention": true,
+   "note": "OPEN TO THE PUBLIC · consumer travel show.",
+   "description": "Morris Columbus Travel's consumer travel show, Utah's largest and longest-running, with airlines, cruise lines, resorts and tourism offices, travel seminars, show-only deals and prize giveaways.",
+   "id": "sl-31st-utah-travel-expo-salt-lake-show-2027-01-22",
+   "lat": 40.57802,
+   "lng": -111.88793
+  },
+  {
+   "name": "Rocky Mountain Gun Show (January)",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Sat 9am–5pm; Sun 9am–4pm",
+   "free": false,
+   "price": "Paid admission; see site",
+   "source": "https://www.rockymountaingunshows.com/show-list",
+   "date": "2027-01-23",
+   "end": "2027-01-24",
+   "convention": true,
+   "note": "OPEN TO THE PUBLIC.",
+   "description": "A two-day gun and sporting goods show at the Mountain America Expo Center in Sandy.",
+   "id": "sl-rocky-mountain-gun-show-january-2027-01-23",
+   "lat": 40.57802,
+   "lng": -111.88793
   }
  ],
  "center": [

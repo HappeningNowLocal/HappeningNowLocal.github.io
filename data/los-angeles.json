@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -54,45 +54,6 @@
    "id": "lac-sparkle-dtla-light-show-2026-11-14",
    "lat": 34.04818,
    "lng": -118.25883
-  },
-  {
-   "name": "Belmont Shore Christmas Parade",
-   "category": "Holiday",
-   "place": "E 2nd St, Belmont Shore, Long Beach",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-05",
-   "description": "About 100 entries and more than a dozen marching bands fill 2nd Street for the 42nd annual parade, themed 'Light up the Night!'",
-   "id": "lac-belmont-shore-christmas-parade-2026-12-05",
-   "lat": 33.76506,
-   "lng": -118.15985
-  },
-  {
-   "name": "Montrose Christmas Parade",
-   "category": "Holiday",
-   "place": "Honolulu Ave, Montrose",
-   "time": "6:10pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-05",
-   "description": "More than 150 groups march down Honolulu Avenue, and Santa flies by in a Glendale Police helicopter.",
-   "id": "lac-montrose-christmas-parade-2026-12-05",
-   "lat": 34.20509,
-   "lng": -118.22683
-  },
-  {
-   "name": "Christmas Tree Lane Lighting",
-   "category": "Holiday",
-   "place": "Santa Rosa Ave & Mariposa St, Altadena",
-   "time": "6pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-05",
-   "description": "A mile of century-old deodar cedars, lit for more than 100 years, comes alive at the annual lighting ceremony. The trees survived the 2025 Eaton Fire.",
-   "id": "lac-christmas-tree-lane-lighting-2026-12-05",
-   "lat": 34.18505,
-   "lng": -118.13839
   },
   {
    "name": "San Pedro Spirit of the Holidays Parade",
@@ -195,47 +156,6 @@
    "lng": -118.20579
   },
   {
-   "name": "Downtown Culver City Tree Lighting Sled-tacular",
-   "category": "Holiday",
-   "place": "Town Plaza, 9300 Culver Blvd, Culver City",
-   "time": "5pm–8:30pm",
-   "free": true,
-   "source": "https://downtownculvercity.com/event/2026-annual-downtown-culver-city-tree-lighting-sled-tacular/",
-   "date": "2026-12-03",
-   "note": "Pre-register a snow waiver for a free sledding wristband.",
-   "description": "Downtown Culver City lights its holiday tree with free snow sledding and festivities in Town Plaza.",
-   "id": "lac-downtown-culver-city-tree-lighting-sled",
-   "lat": 34.02445,
-   "lng": -118.39336
-  },
-  {
-   "name": "Grand Illuminations Opening Night",
-   "category": "Holiday",
-   "place": "The Yard at Cal Plaza, 350 S Grand Ave, Los Angeles",
-   "time": "6pm–9pm (holiday market from 12pm)",
-   "free": true,
-   "source": "https://www.grandperformances.org/events/grand-illuminations",
-   "date": "2026-12-03",
-   "note": "Light displays stay up through January 2027.",
-   "description": "Grand Performances and the DTLA Alliance light up The Yard at Cal Plaza with interactive light displays, plus a holiday market.",
-   "id": "lac-grand-illuminations-opening-night",
-   "lat": 34.05143,
-   "lng": -118.25163
-  },
-  {
-   "name": "French Holiday Bazaar",
-   "category": "Market",
-   "place": "International School of Los Angeles, 1105 W Riverside Dr, Burbank",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/french-holiday-bazaar-2026-tickets-2003942841985",
-   "date": "2026-12-04",
-   "description": "Local artisans and small businesses sell gifts, crafts, fashion, home decor and specialty foods.",
-   "id": "lac-french-holiday-bazaar",
-   "lat": 34.15258,
-   "lng": -118.34103
-  },
-  {
    "name": "Old World Holiday Market at the Villa",
    "category": "Market",
    "place": "Villa Blanca, 10623 Riverside Dr, North Hollywood",
@@ -334,23 +254,6 @@
    "lng": -118.1851
   },
   {
-   "name": "Picnic with Santa",
-   "category": "Holiday",
-   "date": "2026-12-05",
-   "place": "Grand Hope Park at ASU California Center Grand, 919 S Grand Ave",
-   "time": "11am–1pm",
-   "free": true,
-   "source": "https://downtownla.com/dtla-alliance/signature-events/picnic-with-santa",
-   "description": "The DTLA Alliance and ASU host a family picnic with Santa in Grand Hope Park: free keepsake photos with Santa, marionette and magic shows, face painting, crafts, and milk and cookies.",
-   "note": "Free; RSVP requested.",
-   "know": [
-    "Bring a picnic or buy a hot dog lunch box from ASU Café."
-   ],
-   "id": "lac-picnic-with-santa",
-   "lat": 34.04422,
-   "lng": -118.25993
-  },
-  {
    "name": "Holidays in Harmony: Community Winter Festival",
    "category": "Holiday",
    "date": "2026-12-13",
@@ -363,20 +266,6 @@
    "id": "lac-holidays-in-harmony-community-winter-festival",
    "lat": 34.0566,
    "lng": -118.33235
-  },
-  {
-   "name": "Holidayfest on South Lake Avenue",
-   "category": "Holiday",
-   "place": "South Lake Avenue District, Pasadena",
-   "time": "12pm–6pm",
-   "free": true,
-   "source": "https://www.visitpasadena.com/events/annual-events/holidayfest/",
-   "date": "2026-12-05",
-   "note": "Free. Santa arrives 1pm at Macy's (401 S Lake Ave).",
-   "description": "A free afternoon of holiday shopping, dining and live music along Pasadena's South Lake Avenue, with Santa's Village, a holiday artisan market at The Commons, an ornament-making winter workshop and a music stage.",
-   "id": "lac-holidayfest-south-lake-avenue-2026-12-05",
-   "lat": 34.139,
-   "lng": -118.13301
   },
   {
    "name": "Killer Rides Christmas Show & Toy Drive",
@@ -569,7 +458,6 @@
    "source": "https://exploresouthbayla.com/events/united-states/california/los-angeles/downtown-san-pedro-night-market-san-pedro-and-la-harbor-waterfront/",
    "rule": {
     "dates": [
-     "2026-12-03",
      "2027-01-07"
     ]
    },
@@ -577,20 +465,6 @@
    "description": "San Pedro's monthly evening market downtown with local food vendors and food trucks, artisans, handmade goods and live music and performances.",
    "lat": 33.77404,
    "lng": -118.19519
-  },
-  {
-   "id": "lac-fishing-derby-belvedere-2026-12-05",
-   "name": "Youth Fishing Derby at Belvedere Park",
-   "category": "Outdoors & Nature",
-   "place": "Belvedere Community Regional Park, 4801 E 3rd St",
-   "time": "6:30am–11am",
-   "free": true,
-   "source": "https://parks.lacounty.gov/fishing-derby/",
-   "date": "2026-12-05",
-   "note": "Ages 5–15. Bring a pole; loaners while supplies last. Free parking.",
-   "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes for top catches, fishing clinics, nature activities, resource booths and free food.",
-   "lat": 34.03385,
-   "lng": -118.16062
   },
   {
    "id": "lac-fishing-derby-whittier-narrows-2026-12-19",
@@ -683,6 +557,53 @@
    "id": "lac-enchanted-forest-of-light-at-descanso-ga",
    "lat": 34.2017,
    "lng": -118.2108
+  },
+  {
+   "name": "Holiday Ice Rink Pershing Square",
+   "category": "Holiday",
+   "place": "Pershing Square, 532 S Olive St",
+   "time": "Daily; see site for sessions",
+   "free": false,
+   "price": "Paid skating; see site",
+   "source": "https://holidayicerinkdowntownla.com/",
+   "date": "2026-11-12",
+   "end": "2027-01-03",
+   "description": "Downtown LA's outdoor holiday ice rink returns to Pershing Square, open daily through January 3 with special event nights.",
+   "id": "lac-holiday-ice-rink-pershing-square-2026-11-12",
+   "lat": 34.04858,
+   "lng": -118.25327
+  },
+  {
+   "name": "Gloria Molina Grand Park's NYELA",
+   "category": "Holiday",
+   "place": "Gloria Molina Grand Park, 200 N Grand Ave",
+   "time": "8pm–1am",
+   "free": true,
+   "source": "https://pressroom.musiccenter.org/news-releases/gloria-molina-grand-parks-nyela-counts-down-to-2027-and-celebrates-15-years-of-community-culture-and-connection",
+   "date": "2026-12-31",
+   "note": "Alcohol-free. Music Center garages $10 flat; Metro (Civic Center/Grand Park) recommended.",
+   "description": "The West Coast's largest free New Year's Eve party marks its 15th year with two music stages, a Beats and Eats Court with 30+ food vendors, family art activities and a countdown art show projected onto City Hall.",
+   "know": [
+    "Enter at 1st & Grand, 1st & Main, 2nd & Hill, or Temple & Hill.",
+    "Free and all ages."
+   ],
+   "id": "lac-gloria-molina-grand-park-s-nyela-2026-12-31",
+   "lat": 34.0555,
+   "lng": -118.2457
+  },
+  {
+   "name": "Family Community Day at the Skirball",
+   "category": "Family",
+   "place": "Skirball Cultural Center, 2701 N Sepulveda Blvd",
+   "time": "12pm–4pm",
+   "free": true,
+   "source": "https://www.skirball.org/programs/family-community-day",
+   "date": "2027-01-24",
+   "note": "Free walk-up tickets, first come first served. Free parking.",
+   "description": "A free afternoon of art workshops with exhibiting artists, live music and a vinyl DJ set, Bloom Garden tours and Tu B'Shevat herb blending, docent tours and community organizations.",
+   "id": "lac-family-community-day-at-the-skirball-2027-01-24",
+   "lat": 34.12494,
+   "lng": -118.47926
   }
  ],
  "center": [

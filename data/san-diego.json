@@ -1,24 +1,7 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
-  {
-   "name": "Balboa Park December Nights",
-   "category": "Holiday",
-   "place": "Balboa Park",
-   "time": "Fri 4pm–10pm, Sat 12pm–10pm",
-   "free": true,
-   "source": "https://www.sandiego.gov/december-nights",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "note": "The city's largest free holiday festival.",
-   "description": "The City of San Diego's largest free holiday festival fills Balboa Park with lights, live entertainment on public stages and food from around the world. It draws more than 350,000 people over two days.",
-   "id": "sd-balboa-park-december-nights-2026-12-04",
-   "lat": 32.73168,
-   "lng": -117.14653,
-   "featured": true,
-   "why": "Big annual festival"
-  },
   {
    "name": "La Jolla Christmas Parade & Holiday Festival",
    "category": "Holiday",
@@ -83,7 +66,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=F4C1ABE5-FD43-B1FF-BBBF81F3B564AC84",
    "rule": {
     "dates": [
-     "2026-12-04",
      "2027-01-01"
     ]
    },
@@ -114,19 +96,6 @@
    "lng": -117.24094
   },
   {
-   "name": "Coronado Holiday Parade",
-   "category": "Holiday",
-   "place": "Ferry Landing to Hotel del Coronado",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-12-04",
-   "description": "Live music, business open houses, singalongs, a parade down Orange Avenue and a grand tree lighting at Rotary Park.",
-   "id": "sd-coronado-holiday-parade-2026-12-04",
-   "lat": 32.69777,
-   "lng": -117.17009
-  },
-  {
    "name": "Liberty Station Menorah Lighting",
    "category": "Holiday",
    "place": "Liberty Station Central Promenade, 2850 Roosevelt Rd",
@@ -141,32 +110,6 @@
    "know": [
     "The menorah stays lit each night of Hanukkah."
    ]
-  },
-  {
-   "name": "Starlight Parade & Festival",
-   "category": "Holiday",
-   "place": "Downtown Chula Vista (Third Ave)",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-12-05",
-   "description": "Ride Santa's Holiday Train through downtown Chula Vista, shop a holiday market, enjoy live music in Memorial Park and get a free family photo with Santa.",
-   "id": "sd-starlight-parade-festival-2026-12-05",
-   "lat": 32.71597,
-   "lng": -117.15955
-  },
-  {
-   "name": "Little Italy Tree Lighting",
-   "category": "Holiday",
-   "place": "Little Italy",
-   "time": "See source",
-   "free": true,
-   "source": "https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities",
-   "date": "2026-12-05",
-   "description": "Little Italy lights its 25-foot tower of 1,100 poinsettias, with festive decorations and live music.",
-   "id": "sd-little-italy-tree-lighting-2026-12-05",
-   "lat": 32.72327,
-   "lng": -117.16827
   },
   {
    "name": "Pacific Beach Holiday Parade",
@@ -239,19 +182,6 @@
    "lng": -117.1751,
    "featured": true,
    "why": "Big annual parade"
-  },
-  {
-   "name": "Book Lovers Holiday Market",
-   "category": "Market",
-   "place": "Liberty Public Market, 2820 Historic Decatur Rd",
-   "time": "10am–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/book-lovers-holiday-market-presented-by-you-should-read-tickets-2004170773735",
-   "date": "2026-12-05",
-   "description": "A one-day celebration of books and small shops at Liberty Public Market, presented by You Should Read.",
-   "id": "sd-book-lovers-holiday-market",
-   "lat": 32.7402,
-   "lng": -117.21124
   },
   {
    "name": "Unleash the Holiday Cheer!",
@@ -605,21 +535,6 @@
    "lng": -117.15429
   },
   {
-   "name": "OB Holiday Parade",
-   "category": "Holiday",
-   "place": "Newport Ave, Ocean Beach",
-   "time": "Tree lighting 5pm; parade 5:05pm",
-   "free": true,
-   "source": "https://obcommunityfoundation.org/community-events/ob-holiday-parade/",
-   "date": "2026-12-05",
-   "description": "The 47th annual Ocean Beach Holiday Parade rolls down Newport Avenue with this year's theme \"Jingle, Jungle, Boogie!\", right after the OB tree lighting.",
-   "id": "sd-ob-holiday-parade",
-   "lat": 32.74208,
-   "lng": -117.24328,
-   "featured": true,
-   "why": "Free and family-friendly"
-  },
-  {
    "name": "Noon Year's Eve at Coronado Library",
    "category": "Family",
    "place": "Coronado Public Library, 640 Orange Ave, Coronado",
@@ -652,13 +567,15 @@
    "id": "sd-vista-sustainable-night-market-2027-01-15",
    "name": "Vista Sustainable Night Market",
    "category": "Market",
-   "place": "The Boochyard, Vista",
+   "place": "The Boochyard, 1430 Vantage Ct, Vista",
    "time": "5pm–9pm",
    "free": true,
    "source": "https://www.viridianproductions.com/",
    "date": "2027-01-15",
    "note": "Monthly Viridian Productions market.",
-   "description": "A monthly evening market at The Boochyard in Vista with eco-friendly food, local makers and sustainable products from Viridian Productions."
+   "description": "A monthly evening market at The Boochyard in Vista with eco-friendly food, local makers and sustainable products from Viridian Productions.",
+   "lat": 33.13598,
+   "lng": -117.22491
   },
   {
    "id": "sd-made-with-love-market-2027-01-30",
@@ -703,19 +620,6 @@
    "lng": -117.15065
   },
   {
-   "name": "Encinitas Holiday Parade",
-   "category": "Holiday",
-   "place": "S. Coast Highway 101 between D and J Streets, Encinitas",
-   "time": "5:30pm",
-   "free": true,
-   "source": "https://timesofsandiego.com/community/2026/11/25/christmas-holiday-celebrations-parades-san-diego-county/",
-   "date": "2026-12-05",
-   "description": "North County's largest holiday parade, themed \"40 and Still Fabulous\" for the city's 40th birthday. It usually opens with a tree lighting and Santa at The Lumberyard; 10,000+ spectators expected.",
-   "id": "sd-encinitas-holiday-parade",
-   "lat": 33.0428,
-   "lng": -117.293
-  },
-  {
    "name": "Merry & Bright Fest",
    "category": "Family",
    "place": "San Carlos Recreation Center, 6445 Lake Badin Ave",
@@ -727,6 +631,35 @@
    "id": "sd-merry-bright-fest",
    "lat": 32.79833,
    "lng": -117.02204
+  },
+  {
+   "name": "Skating by the Sea at Hotel del Coronado",
+   "category": "Holiday",
+   "place": "Windsor Lawn, Hotel del Coronado, 1500 Orange Ave, Coronado",
+   "time": "Daily 10am–10pm Dec 18–Jan 3 (shorter weekday hours before)",
+   "free": false,
+   "price": "$35–$45 per 90-minute session (skates included)",
+   "source": "https://www.hoteldel.com/events/skating-by-the-sea/",
+   "date": "2026-11-20",
+   "end": "2027-01-03",
+   "note": "Buy tickets online in advance; sessions are timed.",
+   "description": "The Del's famous beachfront ice rink with Pacific Ocean views, running for more than 20 years and supporting Make-A-Wish San Diego.",
+   "id": "sd-skating-by-the-sea-at-hotel-del-coronado-2026-11-20",
+   "lat": 32.682,
+   "lng": -117.1807
+  },
+  {
+   "name": "San Diego Excursion & Antique Car Show",
+   "category": "Shows & Expos",
+   "place": "Parade through Point Loma; show at Liberty Station, 2640 Historic Decatur Rd",
+   "time": "7:30am–2:30pm",
+   "free": true,
+   "source": "https://www.kpbs.org/events/2027/01/10/3rd-annual-san-diego-excursion-antique-car-show",
+   "date": "2027-01-10",
+   "description": "The Horseless Carriage Club's La Jolla group commemorates the 1915 Panama Exposition road race with an antique car parade through Point Loma neighborhoods, ending in a show at Liberty Station. Over 100 antique cars took part last year.",
+   "id": "sd-san-diego-excursion-antique-car-show-2027-01-10",
+   "lat": 32.73764,
+   "lng": -117.21317
   }
  ],
  "center": [

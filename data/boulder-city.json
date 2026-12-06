@@ -1,41 +1,7 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
-  {
-   "name": "Bighorn Sheep Guzzler Cleanup",
-   "category": "Outdoors & Nature",
-   "place": "Lake Mead NRA (location sent on registration)",
-   "time": "8:30am–12pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=77F5864D-B296-6B16-E757C213837A6E3F",
-   "date": "2026-12-04",
-   "note": "Volunteer day. Registration required.",
-   "description": "Support the park's native bighorn sheep by trimming vegetation around guzzlers, which provide a valuable water source for the herds. Space is limited.",
-   "know": [
-    "Register: LAKE_Volunteer_Coordinator@nps.gov"
-   ],
-   "id": "bc-bighorn-sheep-guzzler-cleanup-2026-12-04",
-   "lat": 35.87221,
-   "lng": -114.69002
-  },
-  {
-   "name": "International Volunteer Day Cleanup",
-   "category": "Outdoors & Nature",
-   "place": "Lake Mead NRA (location sent on registration)",
-   "time": "8:30am–12pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=77E5F0E5-F77D-FDB1-B33B5FBB5F07FD68",
-   "date": "2026-12-05",
-   "note": "Volunteer cleanup. Registration required.",
-   "description": "Celebrate International Volunteer Day by cleaning up trash from a popular area of the park. Registered volunteers receive the location and a free-entry password.",
-   "know": [
-    "Register: LAKE_Volunteer_Coordinator@nps.gov"
-   ],
-   "id": "bc-international-volunteer-day-cleanup-2026-1",
-   "lat": 35.87221,
-   "lng": -114.69002
-  },
   {
    "name": "Christmas Bird Count at Lake Mead",
    "category": "Outdoors & Nature",
@@ -78,66 +44,6 @@
    "why": "Signature holiday ride"
   },
   {
-   "name": "Community Christmas Tree Lighting",
-   "category": "Holiday",
-   "place": "Frank Crowe Park, Boulder City",
-   "time": "6pm–7pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/Calendar/moreinfo.php?eventid=210916",
-   "date": "2026-12-04",
-   "note": "Free.",
-   "description": "Community Christmas Tree Lighting at Frank Crowe Park, Boulder City. Free.",
-   "id": "bc-community-christmas-tree-lighting",
-   "lat": 35.97689,
-   "lng": -114.84067,
-   "featured": true,
-   "why": "City flagship holiday event"
-  },
-  {
-   "name": "Doodlebug Craft Bazaar",
-   "category": "Market",
-   "place": "Boulder City Parks & Rec gymnasiums, 900 Arizona St",
-   "time": "9am–3pm",
-   "free": true,
-   "source": "https://bccommunityclub.com/calendar?ym=2026-12",
-   "date": "2026-12-05",
-   "note": "Free.",
-   "description": "Doodlebug Craft Bazaar at Boulder City Parks & Rec gymnasiums, 900 Arizona St. Free.",
-   "id": "bc-doodlebug-craft-bazaar",
-   "lat": 35.9787,
-   "lng": -114.83325
-  },
-  {
-   "name": "Santa's Picture Party",
-   "category": "Holiday",
-   "place": "Bicentennial Park Gazebo, 999 Colorado St, Boulder City",
-   "time": "11am–1pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/Calendar/moreinfo.php?eventid=210917",
-   "date": "2026-12-05",
-   "note": "Free.",
-   "description": "Santa's Picture Party at Bicentennial Park Gazebo, Boulder City. Free.",
-   "id": "bc-santa-s-picture-party",
-   "lat": 35.97954,
-   "lng": -114.8339
-  },
-  {
-   "name": "Santa's Electric Night Parade",
-   "category": "Holiday",
-   "place": "Historic District, Boulder City",
-   "time": "4:30pm–7pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/evr/reg_event.php?evid=97449291&orgcode=BCCC",
-   "date": "2026-12-05",
-   "note": "Free.",
-   "description": "Santa's Electric Night Parade at Historic District, Boulder City. Free.",
-   "id": "bc-santa-s-electric-night-parade",
-   "lat": 35.97758,
-   "lng": -114.8356,
-   "featured": true,
-   "why": "Big annual parade"
-  },
-  {
    "name": "Twelfth Night Handbell Festival Concert",
    "category": "Movies & Music",
    "place": "Boulder City Recreation Center",
@@ -174,7 +80,9 @@
    ],
    "id": "bc-best-dam-wine-walk",
    "lat": 35.977419,
-   "lng": -114.837997
+   "lng": -114.837997,
+   "featured": true,
+   "why": "Popular downtown wine walk"
   },
   {
    "name": "Classic Car Meetup at Chilly Jilly'z",
@@ -238,20 +146,6 @@
    "id": "bc-community-christmas-dinner",
    "lat": 35.972034,
    "lng": -114.835435
-  },
-  {
-   "name": "Cookies & Cocoa with the Council",
-   "category": "Holiday",
-   "place": "Frank Crowe Park, 640 Nevada Way",
-   "time": "3pm–6:30pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=BCCC",
-   "date": "2026-12-05",
-   "note": "Same day as Santa's Electric Night Parade.",
-   "description": "Boulder City council members serve cookies and hot cocoa to residents at Frank Crowe Park on parade day.",
-   "id": "bc-cookies-cocoa-with-the-council-2026-12-05",
-   "lat": 35.977419,
-   "lng": -114.837997
   },
   {
    "name": "Taste of Christmas at St. Andrew's",
@@ -380,81 +274,6 @@
    "lng": -114.82946
   },
   {
-   "name": "Story Time Trains",
-   "category": "Family",
-   "place": "Nevada State Railroad Museum, 1000 Boulder City Pkwy",
-   "time": "10am, 11:30am, 1pm departures",
-   "free": false,
-   "price": "$15 adults, $6 children",
-   "source": "https://www.boulderrailroadmuseum.org/event/story-time-trains-11/2027-01-16/",
-   "date": "2027-01-16",
-   "note": "3rd Saturday monthly (not Dec).",
-   "description": "An educational vintage train ride on the historic Boulder Branch Line with a children's story, coloring page and craft. Museum admission is included.",
-   "know": [
-    "Only 36 seats per train; reserve ahead."
-   ],
-   "id": "bc-story-time-trains",
-   "lat": 35.97882,
-   "lng": -114.84508
-  },
-  {
-   "name": "48th Annual Parade of Lights",
-   "category": "Holiday",
-   "place": "Boulder Beach, Lake Mead National Recreation Area",
-   "time": "6:15pm (voting 5pm–8pm)",
-   "free": true,
-   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
-   "date": "2026-12-05",
-   "note": "Lake Mead entrance fee may apply.",
-   "description": "Decorated boats cruise past Boulder Beach in Lake Mead's long-running holiday boat parade; watch from the shore and vote for your favorite.",
-   "id": "bc-48th-annual-parade-of-lights",
-   "lat": 36.03607,
-   "lng": -114.80194,
-   "featured": true,
-   "why": "Big annual Lake Mead boat parade"
-  },
-  {
-   "name": "Christmas Toy Drive Car Show",
-   "category": "Holiday",
-   "place": "Travel Nevada Adventure Center, 102 Nevada Way, Boulder City",
-   "time": "9am–1pm",
-   "free": true,
-   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
-   "date": "2026-12-05",
-   "description": "A classic car show that doubles as a toy drive; bring a $20 toy or gift card to get raffle tickets.",
-   "id": "bc-christmas-toy-drive-car-show",
-   "lat": 35.98812,
-   "lng": -114.83105
-  },
-  {
-   "id": "bc-gnome-village-wreath-workshop-2026-12-04",
-   "name": "Gnome Village Wreath Workshop",
-   "category": "Art & Craft",
-   "place": "Silver State Lampworking, 410 Nevada Way, Suite 160",
-   "time": "6pm",
-   "free": false,
-   "price": "$35",
-   "source": "https://bouldercitysbest.com/boulder-city-events/",
-   "date": "2026-12-04",
-   "description": "Make an 18-inch Christmas wreath with all materials included, and take home a handmade glass gnome ornament by Shane Apsey.",
-   "lat": 35.97875,
-   "lng": -114.83698
-  },
-  {
-   "id": "bc-faith-christian-christmas-cookie-sale-2026-12-05",
-   "name": "Christmas Cookie Sale at Faith Christian Church",
-   "category": "Holiday",
-   "place": "Faith Christian Church, 1100 Buchanan Blvd",
-   "time": "9am–noon",
-   "free": true,
-   "source": "https://bouldercityreview.com/news/mark-your-calendars-a-busy-december-in-bc-132167/",
-   "date": "2026-12-05",
-   "note": "Free to browse; cookies for sale.",
-   "description": "Pick up homemade Christmas cookies at Faith Christian Church's holiday cookie sale, on the same morning as the Doodlebug Craft Bazaar.",
-   "lat": 35.96982,
-   "lng": -114.84531
-  },
-  {
    "id": "bc-how-not-to-burn-toast-soup-2027-01-16",
    "name": "How Not to Burn Toast: Mmmm... Soup",
    "category": "Food",
@@ -508,7 +327,30 @@
    "description": "A new ultra and half marathon on the fully paved River Mountain Loop Trail in Boulder City, benefiting St. Jude's Ranch for Children.",
    "id": "bc-dam-ultra-50m-50k-half-marathon",
    "lat": 35.97998,
-   "lng": -114.8541
+   "lng": -114.8541,
+   "featured": true,
+   "why": "Annual races at Lake Mead"
+  },
+  {
+   "name": "Nevada Yacht Club Winter Series Regatta",
+   "category": "Outdoors & Nature",
+   "place": "Lake Mead Marina, 490 Horsepower Cove",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "Lake Mead NRA entrance fee applies",
+   "source": "https://www.nevadayachtclub.org/event-6915544",
+   "rule": {
+    "dates": [
+     "2027-01-09",
+     "2027-01-23",
+     "2027-02-20"
+    ]
+   },
+   "note": "Three Saturday sessions; racing on Lake Mead. Racers must register with the club.",
+   "description": "The Nevada Yacht Club's three-session winter sailboat racing series on Lake Mead, with Cup Fleet races counting toward the Commodore's Cup and a Novice Fleet racing at the same time.",
+   "id": "bc-nevada-yacht-club-winter-series-regatta-r",
+   "lat": 36.05192,
+   "lng": -114.8086
   }
  ],
  "center": [

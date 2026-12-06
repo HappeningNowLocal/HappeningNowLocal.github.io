@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -43,29 +43,6 @@
    "lng": -113.58673
   },
   {
-   "name": "Dickens' Christmas Festival",
-   "category": "Shows & Expos",
-   "place": "Dixie Convention Center, 1835 Convention Center Dr",
-   "time": "10am–9pm",
-   "free": false,
-   "source": "https://www.dickenschristmasfestival.com/",
-   "date": "2026-12-02",
-   "end": "2026-12-05",
-   "price": "$12",
-   "note": "Victorian holiday craft market. Adults $12, seniors/kids 5–12 $10, 4 & under free.",
-   "description": "A Victorian 'Olde London' holiday market at the Dixie Convention Center with costumed merchants, handpicked vendors and characters like Father Christmas. It's a craft show and family holiday outing in one.",
-   "know": [
-    "Adults $12; seniors 65+ and kids 5–12 $10; 4 and under free.",
-    "Tickets online or onsite; 4-day passes $20 onsite."
-   ],
-   "id": "st-dickens-christmas-festival",
-   "convention": true,
-   "lat": 37.07713,
-   "lng": -113.5822,
-   "featured": true,
-   "why": "Big annual holiday festival"
-  },
-  {
    "name": "North Pole Express",
    "category": "Holiday",
    "place": "Thunder Junction All Abilities Park",
@@ -74,8 +51,6 @@
    "source": "https://www.sgcityutah.gov/activity/special_events/special_events/north_pole_express.php",
    "rule": {
     "dates": [
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-07",
      "2026-12-11",
      "2026-12-12",
@@ -96,20 +71,6 @@
    "id": "st-north-pole-express",
    "lat": 37.07747,
    "lng": -113.60022
-  },
-  {
-   "name": "Light the Night",
-   "category": "Holiday",
-   "place": "St. George Art Museum",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.sgcityutah.gov/parksandrec/arts___culture/art_museum/events/light_the_night.php",
-   "date": "2026-12-05",
-   "note": "Make a luminary, cocoa, crafts, live music and the new winter exhibits.",
-   "description": "The St. George Art Museum opens its winter exhibitions with hot chocolate, donuts, crafts and live music. Make a luminary for the courtyard and meet the incoming artists.",
-   "id": "st-light-the-night",
-   "lat": 37.11188,
-   "lng": -113.58231
   },
   {
    "name": "Holiday Lights at Red Hills Desert Garden",
@@ -234,20 +195,6 @@
    "id": "st-lunch-and-learn-at-snow-canyon-2026-12-18"
   },
   {
-   "name": "Utah Tech Trailblazer Tree Lighting",
-   "category": "Holiday",
-   "place": "Holland Building / Trailblazer Boulevard, Utah Tech University",
-   "time": "5pm–7:30pm",
-   "free": true,
-   "source": "https://utahtech.edu/treelighting/",
-   "date": "2026-12-02",
-   "note": "Free. 40-foot tree lights at 6pm. Carriage rides, Santa photos, ornament giveaway for first 500.",
-   "description": "Utah Tech University's annual free Trailblazer Nation Tree Lighting Celebration on campus. Live music, seasonal treats, booths, carriage and tractor rides, Santa photos and the lighting of the 40-foot tree at 6pm.",
-   "id": "st-utah-tech-trailblazer-tree-lighting-2026-12-0",
-   "lat": 37.10565,
-   "lng": -113.56763
-  },
-  {
    "name": "Holiday Village in Downtown St. George",
    "category": "Market",
    "place": "Downtown St. George, near Town Square",
@@ -275,20 +222,6 @@
    "note": "Fri–Sat Jan 22–23, 2027. Hours and admission not listed.",
    "description": "The January Roam Night Market in the Roam Wild monthly series in Historic Downtown St. George.",
    "id": "st-roam-wild-night-market-2027-01-22",
-   "lat": 37.10725,
-   "lng": -113.58492
-  },
-  {
-   "name": "George Streetfest (First Friday)",
-   "category": "Festival",
-   "place": "Historic Downtown St. George, Main St",
-   "time": "6pm–midnight (vendors 6–10pm)",
-   "free": true,
-   "source": "https://sgwom.com/events/george-streetfest-2026/",
-   "date": "2026-12-04",
-   "note": "Season finale. Free street festival with live music, food trucks and makers.",
-   "description": "A free monthly street festival that fills Main Street, Tabernacle Street and Green Gate Village with live music on several stages, food trucks, artisan and maker vendors, a gallery art walk and family activities.",
-   "id": "st-george-streetfest-first-friday",
    "lat": 37.10725,
    "lng": -113.58492
   },
@@ -384,9 +317,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-08",
      "2026-12-09",
      "2026-12-10",
@@ -427,25 +357,6 @@
    "lng": -113.50436
   },
   {
-   "name": "Washington Utah Farmers Market",
-   "category": "Market",
-   "place": "Veterans Park, 75 E Telegraph St, Washington",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
-   "rule": {
-    "dow": [
-     6
-    ],
-    "until": "2026-12-05"
-   },
-   "note": "Saturdays through Dec 5.",
-   "description": "Local foods and handcrafted goods at Washington City's Saturday market in Veterans Park.",
-   "id": "st-washington-utah-farmers-market",
-   "lat": 37.13036,
-   "lng": -113.50869
-  },
-  {
    "name": "\"Artist's Choice\" Southern Utah Art Guild Show",
    "category": "Art & Craft",
    "place": "Red Cliff Gallery, 220 N 200 East",
@@ -454,10 +365,6 @@
    "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
    "rule": {
     "dates": [
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-07",
      "2026-12-08",
      "2026-12-09"
@@ -489,19 +396,6 @@
    "id": "st-southern-utah-funday-market",
    "lat": 37.10955,
    "lng": -113.59379
-  },
-  {
-   "name": "First Friday at Kayenta",
-   "category": "Art & Craft",
-   "place": "Center for the Arts at Kayenta, 881 Coyote Gulch Ct, Ivins",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://sgwom.com/events/first-fridays-at-kayenta-2026/",
-   "date": "2026-12-04",
-   "description": "Live music, short films, local vendors and open galleries across the Kayenta Art Village in Ivins.",
-   "id": "st-first-friday-at-kayenta",
-   "lat": 37.18428,
-   "lng": -113.70704
   },
   {
    "name": "Dimon Legacy Theatre Grand Opening",
@@ -538,7 +432,6 @@
    "category": "Movies & Music",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-19",
      "2026-12-26"
     ]
@@ -552,20 +445,6 @@
    "lat": 37.10685,
    "lng": -113.58507,
    "id": "st-free-movie-matinee-at-st-george-library"
-  },
-  {
-   "name": "Christmas Ornaments Craft Night (Adults)",
-   "category": "Art & Craft",
-   "date": "2026-12-03",
-   "place": "St. George Branch Library, 88 W 100 S (Forsyth Community Room A)",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://washco.libcal.com/event/17537835",
-   "description": "An evening adult craft program at the St. George library: make your own Christmas ornaments to take home.",
-   "note": "Free adult program.",
-   "lat": 37.10685,
-   "lng": -113.58507,
-   "id": "st-christmas-ornaments-craft-night-adults"
   },
   {
    "name": "Noon Day Drop at St. George Children's Museum",
@@ -598,35 +477,6 @@
    "lng": -113.498143,
    "featured": true,
    "why": "Big annual festival"
-  },
-  {
-   "name": "Santa in the Park (Ivins)",
-   "category": "Holiday",
-   "place": "Ivins Heritage Park, 100 N 100 W, Ivins",
-   "time": "6pm",
-   "free": true,
-   "source": "https://events.greaterzion.com/event/santa-in-the-park/",
-   "date": "2026-12-02",
-   "note": "Free.",
-   "description": "Ivins City Parks & Recreation's holiday night with hot chocolate, s'mores, a kids' craft, Christmas music and photos with Santa and the Grinch.",
-   "id": "st-santa-in-the-park-ivins-2026-12-02",
-   "lat": 37.11493,
-   "lng": -113.58538
-  },
-  {
-   "name": "Hungry Hustle Ugly Sweater 5K",
-   "category": "Outdoors & Nature",
-   "place": "Sullivan Virgin River Soccer Park, 965 S Washington Fields Rd, Washington",
-   "time": "10:30am",
-   "free": false,
-   "price": "Registration fee; see site",
-   "source": "https://events.greaterzion.com/event/2026-hungry-hustle-5k-fundraiser/",
-   "date": "2026-12-05",
-   "note": "Ugly sweaters encouraged. Fundraiser for Tan's Treats.",
-   "description": "A holiday fun run on the Virgin River Trail benefiting Tan's Treats, which fights childhood hunger in Southern Utah. Wear your ugliest Christmas sweater; walkers and cheerers welcome.",
-   "id": "st-hungry-hustle-ugly-sweater-5k-2026-12-05",
-   "lat": 37.04335,
-   "lng": -113.4904
   },
   {
    "name": "Run Run Reindeer 5K Family Fun Run",
@@ -875,6 +725,64 @@
    "id": "st-st-george-astronomy-group-meetup",
    "lat": 37.13439,
    "lng": -113.50436
+  },
+  {
+   "name": "Winter in the Mojave Ranger Hike",
+   "category": "Outdoors & Nature",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins",
+   "time": "10am–12pm",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/winter-in-the-mojave/",
+   "date": "2026-12-12",
+   "note": "Registration required: call (435) 628-2255.",
+   "description": "A park ranger leads a moderate hike to explore how winter changes Snow Canyon's Mojave Desert landscape.",
+   "id": "st-winter-in-the-mojave-ranger-hike-2026-12-12",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "name": "Cocoa & Constellations at Snow Canyon",
+   "category": "Outdoors & Nature",
+   "place": "Snow Canyon Scenic Overlook, Snow Canyon State Park, Ivins",
+   "time": "6pm–7:30pm",
+   "free": true,
+   "source": "https://stateparks.utah.gov/event/cocoa-constellations-eko/",
+   "date": "2026-12-12",
+   "note": "Rescheduled from Dec 5 due to weather. Bring your own mug, a chair, blanket and red flashlight.",
+   "description": "Winter stargazing with telescopes, a ranger-led constellation tour and hot cocoa or cider while supplies last. Kids can earn the Every Kid Outdoors Starry Skies badge.",
+   "id": "st-cocoa-constellations-at-snow-canyon-2026-12-12",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "name": "Jolly Jr. Rangers at Snow Canyon",
+   "category": "Family",
+   "place": "Campground Picnic Area, Snow Canyon State Park, Ivins",
+   "time": "12pm–2pm",
+   "free": true,
+   "source": "https://stateparks.utah.gov/event/jolly-jr-rangers-eko/",
+   "date": "2026-12-19",
+   "note": "Free entry for participants.",
+   "description": "Education rangers lead winter-themed nature journaling and hands-on crafts for families and outdoor-loving kids.",
+   "id": "st-jolly-jr-rangers-at-snow-canyon-2026-12-19",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "name": "Utah Travel Expo (St. George Show)",
+   "category": "Shows & Expos",
+   "place": "Hilton Garden Inn, 1731 S Convention Center Dr",
+   "time": "11am–6pm",
+   "free": false,
+   "price": "See site",
+   "source": "https://morriscolumbus.com/utah-travel-expo/",
+   "date": "2027-01-20",
+   "note": "OPEN TO THE PUBLIC · consumer travel show.",
+   "description": "The St. George edition of Morris Columbus Travel's long-running Utah Travel Expo, with travel vendors, seminars, show specials and prize giveaways.",
+   "id": "st-utah-travel-expo-st-george-show-2027-01-20",
+   "lat": 37.07836,
+   "lng": -113.58234
   }
  ],
  "center": [

@@ -1,40 +1,7 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
-  {
-   "name": "Mingle Jingle Christmas Bazaar",
-   "category": "Market",
-   "place": "Beale Celebrations, 201 N 4th St",
-   "time": "1pm–8pm",
-   "free": true,
-   "source": "https://www.kingmandowntownmerchantsassociation.com/mingle-jingle",
-   "date": "2026-12-05",
-   "description": "A free bazaar of handmade gifts in fabric, wood, ceramic and glass, plus jewelry, candles, jams, baked goods and quilts. Santa visits from 1 to 4pm for photos.",
-   "id": "ki-mingle-jingle-christmas-bazaar-2026-12-05",
-   "lat": 35.18974,
-   "lng": -114.05301
-  },
-  {
-   "name": "Very Merry Street of Lights",
-   "category": "Holiday",
-   "place": "Beale Street, 1st to 6th Streets",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.kingmandowntownmerchantsassociation.com/street-of-lights",
-   "date": "2026-12-05",
-   "description": "Six blocks of Beale Street fill with dozens of decorated floats and vehicles, vendors, lights and entertainment. Santa arrives by helicopter at 1st and Beale at 5pm, and the city's tree lighting is at Locomotive Park at 6pm. Walking event only.",
-   "id": "ki-very-merry-street-of-lights-2026-12-05",
-   "lat": 35.19454,
-   "lng": -114.07334,
-   "featured": true,
-   "why": "Big annual festival",
-   "know": [
-    "The city confirmed on Dec 1 that the event is on as planned.",
-    "Beale St is closed between 1st and 6th Streets from noon to 9pm.",
-    "The tree lighting debuts a new 26-foot LED tree synced to music with the historic train."
-   ]
-  },
   {
    "name": "Downtown Cookie Crawl",
    "category": "Holiday",
@@ -47,37 +14,9 @@
    "description": "Grab a cookie container and stroll downtown, collecting holiday cookies from participating businesses. Hosted by the Kingman Area Chamber of Commerce.",
    "id": "ki-downtown-cookie-crawl-2026-12-12",
    "lat": 35.18999,
-   "lng": -114.0539
-  },
-  {
-   "name": "Breakfast with Santa",
-   "category": "Holiday",
-   "place": "Centennial Park Community Center, Kingman",
-   "time": "See site",
-   "free": false,
-   "source": "https://www.explorekingman.com/2026-12-05-event-breakfast-with-santa",
-   "price": "$10",
-   "date": "2026-12-05",
-   "note": "$10.",
-   "description": "Breakfast with Santa at Centennial Park Community Center, Kingman. $10.",
-   "id": "ki-breakfast-with-santa",
-   "lat": 35.21961,
-   "lng": -114.02697
-  },
-  {
-   "name": "Mohave County 21st Annual Craft Fair",
-   "category": "Art & Craft",
-   "place": "Mohave County Administration Building, 700 W Beale St, Kingman",
-   "time": "9am–2:30pm",
-   "free": false,
-   "source": "https://www.mohave.gov/news-notices/posts/mohave-county-21st-annual-craft-fair/",
-   "price": "Price not listed",
-   "date": "2026-12-04",
-   "note": "Open to the public; admission price not listed. Times are Arizona time.",
-   "description": "A craft fair open to the public with handmade and custom items such as ornaments, candles, soaps, floral arrangements, home decor, blankets, apparel and personalized gifts.",
-   "id": "ki-mohave-county-21st-annual-craft-fair-2026-12-04",
-   "lat": 35.18809,
-   "lng": -114.06426
+   "lng": -114.0539,
+   "featured": true,
+   "why": "Downtown holiday crawl"
   },
   {
    "name": "Community Christmas Concert",
@@ -197,21 +136,6 @@
    "lng": -114.02805
   },
   {
-   "name": "Mohave College Art Club Art Show & Sale",
-   "category": "Art & Craft",
-   "place": "Mohave College Beale Street Center, 309 E Beale St",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=KING",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "note": "Free to browse. Handmade art for sale.",
-   "description": "The Community Education Art Club's semi-annual show and sale of handmade ceramics, metalsmithing, leatherwork, lapidary, wire wrapping and fluid art, timed with downtown's Street of Lights weekend.",
-   "id": "ki-mohave-college-art-club-art-show-sale-2026-12-04",
-   "lat": 35.18999,
-   "lng": -114.0539
-  },
-  {
    "name": "Photos with Santa at Mr. D'z Gift Shop",
    "category": "Holiday",
    "place": "Mr. D'z Gift Shop, 119 E Andy Devine Ave",
@@ -292,7 +216,6 @@
    "source": "https://www.explorekingman.com/2026-event-kingman-farmers-market-at-thunder-rode",
    "rule": {
     "dates": [
-     "2026-12-05",
      "2026-12-12",
      "2026-12-19",
      "2026-12-26"
@@ -359,20 +282,6 @@
    "lng": -114.05301
   },
   {
-   "id": "ki-college-park-community-center-craft-fair-2026-12-05",
-   "name": "College Park Community Center Craft Fair",
-   "category": "Art & Craft",
-   "place": "College Park Community Center, 1990 Jagerson Ave",
-   "time": "9am–2pm",
-   "free": false,
-   "price": "Admission not listed",
-   "source": "https://allevents.in/kingman/college-park-comm-center-craft-fair/200031077068837",
-   "date": "2026-12-05",
-   "description": "An annual holiday craft fair at the College Park Community Center with a large variety of vendors.",
-   "lat": 35.26841,
-   "lng": -114.02932
-  },
-  {
    "id": "ki-donuts-with-santa-dunkin-2026-12-12",
    "name": "Donuts With Santa",
    "category": "Holiday",
@@ -386,6 +295,29 @@
    "price": "Not listed",
    "lat": 35.22639,
    "lng": -114.03714
+  },
+  {
+   "name": "Miracle on 34th Street The Musical (Beale Street Theater)",
+   "category": "Holiday",
+   "place": "Beale Street Theater, 301 E Beale St",
+   "time": "7pm; 1pm Saturday matinees",
+   "free": false,
+   "price": "Tickets via bealestreettheater.com",
+   "source": "https://www.explorekingman.com/2026-12-10-miracle-on-34th-street-the-musical",
+   "rule": {
+    "dates": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19"
+    ]
+   },
+   "description": "Beale Street Theater's community production of the family holiday musical, with songs like \"It's Beginning to Look a Lot Like Christmas\".",
+   "id": "ki-miracle-on-34th-street-the-musical-beale-r",
+   "lat": 35.18982,
+   "lng": -114.05434
   }
  ],
  "center": [

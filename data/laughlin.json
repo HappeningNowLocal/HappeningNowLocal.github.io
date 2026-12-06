@@ -1,34 +1,7 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
-  {
-   "name": "28th Annual CRWC Boom Box Parade",
-   "category": "Holiday",
-   "place": "River Gardens Dr & Hancock Rd to Alona Way, Bullhead City",
-   "time": "5pm Laughlin time (6pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/4/585045/28th-annual-crwc-boom-box-parade/",
-   "date": "2026-12-04",
-   "description": "Bullhead City's holiday parade, themed American Christmas this year, with decorated floats and vehicles from local businesses, schools, nonprofits and first responders. Bring chairs; the route runs from River Gardens Dr & Hancock Rd to Alona Way.",
-   "id": "lau-28th-annual-crwc-boom-box-parade-2026-12-04",
-   "lat": 35.10743,
-   "lng": -114.59895
-  },
-  {
-   "name": "Holly Jolly Holiday Bazaar",
-   "category": "Market",
-   "place": "Anderson Auto Group Fieldhouse, Bullhead City",
-   "time": "9am–4pm Laughlin time (10am–5pm Arizona time)",
-   "free": true,
-   "source": "https://laughlinchamber.com/",
-   "date": "2026-12-05",
-   "note": "Hours listed in Arizona time; confirm with the organizer.",
-   "description": "A holiday bazaar at the Anderson Auto Group Fieldhouse across the river in Bullhead City, listed by the Laughlin Chamber.",
-   "id": "lau-holly-jolly-holiday-bazaar-2026-12-05",
-   "lat": 35.05655,
-   "lng": -114.59908
-  },
   {
    "name": "Nik at Nite – A Jazzy Holiday Concert",
    "category": "Movies & Music",
@@ -86,21 +59,6 @@
    "why": "Big annual boat parade"
   },
   {
-   "name": "Desert Artisan Exchange",
-   "category": "Art & Craft",
-   "place": "Aquarius Casino Resort, 1900 S Casino Dr, Laughlin",
-   "time": "10am–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/desert-artisan-exchange-tickets-2003962682328",
-   "date": "2026-12-11",
-   "end": "2026-12-13",
-   "note": "Free admission.",
-   "description": "A seasonal art and craft market with 40–90 curated artists, makers and designers. This December weekend is the first of five monthly market weekends running through April 2027.",
-   "id": "lau-desert-artisan-exchange-eb",
-   "lat": 35.16275,
-   "lng": -114.57128
-  },
-  {
    "name": "The Great Christmas Carnival",
    "category": "Holiday",
    "place": "Anderson Auto Group Fieldhouse, Bullhead City",
@@ -141,19 +99,6 @@
    "id": "lau-new-year-fresh-start-farmers-market",
    "lat": 35.14479,
    "lng": -114.56535
-  },
-  {
-   "name": "Laughlin Library Annual Book Sale",
-   "category": "Market",
-   "place": "Laughlin Library, 2840 S Needles Hwy",
-   "time": "10am–5:30pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17550059",
-   "date": "2026-12-05",
-   "description": "The Laughlin Library's annual sale of books, magazines, DVDs and CDs.",
-   "id": "lau-laughlin-library-annual-book-sale",
-   "lat": 35.14551,
-   "lng": -114.62487
   },
   {
    "name": "Personal Winter Wonderland",
@@ -205,34 +150,6 @@
    "lng": -114.60252
   },
   {
-   "name": "Mohave College Shines: Holiday Fun with Santa",
-   "category": "Holiday",
-   "place": "Mohave College Bullhead City Campus, 3400 Highway 95, Bullhead City",
-   "time": "4:30pm–6:30pm Laughlin time (5:30pm–7:30pm Arizona time)",
-   "free": true,
-   "source": "https://www.locable.com/connections/75222-bullhead-city-arizona/events/2026/12/3/674778/mohave-college-shines-holiday-fun-with-santa/",
-   "date": "2026-12-03",
-   "note": "Family event with photos with Santa and light refreshments.",
-   "description": "Mohave College's holiday kickoff at its Bullhead City campus, with photos with Santa, crafts with Blaze and friends, holiday entertainment from around the world, and North Pole Travel Books for kids to stamp at each station.",
-   "id": "lau-mohave-college-shines-2026-12-03",
-   "lat": 35.06038,
-   "lng": -114.58914
-  },
-  {
-   "name": "Lights in the Park & Christmas Tree Lighting",
-   "category": "Holiday",
-   "place": "Gary Keith Civic Center Park, 2295 Hoppas Dr, Bullhead City",
-   "time": "6pm–9pm Laughlin time (7pm–10pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/4/668092/lights-in-the-park-christmas-tree-lighting/",
-   "date": "2026-12-04",
-   "note": "Free. Tree lighting at 8pm Laughlin time (9pm Arizona).",
-   "description": "Holiday light displays you can vote on, Bullhead City's Christmas tree lighting, hot dogs, hot cocoa and adult beverages, right after the Boom Box Parade. Presented by Community Pride Advocates to benefit Harmony Park.",
-   "id": "lau-lights-in-the-park-christmas-tree-li-2026-12-04",
-   "lat": 35.10502,
-   "lng": -114.60114
-  },
-  {
    "name": "Oatman Christmas Bush Decorating",
    "category": "Holiday",
    "place": "Oatman Hwy / Main Street, Oatman, AZ",
@@ -266,19 +183,6 @@
    "lng": -114.62487
   },
   {
-   "name": "Jingle & Mingle Kids' Holiday Party",
-   "category": "Family",
-   "place": "Bullhead City Library, 1170 Hancock Rd, Bullhead City",
-   "time": "2pm–4pm",
-   "free": true,
-   "source": "https://www.mohavecountylibrary.us/2026-holiday-events/",
-   "date": "2026-12-04",
-   "description": "A free holiday party for kids at the Bullhead City Library.",
-   "id": "lau-jingle-mingle-kids-holiday-party",
-   "lat": 35.10784,
-   "lng": -114.60634
-  },
-  {
    "id": "lau-15th-christmas-tree-silent-auction-2026",
    "name": "15th Annual Christmas Tree Silent Auction",
    "category": "Holiday",
@@ -309,21 +213,43 @@
    "lng": -114.38357
   },
   {
-   "name": "Kiwanis Sleigh Ride Poker Run",
-   "category": "Outdoors & Nature",
-   "place": "3426 Boundary Cone Rd, Fort Mohave, AZ",
-   "time": "Gates 7am; ride departs 9am (Arizona time)",
-   "free": false,
-   "source": "https://www.bullheadcity.com/2026/12/5/668055/kiwanis-sleigh-ride-poker-run-off-road-holiday-adventure/",
-   "date": "2026-12-05",
-   "note": "Registration required; entry includes two lunches and a poker hand.",
-   "description": "A noncompetitive, roughly 50-mile off-road holiday ride for all vehicle types and abilities, with poker stops, vendors and photos with Santa and the Grinch. Benefits Kiwanis of the Colorado River.",
-   "know": [
-    "Bring an unwrapped toy, diapers or wipes for a prize-drawing entry."
-   ],
-   "id": "lau-kiwanis-sleigh-ride-poker-run",
-   "lat": 35.0279,
-   "lng": -114.5966
+   "name": "Bullhead City Cars and Coffee",
+   "category": "Shows & Expos",
+   "place": "Hobby Lobby parking lot, 2250 Highway 95, Bullhead City",
+   "time": "8am–11am Sundays",
+   "free": true,
+   "source": "https://motorevents.net/event/4f02dce0-1a6e-49f7-bc9c-c3a01843c782-bullhead-city-cars-and-coffee-mqht9jv8",
+   "rule": {
+    "dow": [
+     0
+    ]
+   },
+   "note": "Weekly (listed by MotorEvents; confirm locally).",
+   "description": "A casual weekly Sunday morning Cars & Coffee meet in Bullhead City. All makes, models and years welcome.",
+   "id": "lau-bullhead-city-cars-and-coffee-r",
+   "lat": 35.10653,
+   "lng": -114.59666
+  },
+  {
+   "name": "River Cruizers Monthly Cruize-In",
+   "category": "Shows & Expos",
+   "place": "Culver's, 3699 Highway 95, Bullhead City",
+   "time": "4pm–7pm",
+   "free": true,
+   "source": "https://motorevents.net/event/e66334db-671a-4faa-8645-5bf9cef67202-the-river-cruizers-cruize-in-mncsf9m0",
+   "rule": {
+    "dow": [
+     2
+    ],
+    "nth": [
+     2
+    ]
+   },
+   "note": "Second Tuesday of each month.",
+   "description": "The River Cruizers car club's monthly cruise-in at Culver's in Bullhead City. Bring your ride or just come look.",
+   "id": "lau-river-cruizers-monthly-cruize-in-r",
+   "lat": 35.05415,
+   "lng": -114.59116
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Springdale Light Parade & Sweets Social",
@@ -75,7 +75,6 @@
    "source": "https://suindependent.com/holidays-at-the-bumbleberry-features-movies-karaoke-and-a-joshua-creek-christmas/",
    "rule": {
     "dates": [
-     "2026-12-04",
      "2026-12-11",
      "2026-12-19"
     ]
@@ -87,40 +86,6 @@
    "lng": -112.99911
   },
   {
-   "name": "Christmas Karaoke at Bumbleberry Theater",
-   "category": "Holiday",
-   "place": "Bumbleberry Theater, 897 Zion Park Blvd, Springdale",
-   "time": "6pm–9pm (approx.)",
-   "free": true,
-   "source": "https://suindependent.com/holidays-at-the-bumbleberry-features-movies-karaoke-and-a-joshua-creek-christmas/",
-   "date": "2026-12-03",
-   "note": "Free community karaoke night.",
-   "description": "Sing Christmas favorites at a free community karaoke night at Springdale's Bumbleberry Theater.",
-   "know": [
-    "The Springdale community calendar lists the time as 'probably 6–9pm'."
-   ],
-   "id": "zi-christmas-karaoke-at-bumbleberry-thea-2026-12-03",
-   "lat": 37.19952,
-   "lng": -112.99047
-  },
-  {
-   "name": "Springdale Cookbook Club: Winter Solstice or Christmas",
-   "category": "Holiday",
-   "place": "Canyon Community Center reading room, 126 Lion Blvd, Springdale",
-   "time": "12pm–2pm",
-   "free": true,
-   "source": "https://springdalesun.com/events",
-   "date": "2026-12-03",
-   "note": "Community potluck. Bring a dish, plates and cutlery.",
-   "description": "Springdale's monthly cookbook club goes festive: pick a Winter Solstice or Christmas recipe and share it at a community potluck.",
-   "know": [
-    "For a dish everyone can eat, skip gluten, cucumbers and meat."
-   ],
-   "id": "zi-springdale-cookbook-club-winter-solst-2026-12-03",
-   "lat": 37.19539,
-   "lng": -112.99831
-  },
-  {
    "name": "Zion Canyon Visitor Center Ranger Talk",
    "category": "Outdoors & Nature",
    "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
@@ -129,12 +94,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=65F7188C-ECEC-F9B9-5BA9F29D6C48E50E",
    "rule": {
     "dates": [
-     "2026-11-30",
-     "2026-12-01",
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-06",
      "2026-12-07",
      "2026-12-08",
@@ -229,6 +188,21 @@
    "id": "zi-carlos-y-charlos-at-canyon-community-cen",
    "lat": 37.19539,
    "lng": -112.99831
+  },
+  {
+   "name": "Springdale Pickleball Christmas Party",
+   "category": "Holiday",
+   "place": "Camp Outpost Co., 709 Zion Park Blvd",
+   "time": "6pm–8pm",
+   "free": false,
+   "price": "$15 per person",
+   "source": "https://springdalesun.com/events?c=community",
+   "date": "2026-12-14",
+   "note": "RSVP and buy tickets in advance (details in the Springdale Sun listing).",
+   "description": "Players, spouses and friends of Springdale pickleball gather for a holiday party with dinner, dessert and non-alcoholic drinks (adult beverages for purchase), following the afternoon play session.",
+   "id": "zi-springdale-pickleball-christmas-party-2026-12-14",
+   "lat": 37.18999,
+   "lng": -112.99516
   }
  ],
  "center": [

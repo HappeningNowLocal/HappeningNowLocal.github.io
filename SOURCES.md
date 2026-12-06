@@ -484,3 +484,37 @@ Notes from 2026-11-29 (scheduled refresh): No dead sources found. Re-checked all
 | Phoenix | https://celebrateart.com/ | Celebration of Fine Art (Scottsdale, Jan–Mar) |
 
 Notes from 2026-12-02 (scheduled refresh): No dead sources removed. The lasvegasevents.com /signature-events/ index now 404s, so that row points to the homepage (the America's Party event page still works). TLS failures from this box (allthegunshows, poway.org, stgeorgecarshows, kingmanchamber, events.suu.edu) are proxy issues, not dead sites. Liberty Station menorah lighting moved to Dec 6 (5–8pm) per libertystation.com. havasunews article text is obfuscated in raw HTML; use firstfridayhavasu.com instead. ironcountynews.com is AI-generated; do not use it as an event source. The geocode cache returns the freeway for "100 W. Lake Mead Pkwy, Henderson" (Gibson Library); use 36.03976, -114.98903. Lake Havasu 4x4 Winter Jamboree stays Jan 20–23 per the official site (lake.com shows wrong dates).
+
+## Added 2026-12-06 (Dec 6 scheduled refresh)
+
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://news.csn.edu/ | CSN art gallery exhibits (Henderson campus) |
+| Henderson | https://www.hendersonsymphonynv.com/ | Henderson Symphony free concerts |
+| Las Vegas | https://vegas4locals.com/ | Local event roundups; confirm with organizer |
+| Las Vegas | https://www.downtowncontainerpark.com/events | Container Park markets and events |
+| Las Vegas | https://www.summerlin.com/event | Downtown Summerlin (Rock Rink, holiday events) |
+| Las Vegas | https://www.fontainebleaulasvegas.com/experiences/oasis-ice-rink | Oasis Ice Rink |
+| Las Vegas | https://lfca.wildapricot.org/ | Live Fire Cooking Association cook-offs |
+| Las Vegas | https://www.vegasmarathon.com/ | Las Vegas Marathon (January) |
+| Boulder City | https://www.nevadayachtclub.org/ | Winter Series regattas on Lake Mead |
+| Cedar City | https://ironcountytoday.com/ (holiday guide PDF) | Cedar City holiday events guide |
+| Cedar City | https://www.bard.org/ | Utah Shakespeare Festival off-season events |
+| Zion / Springdale | https://springdalesun.com/events | Springdale community events |
+| Hurricane | https://discoverhurricane.com/ | Hurricane events and Sand Hollow programs |
+| Hurricane | https://events.greaterzion.com/ | Greater Zion event calendar (Christmas Tree Festival page) |
+| St. George / Salt Lake City | https://morriscolumbus.com/utah-travel-expo/ | Utah Travel Expo shows (convention) |
+| Salt Lake City | https://www.thegallivancenter.com/ice-rink | Gallivan Center ice rink |
+| Salt Lake City | https://utahsymphony.org/ | Free Access to Music concerts |
+| Salt Lake City | https://rockymountaingunshows.com/ | Gun shows at Mountain America Expo Center |
+| Phoenix | https://www.abcfest.com/ | Arizona Balloon Classic (Goodyear/Chandler area) |
+| Phoenix | https://exceptionalvibe.ticketsauce.com/ | Arizona Wine Festival, AZ Soup Festival tickets |
+| Phoenix | https://dbg.org/ | Desert Botanical Garden events |
+| Los Angeles | https://grandparkla.org/nyela/ (and pressroom.musiccenter.org) | Grand Park NYELA |
+| Los Angeles | https://www.holidayicerinkdowntownla.com/ | Pershing Square ice rink |
+| Los Angeles | https://www.skirball.org/ | Skirball free community days |
+| San Diego | https://www.hoteldel.com/events/ | Skating by the Sea and Hotel del events |
+| Lake Havasu City | https://www.golakehavasu.com/blog | Go Lake Havasu event roundups |
+| Laughlin | https://www.visitlaughlin.com/ | Mostly shows; occasional community events |
+
+Notes from 2026-12-06 (scheduled refresh): No dead sources removed. Eventbrite city search pages are mostly spam. The Utah State Parks events API returns 50 per page; page through. That API's coordinates for Sand Hollow events are wrong (they point near Ivins); use 37.10561, -113.39361. Fielding Garr Ranch bird walks have no December dates listed; they resume Jan 6. Removed Desert Artisan Exchange (Laughlin): its Eventbrite listing now 404s. Removed Jan 16 Story Time Trains (Boulder City): it is no longer on the museum calendar. hurricanerecreation.com/christmas-tree-festival now 404s, and the city site times out; use the Greater Zion page instead. Low-confidence leads, to be used only with organizer confirmation: eventbeast.net and templeviewcommons blog.

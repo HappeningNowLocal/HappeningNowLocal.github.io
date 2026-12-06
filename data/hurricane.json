@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -23,7 +23,7 @@
    "place": "Hurricane Community Center, 63 S 100 W",
    "time": "Opens 4pm Thu Dec 10",
    "free": true,
-   "source": "https://www.hurricanerecreation.com/christmas-tree-festival",
+   "source": "https://events.greaterzion.com/event/2026-hurricane-valley-christmas-tree-festival/",
    "date": "2026-12-10",
    "end": "2026-12-12",
    "description": "Decorated Christmas trees up for auction, a bake sale, local vendors, Christmas trains, nativity displays, raffles and live entertainment, plus Santa. Proceeds benefit the Hurricane Police Department's Shop with a Cop program.",
@@ -75,21 +75,6 @@
    "id": "hu-southern-utah-home-show",
    "lat": 37.16248,
    "lng": -113.41287
-  },
-  {
-   "name": "La Verkin Winterfest",
-   "category": "Holiday",
-   "place": "Downtown La Verkin (111 S Main St area)",
-   "time": "Fri 5:30pm–8:30pm; Sat 11am–8:30pm",
-   "free": true,
-   "source": "https://laverkinwinterfest.com/",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "note": "Vendors, tree/\"L\" lighting, light parade Sat ~6pm and fireworks ~7pm. Free entry.",
-   "description": "La Verkin's two-day holiday festival with vendors, a tree and 'L' lighting, contests, a Saturday light parade on Main Street and fireworks. Family-friendly downtown celebration.",
-   "id": "hu-la-verkin-winterfest-2026-12-04",
-   "lat": 37.19912,
-   "lng": -113.26973
   },
   {
    "name": "Cozy Corner Christmas Boutique",
@@ -152,20 +137,6 @@
    "lng": -113.41287,
    "featured": true,
    "why": "Food festival"
-  },
-  {
-   "name": "Community Action – Weed Pulling at Sand Hollow",
-   "category": "Outdoors & Nature",
-   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
-   "time": "4pm",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/community-action-weed-pulling-10/",
-   "date": "2026-12-02",
-   "note": "Free volunteer event.",
-   "description": "Help Sand Hollow State Park rangers pull invasive weeds around the park.",
-   "id": "hu-community-action-weed-pulling-at-sand-2026-12-02",
-   "lat": 37.10561,
-   "lng": -113.39361
   },
   {
    "name": "Winged Wonders Birding at Sand Hollow",
@@ -250,21 +221,6 @@
    "lng": -113.39361
   },
   {
-   "name": "LaVerkin City Winterfest 5K & 10K",
-   "category": "Outdoors & Nature",
-   "place": "Wanlass Park, 320 N Main St, La Verkin",
-   "time": "9am",
-   "free": false,
-   "price": "Registration fee; see site",
-   "source": "https://events.greaterzion.com/event/2026-laverkin-city-winterfest-5k-10k-race-151/",
-   "date": "2026-12-05",
-   "note": "Part of La Verkin Winterfest.",
-   "description": "La Verkin's Winterfest race: an out-and-back 10K up Highway 9 toward the LaVerkin Look-off with Pine Valley Mountain views, plus a 5K.",
-   "id": "hu-laverkin-city-winterfest-5k-10k-2026-12-05",
-   "lat": 37.18133,
-   "lng": -113.28809
-  },
-  {
    "name": "Winter 4x4 Jamboree",
    "category": "Outdoors & Nature",
    "place": "Washington County Fairgrounds (Legacy Park), 5500 W 700 S, Hurricane",
@@ -339,6 +295,62 @@
    "id": "hu-noon-year-s-eve-party-at-hildale-library",
    "lat": 37.00605,
    "lng": -112.96371
+  },
+  {
+   "name": "New Year's Day Sunrise Stroll at Sand Hollow",
+   "category": "Outdoors & Nature",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
+   "time": "7:30am–9:30am",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/sunrise-stroll/",
+   "date": "2027-01-01",
+   "description": "Start the year with a park ranger on a sunrise stroll along the Sand Hollow beach, chatting about the new year.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-new-year-s-day-sunrise-stroll-at-sand-ho-2027-01-01"
+  },
+  {
+   "name": "Trivia Night at Sand Hollow",
+   "category": "Family",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
+   "time": "7pm–9pm",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/trivia/2027-01-14/",
+   "date": "2027-01-14",
+   "description": "A ranger-hosted trivia night at Sand Hollow State Park.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-trivia-night-at-sand-hollow-2027-01-14"
+  },
+  {
+   "name": "Full Moon Stroll at Sand Hollow",
+   "category": "Outdoors & Nature",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
+   "time": "6pm–7:30pm",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/full-moon-stroll-4/",
+   "date": "2027-01-22",
+   "description": "Walk the Sand Hollow beach under the full moon with a park ranger and learn about the moon.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-full-moon-stroll-at-sand-hollow-2027-01-22"
+  },
+  {
+   "name": "EKO: Winter Games at Sand Hollow",
+   "category": "Family",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
+   "time": "10am–11am",
+   "free": false,
+   "price": "Standard park entrance fee",
+   "source": "https://stateparks.utah.gov/event/eko-winter-games/",
+   "date": "2027-01-24",
+   "description": "Kids can earn the Every Kid Outdoors Winter Games badge at this ranger-led program at Sand Hollow State Park.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-eko-winter-games-at-sand-hollow-2027-01-24"
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-02",
+ "checked": "2026-12-06",
  "center": [
   34.4839,
   -114.3225
@@ -15,10 +15,6 @@
    "source": "https://www.golakehavasu.com/events/12-days-of-christmas/",
    "rule": {
     "dates": [
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
@@ -214,24 +210,6 @@
    "lng": -114.35696
   },
   {
-   "name": "Desert Bash & Off-Road Poker Run",
-   "category": "Festival",
-   "place": "Standard Wash near Mile Marker 173, Hwy 95 (about 3 miles south of SARA Park)",
-   "time": "Vendors open 10am",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/desert-bash-off-road-poker-run/",
-   "date": "2026-12-04",
-   "end": "2026-12-05",
-   "note": "Poker run registration is sold out; the vendor area is open to the public.",
-   "description": "The Lake Havasu Area Chamber's 16th annual off-road weekend. Riders run a 64-mile poker run on Saturday, and visitors can stop by for music, food trucks and vendors.",
-   "know": [
-    "Vendors open 10am–6pm Friday; the public vendor area opens 10am Saturday."
-   ],
-   "id": "lh-desert-bash-off-road-poker-run",
-   "lat": 34.39,
-   "lng": -114.26
-  },
-  {
    "name": "Christmas Market & Pet Adoption Event at The Views",
    "category": "Market",
    "date": "2026-12-12",
@@ -244,20 +222,6 @@
    "id": "lh-christmas-market-pet-adoption-event-at-the-views",
    "lat": 34.47309,
    "lng": -114.32508
-  },
-  {
-   "name": "The Night Market (First Friday)",
-   "category": "Market",
-   "place": "2144 McCulloch Blvd N, Lake Havasu City",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://riverscenemagazine.com/events/the-night-market-3/",
-   "date": "2026-12-04",
-   "note": "Free to attend. Dec 4 is \"The Most Wonderful Friday of the Year\" downtown, with a tree lighting at 6:30pm at Main Street Commons.",
-   "description": "Havasu Together's evening market of local vendors, makers and food with live music, held alongside First Friday Havasu, downtown's monthly celebration of local art, music and food.",
-   "id": "lh-the-night-market-2026-12-04",
-   "lat": 34.47474,
-   "lng": -114.32647
   },
   {
    "name": "The Gathering Car Show and Swap Meet (January)",
@@ -355,31 +319,6 @@
    "why": "Real sledding in the desert"
   },
   {
-   "id": "lh-mohave-shines-havasu-campus-2026-12-03",
-   "name": "Mohave Shines Holiday Celebration",
-   "category": "Holiday",
-   "place": "Mohave Community College, 1977 Acoma Blvd W (Buildings 500 & 600)",
-   "time": "5:30pm–7:30pm",
-   "free": true,
-   "source": "https://www.havasunews.com/entertainment/mohave-college-to-celebrate-holidays-with-mohave-shines-event-dec-3/article_5a7dfff6-11c4-429d-88ab-8a7cbe4dd3a8.html",
-   "date": "2026-12-03",
-   "description": "Mohave College's annual holiday kickoff at its Lake Havasu City campus, with festive activities, visits with Santa and a gingerbread village. Free.",
-   "lat": 34.49693,
-   "lng": -114.34172
-  },
-  {
-   "id": "lh-christmas-on-the-colorado-riviera-marina-2026-12-05",
-   "name": "Christmas on the Colorado at Havasu Riviera Marina",
-   "category": "Holiday",
-   "place": "Havasu Riviera Marina, Lake Havasu City",
-   "time": "4:30pm–9pm",
-   "free": false,
-   "price": "Not listed; bring a toy for the toy drive",
-   "source": "https://www.havasunews.com/news/havasu-riviera-marina-seeks-boaters-volunteers-for-christmas-celebration/article_93ca982a-dbc9-43ed-b4e1-6d2c8894e945.html",
-   "date": "2026-12-05",
-   "description": "A waterfront holiday celebration with boats dressed in holiday lights, a Christmas car show, children's activities and a toy drive at Havasu Riviera Marina."
-  },
-  {
    "id": "lh-cattail-cove-star-party-2027-01-02",
    "name": "Star Party at Cattail Cove State Park",
    "category": "Outdoors & Nature",
@@ -410,25 +349,6 @@
    "lng": -114.34763,
    "featured": true,
    "why": "24th annual RC boat race"
-  },
-  {
-   "name": "First Friday: The Most Wonderful Friday of the Year",
-   "category": "Holiday",
-   "place": "Main Street Commons, 2117 McCulloch Blvd N",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://www.firstfridayhavasu.com/calendar",
-   "date": "2026-12-04",
-   "note": "Times are Arizona time.",
-   "description": "Downtown Lake Havasu City's December First Friday with a 6:30pm tree lighting at Main Street Commons, 125+ local artists, 55 merchants, live entertainment, holiday shopping, free hot cocoa and kids' activities from Parks & Rec.",
-   "know": [
-    "The Night Market runs at the same time at The Kaws, 2144 McCulloch Blvd N."
-   ],
-   "id": "lh-first-friday-the-most-wonderful-friday-o",
-   "lat": 34.47559,
-   "lng": -114.32852,
-   "featured": true,
-   "why": "City tree lighting"
   },
   {
    "name": "Holiday Craft Classes at the Aquatic Center",
@@ -467,6 +387,94 @@
    "id": "lh-lake-havasu-home-garden-expo",
    "lat": 34.46348,
    "lng": -114.33667
+  },
+  {
+   "name": "Outdoor Ice Skating at London Bridge Resort (928 SK8)",
+   "category": "Holiday",
+   "place": "London Bridge Resort, 1477 Queens Bay",
+   "time": "5pm–9pm (see flyer)",
+   "free": false,
+   "price": "$15; kids under 6 $12; family 4-pack $50",
+   "source": "https://www.golakehavasu.com/events/outdoor-ice-skating-at-london-bridge-resort/",
+   "date": "2026-12-06",
+   "end": "2027-01-11",
+   "note": "Weather permitting; call 928-566-5343 or check 928 SK8 on Facebook for sessions.",
+   "description": "928 SK8 brings a real outdoor ice rink to London Bridge Resort for a limited season, with seasonal drinks and special events.",
+   "id": "lh-outdoor-ice-skating-at-london-bridge-res-2026-12-06",
+   "lat": 34.47167,
+   "lng": -114.34561
+  },
+  {
+   "name": "New Year's Eve Cruise on the Dixie Belle",
+   "category": "Holiday",
+   "place": "Dixie Belle boat dock, London Bridge Resort, 1477 Queens Bay",
+   "time": "11pm–12:30am",
+   "free": false,
+   "price": "Paid; see Go Lake Havasu",
+   "source": "https://www.golakehavasu.com/blog/new-years-eve/",
+   "date": "2026-12-31",
+   "description": "Ring in 2027 on the water aboard the Dixie Belle, the last boat under the London Bridge in 2026 and the first in 2027, with a cash bar and a midnight champagne toast.",
+   "id": "lh-new-year-s-eve-cruise-on-the-dixie-belle-2026-12-31",
+   "lat": 34.47167,
+   "lng": -114.34561
+  },
+  {
+   "name": "Desert Hills Fire District Pancake Breakfast",
+   "category": "Food",
+   "place": "Desert Hills Fire Station, 3983 London Bridge Rd",
+   "time": "8am–10:30am",
+   "free": false,
+   "price": "$8 per person (cash only)",
+   "source": "https://www.golakehavasu.com/events/desert-hills-fire-district-pancake-breakfast/",
+   "rule": {
+    "dates": [
+     "2027-01-09",
+     "2027-02-06"
+    ]
+   },
+   "note": "Monthly; also Mar 6 and Apr 3.",
+   "description": "A community pancake breakfast fundraiser at the Desert Hills fire station. Proceeds go to equipment upgrades and fire safety education.",
+   "id": "lh-desert-hills-fire-district-pancake-break-r",
+   "lat": 34.54612,
+   "lng": -114.36716
+  },
+  {
+   "name": "London Bridge Walking Tour",
+   "category": "Outdoors & Nature",
+   "place": "London Bridge, 1340 McCulloch Blvd N",
+   "time": "10am Saturdays",
+   "free": false,
+   "price": "$15",
+   "source": "https://www.golakehavasu.com/events/london-bridge-walking-tour/",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "skip": [
+     "2026-12-26",
+     "2027-01-02"
+    ]
+   },
+   "note": "Public tours Saturdays at 10am; call (208) 940-2208 to reserve.",
+   "description": "A local guide leads a walking tour of the London Bridge, covering the history and mystery of the famous span moved from England to Lake Havasu.",
+   "id": "lh-london-bridge-walking-tour-r",
+   "lat": 34.47156,
+   "lng": -114.34763
+  },
+  {
+   "name": "54th Annual Polar Bear Day Plunge",
+   "category": "Outdoors & Nature",
+   "place": "London Bridge Beach area, 1340 McCulloch Blvd N",
+   "time": "12pm–1:30pm (group plunges 12, 12:30, 1)",
+   "free": true,
+   "price": "Spectators free; $5 to plunge",
+   "source": "https://riverscenemagazine.com/events/polar-bear-day-2027/",
+   "date": "2027-01-09",
+   "note": "Register early for the big noon plunge. Homemade soup afterward.",
+   "description": "One of Lake Havasu's longest-running New Year traditions: plunge into the lake and earn the traditional Polar Bear (or Chicken) Patch. Spectators are always free.",
+   "id": "lh-54th-annual-polar-bear-day-plunge-2027-01-09",
+   "lat": 34.47156,
+   "lng": -114.34763
   }
  ]
 }
