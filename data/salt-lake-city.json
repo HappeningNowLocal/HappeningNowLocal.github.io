@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -75,36 +75,6 @@
    "id": "sl-spirit-of-the-season-at-camp-floyd-2026-12",
    "lat": 40.25247,
    "lng": -112.09895
-  },
-  {
-   "name": "Red Butte Garden Holiday Open House & Art Fair",
-   "category": "Holiday",
-   "place": "Red Butte Garden, 300 Wakara Way, Salt Lake City",
-   "time": "Garden 9am–5pm; Art Fair 10am–5pm",
-   "free": true,
-   "source": "https://redbuttegarden.org/events/holiday-open-house-art-fair/",
-   "date": "2026-12-05",
-   "end": "2026-12-06",
-   "note": "Free garden admission for everyone, thanks to ZAP.",
-   "description": "Free garden admission, a glass art show and an art fair in the Orangerie with handmade gifts from 18 local makers.",
-   "id": "sl-red-butte-garden-holiday-open-house-art",
-   "lat": 40.76462,
-   "lng": -111.82404
-  },
-  {
-   "name": "UMFA Holiday Market",
-   "category": "Market",
-   "place": "Utah Museum of Fine Arts, 410 Campus Center Dr",
-   "time": "9am–5pm",
-   "free": true,
-   "source": "https://umfa.utah.edu/event/holiday-market-2026-2/",
-   "date": "2026-12-05",
-   "end": "2026-12-06",
-   "note": "Free to shop; free parking.",
-   "description": "The UMFA's annual market of local handmade jewelry, textiles, candles, ceramics, prints, toffee and more, with live music. Proceeds support the artists and the museum.",
-   "id": "sl-umfa-holiday-market",
-   "lat": 40.76021,
-   "lng": -111.84328
   },
   {
    "name": "Wisdom Keepers Holiday Arts Market",
@@ -297,20 +267,6 @@
    "lng": -112.0157
   },
   {
-   "name": "A Visit with Santa & Mrs. Claus at Daybreak Library",
-   "category": "Holiday",
-   "place": "Daybreak Library, South Jordan",
-   "time": "7pm–8pm",
-   "free": true,
-   "source": "https://events.slcolibrary.org/event/16899098",
-   "date": "2026-12-07",
-   "note": "Free, all ages. Bilingual (English/Spanish) listing.",
-   "description": "Storytime with Mrs. Claus, a visit with Santa and a wintery craft at the library.",
-   "id": "sl-a-visit-with-santa-mrs-claus-at-daybr-2026-12-07",
-   "lat": 40.54478,
-   "lng": -112.0157
-  },
-  {
    "name": "Nutcracker Suite Holiday Celebration",
    "category": "Family",
    "place": "Holladay Library, 2150 E Murray Holladay Rd, Holladay",
@@ -464,9 +420,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-06",
-     "2026-12-07",
-     "2026-12-08",
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
@@ -629,6 +582,25 @@
    "id": "sl-rocky-mountain-gun-show-january-2027-01-23",
    "lat": 40.57802,
    "lng": -111.88793
+  },
+  {
+   "name": "First Day Hike – Antelope Island",
+   "category": "Outdoors & Nature",
+   "place": "White Rock Bay Group Campsite trailhead, Antelope Island State Park",
+   "time": "10am–12pm",
+   "free": false,
+   "price": "Park entrance fee",
+   "source": "https://stateparks.utah.gov/event/first-day-hike-antelope-island/",
+   "date": "2027-01-01",
+   "note": "Regular park entrance fee. Dogs on leash welcome.",
+   "description": "Start 2027 with a ranger-led First Day Hike on the Lakeside Trail: about 2 miles with under 100 feet of elevation change on rocky, uneven ground, suitable for kids. Rangers bring a few binoculars to share.",
+   "know": [
+    "Dress in warm, wind- and waterproof layers.",
+    "Meet at the White Rock Bay Group Campsite trailhead."
+   ],
+   "lat": 41.0279,
+   "lng": -112.25052,
+   "id": "sl-first-day-hike-antelope-island-2027-01-01"
   }
  ],
  "center": [

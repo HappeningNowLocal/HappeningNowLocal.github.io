@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Pickers Playground Vintage Market",
@@ -39,23 +39,6 @@
    "lng": -112.06897
   },
   {
-   "name": "Tempe Festival of the Arts",
-   "category": "Art & Craft",
-   "place": "Mill Avenue, Downtown Tempe",
-   "time": "Fri–Sat 10am–5pm, Sun 10am–4pm",
-   "free": true,
-   "source": "https://tempefestivalofthearts.com/",
-   "date": "2026-12-04",
-   "end": "2026-12-06",
-   "note": "Free admission; dog friendly.",
-   "description": "One of the oldest festivals in the Southwest, with 350+ artists from around the country, local music, a Kids Block and food on historic Mill Avenue. Free admission.",
-   "id": "ph-tempe-festival-of-the-arts-2026-12-04",
-   "lat": 33.44763,
-   "lng": -111.95117,
-   "featured": true,
-   "why": "Big annual festival"
-  },
-  {
    "name": "Glendale Glitters",
    "category": "Holiday",
    "place": "Murphy Park, Historic Downtown Glendale",
@@ -69,22 +52,6 @@
    "id": "ph-glendale-glitters-2026-11-27",
    "lat": 33.4481,
    "lng": -112.12709
-  },
-  {
-   "name": "Crossroads of the West Gun Show",
-   "category": "Shows & Expos",
-   "place": "Arizona State Fairgrounds, 1826 W. McDowell Rd",
-   "time": "Fri 11–5, Sat 9–5, Sun 9–4",
-   "free": false,
-   "source": "https://www.crossroadsgunshows.com/venue/arizona-state-fairgrounds/",
-   "price": "See source",
-   "date": "2026-12-04",
-   "end": "2026-12-06",
-   "note": "Kids 12 and under free with a parent.",
-   "description": "A three-day Crossroads of the West gun show at the Arizona State Fairgrounds. One ticket is valid all three days, and kids 12 and under get in free with a parent or guardian.",
-   "id": "ph-crossroads-of-the-west-gun-show-2026-12-04",
-   "lat": 33.46962,
-   "lng": -112.09668
   },
   {
    "name": "Lost Dutchman Wildlife Guided Hike",
@@ -137,20 +104,6 @@
    "id": "ph-mesa-temple-christmas-lights",
    "lat": 33.41276,
    "lng": -111.81967
-  },
-  {
-   "name": "Moon Valley Hanukkah Festival",
-   "category": "Holiday",
-   "place": "Moon Valley Park, Phoenix",
-   "time": "3:30pm–5:30pm",
-   "free": true,
-   "source": "https://www.jewishmoonvalley.com/events/moon-valley-hanukkah-festival-2026",
-   "date": "2026-12-06",
-   "note": "Free.",
-   "description": "Moon Valley Hanukkah Festival at Moon Valley Park, Phoenix. Free.",
-   "id": "ph-moon-valley-hanukkah-festival",
-   "lat": 33.6278,
-   "lng": -112.08063
   },
   {
    "name": "Downtown Tempe Menorah Lighting",
@@ -226,19 +179,6 @@
    "id": "ph-phoestivus-holiday-market",
    "lat": 33.4525,
    "lng": -112.06897
-  },
-  {
-   "name": "Surprise Chanukah Festival",
-   "category": "Holiday",
-   "place": "Mark Coronado Park, 15960 N Bullard Ave, Surprise",
-   "time": "4pm–6pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/surprise-chanukah-festival-tickets-2004451432192",
-   "date": "2026-12-06",
-   "description": "A community Chanukah festival in Surprise's Mark Coronado Park.",
-   "id": "ph-surprise-chanukah-festival",
-   "lat": 33.63167,
-   "lng": -112.37811
   },
   {
    "name": "S'edav Va'aki Museum Indian Market",
@@ -551,7 +491,6 @@
    "source": "https://dbg.org/events/seasonal-events/",
    "rule": {
     "dates": [
-     "2026-12-06",
      "2026-12-11",
      "2026-12-12",
      "2026-12-13",
@@ -824,6 +763,117 @@
    "id": "ph-desert-sol-festival-at-desert-botanical-r",
    "lat": 33.46206,
    "lng": -111.945
+  },
+  {
+   "name": "37th Annual CCAArizona Chinese New Year Festival",
+   "category": "Festival",
+   "place": "Tempe Beach Park, 80 W Rio Salado Pkwy, Tempe",
+   "time": "Sat 9am–5pm; Sun 10am–5pm",
+   "free": false,
+   "price": "Ticketed (see Eventbrite)",
+   "source": "https://ccaarizona.org/",
+   "date": "2027-02-06",
+   "end": "2027-02-07",
+   "note": "Year of the Sheep. Tickets via Eventbrite.",
+   "description": "The Chinese Cultural Association of Arizona's 37th annual Lunar New Year festival welcomes the Year of the Sheep with traditional performances, food, local vendors, family activities and festive entertainment at Tempe Beach Park.",
+   "know": [
+    "Held since 1989 by a local nonprofit.",
+    "Lunar New Year 2027 falls on Saturday, Feb 6."
+   ],
+   "id": "ph-37th-annual-ccaarizona-chinese-new-year-fe-2027-02-06",
+   "lat": 33.43092,
+   "lng": -111.94181
+  },
+  {
+   "name": "Parada del Sol Parade & Trail's End Festival",
+   "category": "Festival",
+   "place": "Old Town Scottsdale",
+   "time": "Parade 9:30am–12pm; festival 12pm–5pm",
+   "free": true,
+   "source": "https://scottsdaleparade.com/festival",
+   "date": "2027-02-06",
+   "note": "Free to watch; free festival admission.",
+   "description": "Scottsdale's big Western parade through Old Town, followed by the Trail's End block party with two live music stages (country, rockabilly, bluegrass), a Kidz Zone with pony rides, face painting and roping lessons, artisan booths and food courts.",
+   "know": [
+    "Festival runs right after the parade, noon–5pm."
+   ],
+   "id": "ph-parada-del-sol-parade-trail-s-end-festival-2027-02-06",
+   "lat": 33.4924396,
+   "lng": -111.9221397,
+   "featured": true,
+   "why": "Big annual parade"
+  },
+  {
+   "name": "Arizona Renaissance Festival (39th season)",
+   "category": "Festival",
+   "place": "Arizona Renaissance Festival grounds, 12601 E US Highway 60, Gold Canyon",
+   "time": "10am–6pm",
+   "free": false,
+   "price": "Adults $39, kids 5–12 $25 online; 4 & under free",
+   "source": "https://arizona.renfestinfo.com/festival-facts-faqs",
+   "rule": {
+    "dow": [
+     0,
+     6
+    ],
+    "from": "2027-02-06",
+    "until": "2027-04-04"
+   },
+   "note": "Weekends Feb 6–Apr 4, plus Presidents' Day Mon Feb 15. Free parking.",
+   "description": "A 50-acre medieval village east of Apache Junction with 16 stages, tournament jousting, birds of prey shows, arts and crafts and feasting. Opens its 39th season Feb 6, 2027 and runs weekends, rain or shine.",
+   "know": [
+    "Cash only for food, drinks, rides and games; ATMs on site.",
+    "No pets; no outside food (one sealed water bottle allowed)."
+   ],
+   "id": "ph-arizona-renaissance-festival-39th-season-2027-02-06",
+   "lat": 33.3207591,
+   "lng": -111.4323322
+  },
+  {
+   "name": "34th Winter Carefree Fine Art & Wine Festival",
+   "category": "Art & Craft",
+   "place": "101 Easy Street, Carefree",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "$5 admission; wine tasting $30",
+   "source": "https://thunderbirdartists.com/carefree-fine-art-wine-festival-january",
+   "date": "2027-01-15",
+   "end": "2027-01-17",
+   "note": "$5 admission (cash at the gate; online discount).",
+   "description": "The Town of Carefree's signature event since 1994: 120+ juried fine artists from across the country along Easy and Ho Hum Streets, with live music, food, chocolates and wine tasting.",
+   "id": "ph-34th-winter-carefree-fine-art-wine-festiva-2027-01-15",
+   "lat": 33.8246125,
+   "lng": -111.9226128
+  },
+  {
+   "name": "16th Scottsdale Waterfront Fine Art & Wine Festival",
+   "category": "Art & Craft",
+   "place": "Scottsdale Waterfront, 7135 E Camelback Rd, Scottsdale",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "$5 admission; wine tasting $30",
+   "source": "https://thunderbirdartists.com/scottsdale-waterfront-fine-art-wine-festival-january",
+   "date": "2027-01-29",
+   "end": "2027-01-31",
+   "note": "$5 admission (cash at the gate; online discount).",
+   "description": "Thunderbird Artists' juried fine art and wine festival along the Scottsdale Waterfront canal banks, with paintings, bronzes, glass, jewelry and photography plus live music and wine tasting.",
+   "id": "ph-16th-scottsdale-waterfront-fine-art-wine-f-2027-01-29",
+   "lat": 33.501841,
+   "lng": -111.9270793
+  },
+  {
+   "name": "First Day Hike at Lost Dutchman State Park",
+   "category": "Outdoors & Nature",
+   "place": "Lost Dutchman State Park, Apache Junction",
+   "time": "9am–10am",
+   "free": true,
+   "source": "https://azstateparks.com/first-day-hikes",
+   "date": "2027-01-01",
+   "note": "Registration required. Free park entry for participants.",
+   "description": "A one-mile New Year's Day group hike on the Vista Loop and Discovery Loop below the Superstition Mountains, with a ranger talk on the desert's insects. Good for beginners and seasoned hikers.",
+   "id": "ph-first-day-hike-at-lost-dutchman-state-park-2027-01-01",
+   "lat": 33.45621,
+   "lng": -111.48122
   }
  ],
  "center": [

@@ -1,35 +1,7 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
-  {
-   "name": "Nik at Nite – A Jazzy Holiday Concert",
-   "category": "Movies & Music",
-   "place": "Laughlin Library, 2840 S Needles Hwy",
-   "time": "1pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/",
-   "date": "2026-12-07",
-   "description": "Nik sings classic holiday songs in a Sinatra-style sing-along. Free and open to the public; seating is first come, first served.",
-   "id": "lau-nik-at-nite-a-jazzy-holiday-concert-2026-12-07",
-   "lat": 35.14551,
-   "lng": -114.62487
-  },
-  {
-   "name": "Light the Belle",
-   "category": "Holiday",
-   "place": "Bullhead Belle, Community Park, Bullhead City",
-   "time": "4:30pm Laughlin time (5:30pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/7/651006/light-the-belle-holiday-lights-on-the-colorado-river/",
-   "date": "2026-12-07",
-   "description": "Thousands of holiday lights switch on at the Bullhead Belle on the Colorado River at sundown. The lights stay up through the holiday season for photos and evening strolls.",
-   "id": "lau-light-the-belle-2026-12-07",
-   "lat": 35.13934,
-   "lng": -114.571,
-   "featured": true,
-   "why": "Free and family-friendly"
-  },
   {
    "name": "Graham Cracker Cottages",
    "category": "Family",
@@ -71,20 +43,6 @@
    "id": "lau-the-great-christmas-carnival",
    "lat": 35.056548,
    "lng": -114.599075
-  },
-  {
-   "name": "Christmas on the City Hall Deck",
-   "category": "Holiday",
-   "place": "Bullhead City Hall, 2355 Trane Rd",
-   "time": "3:30pm–6pm Laughlin time (4:30pm–7pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/8/651005/christmas-on-the-city-hall-deck-holiday-fun-with-santa/",
-   "date": "2026-12-08",
-   "note": "Free. Santa arrives 5:30pm Arizona time.",
-   "description": "Christmas on the City Hall Deck at Bullhead City Hall, 2355 Trane Rd. Free. Holiday fun with Santa.",
-   "id": "lau-christmas-on-the-city-hall-deck",
-   "lat": 35.101715,
-   "lng": -114.604749
   },
   {
    "name": "New Year, Fresh Start Farmers Market",
@@ -147,7 +105,9 @@
    ],
    "id": "lg-snore-rage-at-the-river-2026-12",
    "lat": 35.15375,
-   "lng": -114.60252
+   "lng": -114.60252,
+   "featured": true,
+   "why": "Season-ending desert off-road race"
   },
   {
    "name": "Oatman Christmas Bush Decorating",
@@ -250,6 +210,49 @@
    "id": "lau-river-cruizers-monthly-cruize-in-r",
    "lat": 35.05415,
    "lng": -114.59116
+  },
+  {
+   "name": "Santa's Coming to Bullhead City (Sleigh Visits)",
+   "category": "Holiday",
+   "place": "Various Bullhead City stops; first stop Boys & Girls Club, 2250 Highland Rd, Bullhead City",
+   "time": "5:30pm & ~6:30pm stops (Arizona time)",
+   "free": true,
+   "source": "https://www.bullheadcity.com/2026/12/10/682354/santas-coming-to-bullhead-city/",
+   "rule": {
+    "dates": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16"
+    ]
+   },
+   "note": "Free. Times are Arizona time (1 hour ahead of Laughlin in winter).",
+   "description": "Santa and his helpers arrive by sleigh with a police escort at two neighborhood stops each night. Kids share Christmas wishes, get a blue Santa hat and a candy cane, and take a photo with Santa. Sponsored by FOP Lodge #50 and BHC Shop with a Cop.",
+   "know": [
+    "Dec 10: Boys & Girls Club (5:30), Bella Vita Apts (6:35).",
+    "Dec 11: Bullhead Belle (5:30), 600 Highway 95 (6:30).",
+    "Dec 14: Chaparral Golf Course (5:30), Bug Emergency (6:15).",
+    "Dec 15: Joshua Springs Senior Living (5:30), PetSmart Mohave Crossroads (6:30).",
+    "Dec 16: Corwin Rd & Lariat Dr (5:30), Scooter's Family Fun Center (6:15)."
+   ],
+   "id": "lau-santa-s-coming-to-bullhead-city-sleigh-vis-2026-12-10",
+   "lat": 35.1042106,
+   "lng": -114.6083433
+  },
+  {
+   "name": "Pancakes with Santa at Chaparral",
+   "category": "Holiday",
+   "place": "Chaparral Golf Course & Restaurant, 1260 Mohave Dr, Bullhead City",
+   "time": "9am–11am (Arizona time)",
+   "free": true,
+   "source": "https://www.bullheadcity.com/2026/12/11/672756/pancakes-with-santa-at-chaparral/",
+   "date": "2026-12-11",
+   "note": "Free pancakes. Arizona time.",
+   "description": "Free pancakes with plenty of toppings and a visit with Santa for the whole family at Chaparral Golf Course & Restaurant in Bullhead City.",
+   "id": "lau-pancakes-with-santa-at-chaparral-2026-12-11",
+   "lat": 35.0825922,
+   "lng": -114.6052377
   }
  ],
  "center": [

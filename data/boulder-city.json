@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Christmas Bird Count at Lake Mead",
@@ -148,20 +148,6 @@
    "lng": -114.835435
   },
   {
-   "name": "Taste of Christmas at St. Andrew's",
-   "category": "Holiday",
-   "place": "St. Andrew Catholic Church Community Center, 1399 San Felipe Dr",
-   "time": "10:30am",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=BCCC",
-   "date": "2026-12-06",
-   "note": "After the 9:30am Mass; open to the entire community.",
-   "description": "A holiday food gathering in St. Andrew's community center that the parish opens to all of Boulder City.",
-   "id": "bc-taste-of-christmas-st-andrews-2026-12-06",
-   "lat": 35.96752,
-   "lng": -114.82646
-  },
-  {
    "name": "Caroling Karaoke: A Night at the North Pole",
    "category": "Holiday",
    "place": "Christian Center, 571 Adams Blvd",
@@ -189,20 +175,6 @@
    "id": "bc-reaper-madness-mtb-races-2027-01",
    "lat": 35.97881,
    "lng": -114.86096
-  },
-  {
-   "name": "Holiday Origami at the Library",
-   "category": "Art & Craft",
-   "place": "Boulder City Library, 701 Adams Blvd",
-   "time": "11am–12:30pm",
-   "free": true,
-   "source": "https://bclibrary.libnet.info/event/17284693",
-   "date": "2026-12-06",
-   "note": "Free; no registration. Ages 8+.",
-   "description": "Cut and fold festive trees and ornaments with kirigami and modular origami. No supplies needed; beginners welcome.",
-   "id": "bc-holiday-origami-at-the-library-2026-12-06",
-   "lat": 35.96851,
-   "lng": -114.82946
   },
   {
    "name": "Duffy Hudson Presents Christmas Magic",

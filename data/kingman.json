@@ -1,6 +1,6 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Downtown Cookie Crawl",
@@ -134,21 +134,6 @@
    "id": "ki-kingman-concert-band-an-american-chri-2026-12-13",
    "lat": 35.22359,
    "lng": -114.02805
-  },
-  {
-   "name": "Photos with Santa at Mr. D'z Gift Shop",
-   "category": "Holiday",
-   "place": "Mr. D'z Gift Shop, 119 E Andy Devine Ave",
-   "time": "12pm–3pm",
-   "free": false,
-   "price": "$5 donation per photo",
-   "source": "https://chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=KING",
-   "date": "2026-12-06",
-   "note": "Santa in a 1958 Corvette. Benefits CASA for Kids.",
-   "description": "Holiday photos with Santa in a classic 1958 Corvette at the Route 66 diner's gift shop. Each $5 photo donation benefits CASA for Kids Mohave County.",
-   "id": "ki-photos-with-santa-at-mr-dz-gift-shop-2026-12-06",
-   "lat": 35.18917,
-   "lng": -114.0574
   },
   {
    "name": "Gingerbread Houses at Kingman Library",

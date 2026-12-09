@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "center": [
   34.4839,
   -114.3225
@@ -475,6 +475,34 @@
    "id": "lh-54th-annual-polar-bear-day-plunge-2027-01-09",
    "lat": 34.47156,
    "lng": -114.34763
+  },
+  {
+   "name": "First Day Hike – Lake Havasu State Park",
+   "category": "Outdoors & Nature",
+   "place": "Lake Havasu State Park (Sunset Trail, Lot 2)",
+   "time": "9am (Arizona time)",
+   "free": true,
+   "source": "https://azstateparks.com/first-day-hikes",
+   "date": "2027-01-01",
+   "note": "Free park entry for First Day Hike participants (check in at the entrance).",
+   "description": "A guided New Year's Day walk on the Sunset Trail, about a mile one-way to the Cactus Garden, learning about local wildlife, native plants and the area's history. Return on foot or by park shuttle.",
+   "id": "lh-first-day-hike-lake-havasu-state-park-2027-01-01",
+   "lat": 34.4825958,
+   "lng": -114.3527765
+  },
+  {
+   "name": "First Day Hike – Cattail Cove State Park",
+   "category": "Outdoors & Nature",
+   "place": "Cattail Cove State Park (launch ramp/trailhead area)",
+   "time": "9am (Arizona time)",
+   "free": true,
+   "source": "https://azstateparks.com/first-day-hikes",
+   "date": "2027-01-01",
+   "note": "Free park entry for First Day Hike participants.",
+   "description": "An easy 2-mile round trip on the Whyte's Retreat Trail along the shoreline, with views of the lower Colorado River and a chance to spot bighorn sheep.",
+   "id": "lh-first-day-hike-cattail-cove-state-park-2027-01-01",
+   "lat": 34.36115,
+   "lng": -114.16832
   }
  ]
 }

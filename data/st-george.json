@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -51,7 +51,6 @@
    "source": "https://www.sgcityutah.gov/activity/special_events/special_events/north_pole_express.php",
    "rule": {
     "dates": [
-     "2026-12-07",
      "2026-12-11",
      "2026-12-12",
      "2026-12-14",
@@ -108,34 +107,6 @@
    "id": "st-tuacahn-saturday-market",
    "lat": 37.19034,
    "lng": -113.65873
-  },
-  {
-   "name": "Samichlaus Abend",
-   "category": "Holiday",
-   "place": "Grass across from Santa Clara Town Hall, 2603 Santa Clara Dr",
-   "time": "7pm",
-   "free": true,
-   "source": "https://www.santaclarautah.gov/samichlaus-abend/",
-   "date": "2026-12-06",
-   "note": "Free.",
-   "description": "Santa Clara's Swiss Santa Night: the community welcomes Samichlaus (Swiss Santa) with complimentary hot chocolate and donuts, the town tree lighting and the annual collectible Christmas ornament for sale.",
-   "id": "st-samichlaus-abend",
-   "lat": 37.133,
-   "lng": -113.654
-  },
-  {
-   "name": "Pearl Harbor & USS Utah Remembrance",
-   "category": "Family",
-   "place": "Heritage Hall, Washington",
-   "time": "6pm",
-   "free": true,
-   "source": "https://washingtonutah.gov/community/celebrations",
-   "date": "2026-12-07",
-   "note": "Free.",
-   "description": "Pearl Harbor & USS Utah Remembrance at Heritage Hall, Washington. Free.",
-   "id": "st-pearl-harbor-uss-utah-remembrance",
-   "lat": 37.13216,
-   "lng": -113.5098
   },
   {
    "name": "Washington City New Year's Eve Fireworks",
@@ -317,7 +288,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-12-08",
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
@@ -365,8 +335,6 @@
    "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
    "rule": {
     "dates": [
-     "2026-12-07",
-     "2026-12-08",
      "2026-12-09"
     ]
    },
@@ -701,19 +669,6 @@
    "lng": -113.58507
   },
   {
-   "name": "Judaism 101: Hanukkah",
-   "category": "Holiday",
-   "place": "St. George Branch Library, 88 W 100 S (Joy Atkin Conference Room A)",
-   "time": "5pm–7:45pm",
-   "free": true,
-   "source": "https://washco.libcal.com/event/18048192",
-   "date": "2026-12-08",
-   "description": "An adult community program at the St. George library introducing Hanukkah and its traditions.",
-   "id": "st-judaism-101-hanukkah",
-   "lat": 37.10685,
-   "lng": -113.58507
-  },
-  {
    "name": "St. George Astronomy Group Meetup",
    "category": "Outdoors & Nature",
    "place": "Washington Branch Library, 220 N 300 E, Washington",
@@ -783,6 +738,20 @@
    "id": "st-utah-travel-expo-st-george-show-2027-01-20",
    "lat": 37.07836,
    "lng": -113.58234
+  },
+  {
+   "name": "St. George Opera Valentine's Concert",
+   "category": "Movies & Music",
+   "place": "St. George Tabernacle, 18 S Main St",
+   "time": "7pm",
+   "free": true,
+   "source": "https://www.ksl.com/events/details/616993",
+   "date": "2027-02-06",
+   "note": "Free to the public.",
+   "description": "St. George Opera sings madrigals, quartets and opera arias on themes of love and rebirth in the historic Tabernacle, with a mix of accompaniment styles and ensemble arrangements.",
+   "id": "st-st-george-opera-valentine-s-concert-2027-02-06",
+   "lat": 37.10782,
+   "lng": -113.58341
   }
  ],
  "center": [

@@ -518,3 +518,30 @@ Notes from 2026-12-02 (scheduled refresh): No dead sources removed. The lasvegas
 | Laughlin | https://www.visitlaughlin.com/ | Mostly shows; occasional community events |
 
 Notes from 2026-12-06 (scheduled refresh): No dead sources removed. Eventbrite city search pages are mostly spam. The Utah State Parks events API returns 50 per page; page through. That API's coordinates for Sand Hollow events are wrong (they point near Ivins); use 37.10561, -113.39361. Fielding Garr Ranch bird walks have no December dates listed; they resume Jan 6. Removed Desert Artisan Exchange (Laughlin): its Eventbrite listing now 404s. Removed Jan 16 Story Time Trains (Boulder City): it is no longer on the museum calendar. hurricanerecreation.com/christmas-tree-festival now 404s, and the city site times out; use the Greater Zion page instead. Low-confidence leads, to be used only with organizer confirmation: eventbeast.net and templeviewcommons blog.
+
+## Added 2026-12-09 (Dec 9 scheduled refresh)
+
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://themakershivemarket.com/upcoming-markets | Makers Hive markets (The Village at Lake Las Vegas) |
+| Las Vegas | https://lasvegascardshow.com/ | Las Vegas Card Show (collectibles, convention) |
+| Las Vegas | https://lvchinatownplaza.com/events | Chinatown Plaza Lunar New Year events |
+| Las Vegas | https://cnyinthedesert.com/ | Chinese New Year in the Desert |
+| Las Vegas | https://neonmuseum.org/whats-on/ | Neon Museum family days and programs |
+| Las Vegas | https://foreverandcompany.ticketspice.com/ | Las Vegas Wedding Show tickets (convention) |
+| Las Vegas | https://parks.nv.gov/events | Nevada State Parks First Day Hikes and ranger events; curl hangs, use a browser fetch |
+| Phoenix | https://ccaarizona.org/ | CCAArizona Chinese New Year Festival (Tempe) |
+| Phoenix | https://scottsdaleparade.com/ | Parada del Sol parade and Trail's End Festival |
+| Phoenix | https://arizona.renfestinfo.com/ | Arizona Renaissance Festival (Feb–Apr weekends) |
+| Phoenix | https://thunderbirdartists.com/ | Carefree and Scottsdale fine art & wine festivals |
+| Phoenix / Lake Havasu City | https://azstateparks.com/first-day-hikes | Arizona State Parks First Day Hikes |
+| Los Angeles | https://www.huntington.org/winter | The Huntington Lunar New Year and winter events |
+| Los Angeles | https://leimertvillage.lovable.app/ | First Saturdays at Leimert Park Village |
+| Los Angeles | https://rgcshows.com/rose-bowl/ | Rose Bowl Flea Market (2nd Sundays) official page |
+| Los Angeles | https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/ | Floatfest (post-parade float viewing) |
+| San Diego | https://improvement.sandiegohomegardenshows.com/ | SD Home Improvement Expo, Del Mar (convention) |
+| Laughlin | https://www.bullheadcity.com/ | Chamber event pages (Santa visits, community events) |
+| St. George | https://www.ksl.com/events/ | KSL TV events calendar (St. George Opera and others) |
+| Las Vegas | https://www.park-finder.com/ | Aggregator; confirm with organizer |
+
+Notes from 2026-12-09 (scheduled refresh): No dead sources removed. The carsandcoffeeevents Celebrity Cars & Coffee URL is dead; switched to the carshowcollective.com page. Utah State Parks event slugs change between refreshes (the Sand Hollow cleanup moved from -10 to -14), so re-check the source URLs. The Story Time Trains museum URL now 404s; not re-added. The Cedar City Arts Council Winter Arts Social "Jan 12, 2027" listing copies the 2026 post and is not confirmed. San Diego Tết Festival: sdtet.com says Feb 12–14, sandiego.org says Feb 5–7; not added. lake.com lists Havasu Winterfest as Jan 30–31, which is wrong (official: Feb 6–7). parks.ca.gov First Day Hikes pages are JS-only. bouldercitysbest.com mirrors the chamber feed; confirm with organizer.

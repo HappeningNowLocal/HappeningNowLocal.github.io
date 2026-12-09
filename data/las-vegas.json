@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -242,27 +242,6 @@
    "lng": -115.15018
   },
   {
-   "name": "LDI Show 2026",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
-   "time": "Show hours vary",
-   "free": false,
-   "source": "https://www.ldishow.com/",
-   "date": "2026-12-02",
-   "note": "INDUSTRY ONLY · live-event lighting & production tech.",
-   "description": "LDI is the trade show for live-event technology: lighting, video, audio and staging for concerts, theater and events. It includes training and an expo floor for design and production pros.",
-   "know": [
-    "Trade only, registration required."
-   ],
-   "id": "la-ldi-2026",
-   "end": "2026-12-08",
-   "price": "Industry only · registration required",
-   "convention": true,
-   "industry": true,
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
    "name": "World of Concrete 2027",
    "category": "Shows & Expos",
    "place": "Las Vegas Convention Center, 3150 Paradise Rd",
@@ -405,20 +384,6 @@
    "lng": -115.20604
   },
   {
-   "name": "Light the Menorah – Downtown Summerlin",
-   "category": "Holiday",
-   "place": "Downtown Summerlin",
-   "time": "4pm–6pm",
-   "free": true,
-   "source": "https://www.jewishnevada.org/communitycalendar/light-the-menorah-1789501745",
-   "date": "2026-12-06",
-   "note": "Free.",
-   "description": "Light the Menorah – Downtown Summerlin at Downtown Summerlin. Free.",
-   "id": "la-light-the-menorah-downtown-summerlin",
-   "lat": 36.1513,
-   "lng": -115.33389
-  },
-  {
    "name": "Jingle & Mingle Market",
    "category": "Market",
    "place": "Fantastic Indoor Swap Meet lot, 1717 S Decatur Blvd",
@@ -534,7 +499,6 @@
    "source": "https://summerlin.com/event/the-nutcracker-at-rock-rink/",
    "rule": {
     "dates": [
-     "2026-12-06",
      "2026-12-20"
     ]
    },
@@ -710,7 +674,7 @@
    "place": "Sansone Park Place, 9500 S Eastern Ave",
    "time": "7am–10am",
    "free": true,
-   "source": "https://carsandcoffeeevents.com/events/celebrity-cars-coffee-2026-12-12",
+   "source": "https://carshowcollective.com/shows/celebrity-cars-and-coffee-las-vegas-2027-01-23",
    "rule": {
     "dow": [
      6
@@ -721,27 +685,6 @@
    "id": "la-celebrity-cars-coffee",
    "lat": 36.01629,
    "lng": -115.11721
-  },
-  {
-   "name": "Pokémon Las Vegas Regional Championships",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd (North Hall N3 & N4)",
-   "time": "Fri from 12pm; Sat–Sun all day",
-   "free": false,
-   "price": "$20 spectator pass",
-   "source": "https://championships.pokemon.com/en-us/events/regionals/2027/las-vegas",
-   "date": "2026-12-04",
-   "end": "2026-12-06",
-   "convention": true,
-   "note": "Spectators welcome with a $20 three-day pass from RK9.",
-   "description": "Competitive Pokémon TCG, video game and Pokémon GO tournaments in the 2027 Championship Series. Spectator passes let fans watch and play side events.",
-   "know": [
-    "Spectator passes are non-refundable and non-transferable.",
-    "Bags larger than 9×14×22 in. are not allowed."
-   ],
-   "id": "la-pokemon-las-vegas-regional-championships",
-   "lat": 36.13102,
-   "lng": -115.15018
   },
   {
    "name": "Irrigation Show & Education Week (industry only)",
@@ -883,9 +826,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-06",
-     "2026-12-07",
-     "2026-12-08",
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
@@ -1085,20 +1025,6 @@
    "id": "la-first-friday-half-off-book-sale",
    "lat": 36.14505,
    "lng": -115.30547
-  },
-  {
-   "name": "Craft Festival at Tivoli",
-   "category": "Art & Craft",
-   "place": "Tivoli Village, 400 S Rampart Blvd",
-   "time": "10am–4pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/craft-festival-at-tivoli-tickets-1979488759165",
-   "date": "2026-12-06",
-   "note": "Free admission.",
-   "description": "LV Craft Shows presents a craft festival at Tivoli Village featuring local and growing small businesses.",
-   "id": "la-craft-festival-at-tivoli",
-   "lat": 36.16657,
-   "lng": -115.28628
   },
   {
    "name": "Perk Up! Holiday Coffee Break Concert",
@@ -1685,33 +1611,6 @@
    "lng": -115.20531
   },
   {
-   "name": "Jingle Bell Run Las Vegas",
-   "category": "Outdoors & Nature",
-   "place": "Kellogg Zaher Sports Complex, 7901 W. Washington Ave",
-   "time": "See source",
-   "free": false,
-   "price": "See source",
-   "source": "https://events.arthritis.org/jbrlasvegas",
-   "date": "2026-12-06",
-   "description": "The Arthritis Foundation's festive holiday fun run and walk, raising money for arthritis research and support.",
-   "id": "la-jingle-bell-run-las-vegas",
-   "lat": 36.1799,
-   "lng": -115.26917
-  },
-  {
-   "name": "The Christmas Experience at Liberty Baptist",
-   "category": "Holiday",
-   "place": "Liberty Baptist Church, 6501 W. Lake Mead Blvd",
-   "time": "4:30pm–8pm",
-   "free": true,
-   "source": "https://familyfun.vegas/event/the-christmas-experience/",
-   "date": "2026-12-06",
-   "description": "A free family Christmas celebration hosted by Liberty Baptist Church with the Las Vegas Metropolitan Police Department, with holiday activities for all ages.",
-   "id": "la-the-christmas-experience-at-liberty-bapt",
-   "lat": 36.19582,
-   "lng": -115.23598
-  },
-  {
    "name": "Winter Kids Night Out at Bob Price Recreation Center",
    "category": "Family",
    "place": "Bob Price Recreation Center, 2050 Bonnie Ln",
@@ -1765,19 +1664,6 @@
    "id": "la-ready-set-glow-kids-night-out",
    "lat": 36.05532,
    "lng": -115.16336
-  },
-  {
-   "name": "A Holly Jolly Caroling Performance (Clark County Library)",
-   "category": "Holiday",
-   "place": "Clark County Library, 1401 E. Flamingo Rd",
-   "time": "1pm–2pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16271528",
-   "date": "2026-12-08",
-   "description": "Free festive Christmas carols by Vegas Voices, a local a cappella group.",
-   "id": "la-a-holly-jolly-caroling-performance-clark",
-   "lat": 36.11474,
-   "lng": -115.13434
   },
   {
    "name": "A Holly Jolly Caroling Performance (East Las Vegas Library)",
@@ -2358,6 +2244,148 @@
    "id": "la-2027-las-vegas-marathon-2027-01-10",
    "lat": 36.1477,
    "lng": -115.1561
+  },
+  {
+   "name": "Bunkerville's 150th Celebration",
+   "category": "Festival",
+   "place": "Bunkerville Library & Community Center, 150 W Virgin St, Bunkerville",
+   "time": "10:40am–3pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/17555671",
+   "date": "2027-01-09",
+   "note": "Free. Northeast Clark County, near Mesquite.",
+   "description": "Bunkerville marks its 150th year with a day of history and memories: opening ceremony with Southern Nevada Symphony musicians, history displays, pioneer craft demos (flax to linen, printing press, adobe bricks, cattle branding), a kids game corner, face painting, milk-a-cow and a quilt raffle.",
+   "know": [
+    "Lunch is provided (per the library listing).",
+    "About 80 miles northeast of Las Vegas."
+   ],
+   "id": "la-bunkerville-s-150th-celebration-2027-01-09",
+   "lat": 36.7727964,
+   "lng": -114.1282337
+  },
+  {
+   "name": "2027 Authors & Artists Fair",
+   "category": "Art & Craft",
+   "place": "Clark County Library, 1401 E Flamingo Rd",
+   "time": "12:30pm–2:30pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/17513790",
+   "date": "2027-01-23",
+   "note": "Free.",
+   "description": "The library district's biggest Authors & Artists Fair yet, with local authors and books, artists and artwork, workshops, panels, live music and a Chalk Art Corner.",
+   "id": "la-2027-authors-artists-fair-2027-01-23",
+   "lat": 36.11474,
+   "lng": -115.13434
+  },
+  {
+   "name": "Las Vegas Card Show (January)",
+   "category": "Shows & Expos",
+   "place": "Ahern Luxury Boutique Hotel",
+   "time": "11am–5pm",
+   "free": false,
+   "price": "$10 online / $15 door; kids 12 & under free",
+   "source": "https://lasvegascardshow.com/tickets",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "convention": true,
+   "note": "OPEN TO THE PUBLIC · $10 online, $15 at the door.",
+   "description": "A sports and trading card and collectibles show with about 200 vendor tables from dealers around the country. Veteran-owned and operated, with free parking.",
+   "know": [
+    "Kids 12 and under free with a paid adult.",
+    "VIP ($35) gets in at 10am and includes Trade Night."
+   ],
+   "id": "la-las-vegas-card-show-january-2027-01-16",
+   "lat": 36.1444422,
+   "lng": -115.1607855
+  },
+  {
+   "name": "STEAM Family Fest: Entertainment & Sports",
+   "category": "Family",
+   "place": "The Neon Museum",
+   "time": "9:30am–12:30pm",
+   "free": false,
+   "price": "Ticketed; free for library card holders (up to 4 tickets)",
+   "source": "https://neonmuseum.org/whats-on/fy27-steam-family-fest/",
+   "date": "2027-02-06",
+   "note": "Free with a Clark County, North Las Vegas or Henderson library card (up to four tickets).",
+   "description": "A family morning at the Neon Museum exploring the technology, physics and engineering behind Las Vegas shows and sports, with Neon Boneyard scavenger hunts, interactive demos, crafts and hands-on activities.",
+   "know": [
+    "New this year: reserve complimentary library-card tickets ahead to skip the line."
+   ],
+   "id": "la-steam-family-fest-entertainment-sports-2027-02-06",
+   "lat": 36.1765127,
+   "lng": -115.1352767
+  },
+  {
+   "name": "Valentine's Celebration Craft & Gift Show",
+   "category": "Art & Craft",
+   "place": "Silverton Veil Pavilion, 3333 Blue Diamond Rd",
+   "time": "10am–5pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/valentines-celebration-craft-gift-show-tickets-2004522840777",
+   "date": "2027-02-07",
+   "note": "Free admission and parking.",
+   "description": "LV Craft Shows' annual Valentine's craft and gift show, indoors and outdoors at the Silverton Veil Pavilion, with local artists and vendors and hourly drawings benefiting Sir's Rescue Rangers animal rescue.",
+   "id": "la-valentine-s-celebration-craft-gift-show-2027-02-07",
+   "lat": 36.04172,
+   "lng": -115.18423
+  },
+  {
+   "name": "Las Vegas Wedding Show (January)",
+   "category": "Shows & Expos",
+   "place": "The Expo at World Market Center",
+   "time": "1pm–4pm (VIP from 12pm)",
+   "free": false,
+   "price": "$15 GA; VIP $40",
+   "source": "https://foreverandcompany.ticketspice.com/las-vegas-wedding-show-january-9th-2027",
+   "date": "2027-01-09",
+   "convention": true,
+   "note": "OPEN TO THE PUBLIC · $15 general admission.",
+   "description": "A one-day public wedding expo by Forever & Co with hand-picked Las Vegas wedding pros to meet face to face, from venues and photographers to planners and florists.",
+   "know": [
+    "VIP includes early access at noon, a drink ticket and two free wedding bands."
+   ],
+   "id": "la-las-vegas-wedding-show-january-2027-01-09",
+   "lat": 36.16962,
+   "lng": -115.1558
+  },
+  {
+   "name": "First Day Hike – Spring Mountain Ranch",
+   "category": "Outdoors & Nature",
+   "place": "Spring Mountain Ranch State Park",
+   "time": "9am",
+   "free": false,
+   "price": "Park fee $10/vehicle ($15 non-NV)",
+   "source": "https://parks.nv.gov/events/first-day-hikes-2027-spring-mountain-ranch",
+   "date": "2027-01-01",
+   "note": "Registration required; no extra cost beyond the park fee.",
+   "description": "Start 2027 with a relaxing 1-mile, staff-led loop around Lake Harriet at Spring Mountain Ranch, learning the ranch's history along the way.",
+   "know": [
+    "No pets; minors must be with an adult.",
+    "Meeting spot is sent to registered participants."
+   ],
+   "id": "la-first-day-hike-spring-mountain-ranch-2027-01-01",
+   "lat": 36.06959,
+   "lng": -115.45759
+  },
+  {
+   "name": "First Day Hike – Valley of Fire Advanced Off-Trail",
+   "category": "Outdoors & Nature",
+   "place": "Valley of Fire State Park",
+   "time": "9am",
+   "free": false,
+   "price": "Park fee $10/vehicle ($15 non-NV)",
+   "source": "https://parks.nv.gov/events/first-day-hikes-2027-valley-of-fire-advanced-off-trail-hike",
+   "date": "2027-01-01",
+   "note": "ADVANCED hike; registration required (see event page).",
+   "description": "A 3.5-mile advanced, off-trail New Year's Day hike with park staff to unique Valley of Fire features most visitors never see, over sandy and rocky terrain with large elevation gain.",
+   "know": [
+    "No pets; minors must be with an adult.",
+    "May be canceled for weather or staffing."
+   ],
+   "id": "la-first-day-hike-valley-of-fire-advanced-off-2027-01-01",
+   "lat": 36.49885,
+   "lng": -114.53412
   }
  ],
  "center": [

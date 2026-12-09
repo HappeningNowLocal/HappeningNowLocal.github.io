@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -212,7 +212,7 @@
    "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
    "time": "4pm",
    "free": true,
-   "source": "https://stateparks.utah.gov/event/community-action-trash-cleanup-10/",
+   "source": "https://stateparks.utah.gov/event/community-action-trash-cleanup-14/",
    "date": "2026-12-29",
    "note": "Free volunteer cleanup.",
    "description": "Help rangers clean up trash around Sand Hollow State Park.",
@@ -351,6 +351,36 @@
    "lat": 37.10561,
    "lng": -113.39361,
    "id": "hu-eko-winter-games-at-sand-hollow-2027-01-24"
+  },
+  {
+   "name": "Winged Wonders Birding at Sand Hollow (January)",
+   "category": "Outdoors & Nature",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
+   "time": "8am–9am",
+   "free": false,
+   "price": "Free program; park entry required",
+   "source": "https://stateparks.utah.gov/event/winged-wonders-20/",
+   "date": "2027-01-06",
+   "note": "Free program; park entry fee required.",
+   "description": "Join a park ranger for a stroll along Sand Hollow's west dam to spot some of the 250+ bird species that visit the reservoir, and chat with local bird enthusiasts. Binoculars provided.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-winged-wonders-birding-at-sand-hollow-janu-2027-01-06"
+  },
+  {
+   "name": "Adventure the Arts at Sand Hollow",
+   "category": "Art & Craft",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
+   "time": "10am–11am",
+   "free": false,
+   "price": "Free program; park entry required",
+   "source": "https://stateparks.utah.gov/event/adventure-the-arts-4/",
+   "date": "2027-01-09",
+   "note": "Free program; park entry fee required.",
+   "description": "A park ranger and a local guest artist lead an hour of creative free time, exploring a new art form each month. All materials are provided.",
+   "lat": 37.10561,
+   "lng": -113.39361,
+   "id": "hu-adventure-the-arts-at-sand-hollow-2027-01-09"
   }
  ],
  "center": [

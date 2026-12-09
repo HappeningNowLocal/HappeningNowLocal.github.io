@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -54,33 +54,6 @@
    "id": "lac-sparkle-dtla-light-show-2026-11-14",
    "lat": 34.04818,
    "lng": -118.25883
-  },
-  {
-   "name": "San Pedro Spirit of the Holidays Parade",
-   "category": "Holiday",
-   "place": "13th St & Pacific Ave, San Pedro",
-   "time": "1pm–3pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-06",
-   "description": "The 46th annual hometown parade with little leagues, scouts, high school bands and equestrian units.",
-   "id": "lac-san-pedro-spirit-of-the-holidays-parade-20",
-   "lat": 33.72118,
-   "lng": -118.28798
-  },
-  {
-   "name": "Chanukah Celebration at the Original Farmers Market",
-   "category": "Holiday",
-   "place": "Original Farmers Market, 6333 W 3rd St",
-   "time": "2:30pm–5:30pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-06",
-   "note": "Menorah lighting 5pm.",
-   "description": "Music, kids' crafts and a menorah lighting for the third night of Hanukkah at the Original Farmers Market.",
-   "id": "lac-chanukah-celebration-at-the-original-farme",
-   "lat": 34.07218,
-   "lng": -118.35954
   },
   {
    "name": "Marina del Rey Holiday Boat Parade",
@@ -156,20 +129,6 @@
    "lng": -118.20579
   },
   {
-   "name": "Old World Holiday Market at the Villa",
-   "category": "Market",
-   "place": "Villa Blanca, 10623 Riverside Dr, North Hollywood",
-   "time": "11am–6pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/an-old-world-holiday-market-at-the-villa-tickets-2002404652218",
-   "date": "2026-12-06",
-   "note": "Free entry; some paid tiers.",
-   "description": "A holiday market at a 1929 historic villa in Toluca Lake with 50 vendors, Santa and festive drinks.",
-   "id": "lac-old-world-holiday-market-at-the-villa",
-   "lat": 34.15229,
-   "lng": -118.36238
-  },
-  {
    "name": "Unique Markets Holiday Market",
    "category": "Market",
    "place": "Cooper Design Space, 860 S Los Angeles St",
@@ -189,15 +148,23 @@
    "name": "Rose Bowl Flea Market",
    "category": "Market",
    "place": "Rose Bowl Stadium, 1001 Rose Bowl Dr, Pasadena",
-   "time": "From 5am",
+   "time": "9am–3pm (VIP from 5am)",
    "free": false,
-   "price": "From $16.88",
-   "source": "https://www.eventbrite.com/e/rose-bowl-flea-market-sunday-december-13-2026-tickets-1977732048797",
-   "date": "2026-12-13",
-   "description": "The famous Rose Bowl Flea Market with over 2,500 vendors, held the second Sunday of every month.",
+   "price": "$15 + fees online; VIP $22; kids under 12 free",
+   "source": "https://www.rgcshows.com/rose-bowl/",
+   "description": "The famous Rose Bowl Flea Market with 2,500+ vendors of antiques, vintage clothing, mid-century furniture, records, art and collectibles, held the second Sunday of every month for over 50 years.",
    "id": "lac-rose-bowl-flea-market",
    "lat": 34.16135,
-   "lng": -118.16767
+   "lng": -118.16767,
+   "rule": {
+    "dow": [
+     0
+    ],
+    "nth": [
+     2
+    ]
+   },
+   "note": "Second Sunday of every month, rain or shine. Free parking."
   },
   {
    "name": "Celebración de las Artes",
@@ -416,20 +383,6 @@
    "why": "Free and family-friendly"
   },
   {
-   "name": "Venice Canals Holiday Toy Drive with Santa",
-   "category": "Holiday",
-   "place": "Linnie Canal Park, Venice",
-   "time": "2pm–5pm",
-   "free": true,
-   "source": "https://venicecanals.org/events/",
-   "date": "2026-12-06",
-   "note": "Bring a new, unwrapped toy.",
-   "description": "A community toy drive for the LAFD's Spark of Love campaign, with Santa visiting from 4 to 5pm.",
-   "id": "lac-venice-canals-holiday-toy-drive-with-san",
-   "lat": 33.98483,
-   "lng": -118.46662
-  },
-  {
    "id": "lac-vegan-street-fair-westwood",
    "name": "Vegan Street Fair (Westwood)",
    "category": "Food",
@@ -604,6 +557,64 @@
    "id": "lac-family-community-day-at-the-skirball-2027-01-24",
    "lat": 34.12494,
    "lng": -118.47926
+  },
+  {
+   "name": "Floatfest: A Rose Parade Showcase",
+   "category": "Holiday",
+   "place": "E Sierra Madre Blvd & E Washington Blvd, Pasadena",
+   "time": "Jan 1 1:30pm–5pm; Jan 2 9am–5pm; Jan 3 9am–4pm",
+   "free": false,
+   "price": "$26.50; kids 5 & under free",
+   "source": "https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/",
+   "date": "2027-01-01",
+   "end": "2027-01-03",
+   "note": "Tickets online only; nothing sold at the gate. Free Park-N-Ride shuttles.",
+   "description": "Walk right up to the Rose Parade floats after they finish the route. The 2-mile showcase in east Pasadena draws about 70,000 visitors, with a Food Fare of LA food trucks on Sierra Madre Blvd.",
+   "know": [
+    "Jan 2, 7–9am is reserved for seniors and disabled visitors.",
+    "Clear bags only; no pets, bikes, skateboards or wagons.",
+    "Expect to walk about 2.5 miles."
+   ],
+   "id": "lac-floatfest-a-rose-parade-showcase-2027-01-01",
+   "lat": 34.1620039,
+   "lng": -118.0942936,
+   "featured": true,
+   "why": "Rose Parade floats up close"
+  },
+  {
+   "name": "Lunar New Year Festival at The Huntington",
+   "category": "Festival",
+   "place": "The Huntington, 1151 Oxford Rd, San Marino",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "Admission; reservations required",
+   "source": "https://www.huntington.org/winter",
+   "date": "2027-02-06",
+   "end": "2027-02-07",
+   "note": "Reservations required; tickets available Jan 7, 2027.",
+   "description": "The Huntington's annual Lunar New Year celebration welcomes the Year of the Goat with lion dancers, mask-changing performances, martial arts demonstrations, contemporary dance, floral arts and live music, set around its classical Chinese garden.",
+   "id": "lac-lunar-new-year-festival-at-the-huntington-2027-02-06",
+   "lat": 34.12814,
+   "lng": -118.11229
+  },
+  {
+   "name": "First Saturdays at Leimert Park Village",
+   "category": "Market",
+   "place": "Leimert Park Village, 43rd St & Degnan Blvd",
+   "time": "10am–5pm",
+   "free": true,
+   "source": "https://leimertvillage.lovable.app/rsvp",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-02-06"
+    ]
+   },
+   "note": "Free; RSVP optional.",
+   "description": "A free, family-friendly monthly gathering where Leimert Park Village businesses and vendors open up the neighborhood on the first Saturday of the month, a regular way to support Black-owned businesses.",
+   "id": "lac-first-saturdays-at-leimert-park-village-2027-01-02",
+   "lat": 34.00426,
+   "lng": -118.33151
   }
  ],
  "center": [

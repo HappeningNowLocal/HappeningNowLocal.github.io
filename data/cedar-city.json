@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -433,20 +433,6 @@
    "date": "2027-01-27",
    "description": "Meet local clubs, hobby groups, volunteer opportunities and community organizations in one place. Free and open to everyone.",
    "id": "ce-iron-county-hobby-hop",
-   "lat": 37.68031,
-   "lng": -113.06014
-  },
-  {
-   "name": "14th Annual Pink Christmas",
-   "category": "Holiday",
-   "place": "Heritage Center Theater, 105 N 100 E",
-   "time": "6pm–9:30pm",
-   "free": false,
-   "price": "Fundraiser; see Brave Ribbon Foundation",
-   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
-   "date": "2026-12-08",
-   "description": "The Brave Ribbon Foundation's annual holiday fundraiser for local families fighting cancer, with a silent auction, bake sale, local dance company performances and Santa.",
-   "id": "ce-14th-annual-pink-christmas-2026-12-08",
    "lat": 37.68031,
    "lng": -113.06014
   },

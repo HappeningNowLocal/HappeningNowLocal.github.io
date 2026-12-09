@@ -1,21 +1,7 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
-  {
-   "name": "La Jolla Christmas Parade & Holiday Festival",
-   "category": "Holiday",
-   "place": "Parade starts Kline & Girard; festival at La Jolla Rec Center",
-   "time": "1pm–5pm",
-   "free": true,
-   "source": "https://www.ljparade.com/",
-   "date": "2026-12-06",
-   "note": "70th annual; free.",
-   "description": "The 70th annual La Jolla Christmas Parade kicks off at 1 p.m., followed by a holiday festival at the La Jolla Rec Center with Santa visits and a Christmas market. Sponsors help keep it a free community tradition.",
-   "id": "sd-la-jolla-christmas-parade-holiday-festival",
-   "lat": 32.84332,
-   "lng": -117.27787
-  },
   {
    "name": "San Diego Bay Parade of Lights",
    "category": "Holiday",
@@ -96,22 +82,6 @@
    "lng": -117.24094
   },
   {
-   "name": "Liberty Station Menorah Lighting",
-   "category": "Holiday",
-   "place": "Liberty Station Central Promenade, 2850 Roosevelt Rd",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://libertystation.com/events/salute-the-season/menorah-lighting",
-   "date": "2026-12-06",
-   "description": "A free, family-friendly Hanukkah celebration with live entertainment, packaged treats and the traditional menorah lighting, next to the Rady Children's Ice Rink. Hosted with the Chabads of Downtown San Diego and Pacific Beach.",
-   "id": "sd-liberty-station-menorah-lighting-2026-12-0",
-   "lat": 32.73873,
-   "lng": -117.215,
-   "know": [
-    "The menorah stays lit each night of Hanukkah."
-   ]
-  },
-  {
    "name": "Pacific Beach Holiday Parade",
    "category": "Holiday",
    "place": "Pacific Beach, San Diego",
@@ -182,33 +152,6 @@
    "lng": -117.1751,
    "featured": true,
    "why": "Big annual parade"
-  },
-  {
-   "name": "Unleash the Holiday Cheer!",
-   "category": "Holiday",
-   "place": "NTC Park at Liberty Station, 2455 Cushing Rd",
-   "time": "11am–2pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/11th-annual-unleash-the-holiday-cheer-tickets-1999728700374",
-   "date": "2026-12-06",
-   "note": "Free entry; some paid add-ons.",
-   "description": "The 11th annual family- and pet-friendly holiday party with dog adoptions, crafts, treats, live music and Santa.",
-   "id": "sd-unleash-the-holiday-cheer",
-   "lat": 32.73483,
-   "lng": -117.21419
-  },
-  {
-   "name": "Holiday Lights in Downtown El Cajon",
-   "category": "Holiday",
-   "place": "Prescott Promenade, Downtown El Cajon",
-   "time": "3pm–7pm",
-   "free": true,
-   "source": "https://www.downtownelcajon.com/events/holiday-lights-in-downtown-el-cajon",
-   "date": "2026-12-06",
-   "description": "A free downtown holiday festival with a bubble Snow Zone, live music, kids' train rides, Santa photos and an artisan market, ending with a 6pm tree lighting.",
-   "id": "sd-holiday-lights-in-downtown-el-cajon",
-   "lat": 32.79428,
-   "lng": -116.96042
   },
   {
    "name": "Harney Street Market",
@@ -376,21 +319,6 @@
    "id": "sd-christmas-in-valley-center-2026",
    "lat": 33.20845,
    "lng": -116.982
-  },
-  {
-   "name": "SoNo Fest & Chili Cook-Off",
-   "category": "Festival",
-   "place": "32nd St & Thorn St, North Park",
-   "time": "11am–5pm",
-   "free": false,
-   "price": "Chili tasting passes sold online",
-   "source": "https://sonofestchilicookoff.com/",
-   "date": "2026-12-06",
-   "note": "Neighborhood chili festival; 100% of proceeds benefit McKinley Elementary.",
-   "description": "San Diego's favorite neighborhood chili festival in North Park, with a restaurant chili cook-off, food trucks, a makers market, live music, a booze garden and a kids zone.",
-   "id": "sd-sono-fest-chili-cook-off-2026-12-06",
-   "lat": 32.7406,
-   "lng": -117.1285
   },
   {
    "name": "San Diego International Auto Show",
@@ -561,7 +489,9 @@
    "note": "Presented by the California Restaurant Association.",
    "description": "San Diego County's week-long dining celebration with special prix-fixe menus at participating restaurants, from steakhouses and seafood spots to neighborhood favorites.",
    "featured": true,
-   "why": "County-wide dining deals"
+   "why": "County-wide dining deals",
+   "lat": 32.7157,
+   "lng": -117.1611
   },
   {
    "id": "sd-vista-sustainable-night-market-2027-01-15",
@@ -660,6 +590,39 @@
    "id": "sd-san-diego-excursion-antique-car-show-2027-01-10",
    "lat": 32.73764,
    "lng": -117.21317
+  },
+  {
+   "name": "Balboa Park Chinese New Year Food & Cultural Fair",
+   "category": "Festival",
+   "place": "House of Pacific Relations International Cottages, 2191 Pan American Rd W, Balboa Park",
+   "time": "11am–5pm",
+   "free": true,
+   "source": "https://www.sandiego.org/events-festivals/san-diego-chinese-new-year-food-and-cultural-fair/ef1802f1d3d911f1a7f2",
+   "date": "2027-02-06",
+   "end": "2027-02-07",
+   "note": "Free admission. Balboa Park lots have paid parking starting Jan 5, 2027.",
+   "description": "A free Lunar New Year fair at Balboa Park's International Cottages, hosted by the House of China, with Asian street food, lion and dragon dances, cultural performances and hands-on activities for all ages. It falls on Lunar New Year weekend itself.",
+   "id": "sd-balboa-park-chinese-new-year-food-cultural-2027-02-06",
+   "lat": 32.72896,
+   "lng": -117.15292,
+   "featured": true,
+   "why": "Big Lunar New Year fair"
+  },
+  {
+   "name": "San Diego Home Improvement Expo",
+   "category": "Shows & Expos",
+   "place": "Del Mar Fairgrounds, 2260 Jimmy Durante Blvd, Del Mar",
+   "time": "Sat 10am–5pm; Sun 10am–4pm",
+   "free": true,
+   "source": "https://improvement.sandiegohomegardenshows.com/",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "convention": true,
+   "note": "OPEN TO THE PUBLIC · site lists free admission (it also sells $5 online pre-show tickets).",
+   "description": "Hundreds of exhibitors for kitchen and bath remodeling, home décor and home maintenance, plus advice from expert representatives of professional home-improvement organizations.",
+   "id": "sd-san-diego-home-improvement-expo-2027-01-30",
+   "lat": 32.97053,
+   "lng": -117.26301
   }
  ],
  "center": [

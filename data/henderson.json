@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-06",
+ "checked": "2026-12-09",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -273,21 +273,6 @@
    "lng": -115.09892
   },
   {
-   "name": "Chabad Menorah Lighting at The District",
-   "category": "Holiday",
-   "place": "Main Street, The District at Green Valley Ranch, 2240 Village Walk Dr",
-   "time": "5:30pm–7:30pm",
-   "free": false,
-   "source": "https://shopthedistrictgvr.com/events/the-district-at-green-valley-ranch-menorah-lighting-ceremony-2026",
-   "price": "Price not listed",
-   "date": "2026-12-08",
-   "note": "All are welcome; cost not listed.",
-   "description": "Chabad of Henderson's menorah lighting ceremony on Main Street at The District, with live music, a children's program, donuts and Chanukah activities. All are welcome.",
-   "id": "he-chabad-menorah-lighting-at-the-district-2026-12-08",
-   "lat": 36.02178,
-   "lng": -115.08659
-  },
-  {
    "name": "Winter Solstice at the Bird Viewing Preserve",
    "category": "Outdoors & Nature",
    "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr",
@@ -461,20 +446,6 @@
    "lat": 36.06735,
    "lng": -115.04265,
    "id": "he-breakfast-with-santa-at-galleria-at-sunset"
-  },
-  {
-   "name": "Sensory Museum at the Library",
-   "category": "Family",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "6pm–6:45pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17690233",
-   "date": "2026-12-07",
-   "note": "For families with children. Pick up a pass at the desk up to 30 min before. Repeats Dec 9 at Gibson Library.",
-   "description": "Interactive stations that engage sight, sound, smell and touch, set up for families with children at Paseo Verde Library.",
-   "id": "he-sensory-museum-2026-12-07",
-   "lat": 36.01729,
-   "lng": -115.08007
   },
   {
    "name": "Line It Up: Line Dancing for Adults",
@@ -808,20 +779,6 @@
    "lng": -115.08659
   },
   {
-   "name": "Booze District Winter Wonder Market",
-   "category": "Market",
-   "place": "Las Vegas Distillery, 7330 Eastgate Rd, Suite 100",
-   "time": "2pm",
-   "free": false,
-   "source": "https://lasvegasweekly.com/ae/2026/dec/02/what-to-do-in-las-vegas-this-week-december-3-9/",
-   "date": "2026-12-06",
-   "note": "Listed in Las Vegas Weekly's weekly guide; cost not listed.",
-   "description": "A holiday market in Henderson's Booze District, hosted at Las Vegas Distillery. Listed in Las Vegas Weekly's guide for the week of Dec 3–9.",
-   "id": "he-booze-district-winter-wonder-market",
-   "lat": 36.05448,
-   "lng": -115.01943
-  },
-  {
    "name": "Free Saturday Night Concerts at The Village",
    "category": "Movies & Music",
    "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
@@ -926,6 +883,20 @@
    "id": "he-henderson-symphony-holiday-spectacular-2026-12-12",
    "lat": 35.99512,
    "lng": -115.11176
+  },
+  {
+   "name": "Makers Hive Market at The Village",
+   "category": "Market",
+   "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
+   "time": "11am–4pm",
+   "free": true,
+   "source": "https://themakershivemarket.com/upcoming-markets",
+   "date": "2026-12-13",
+   "note": "Free.",
+   "description": "A curated makers market with local artisans and small brands at The Village at Lake Las Vegas, just in time for holiday shopping.",
+   "id": "he-makers-hive-market-at-the-village-2026-12-13",
+   "lat": 36.10308,
+   "lng": -114.92941
   }
  ],
  "center": [
