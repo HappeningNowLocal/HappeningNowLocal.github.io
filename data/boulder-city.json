@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Christmas Bird Count at Lake Mead",
@@ -67,11 +67,13 @@
    "source": "https://bestdamwinewalk.com/",
    "rule": {
     "dates": [
-     "2026-12-12",
-     "2027-01-09"
+     "2027-01-09",
+     "2027-02-13",
+     "2027-03-13",
+     "2027-04-10"
     ]
    },
-   "note": "21+. Themes: Ugly Sweater (Dec 12), Pajama Party (Jan 9).",
+   "note": "21+. Themes: Pajama Party (Jan 9), Mardi Gras (Feb 13), Lucky Leprechaun (Mar 13), Luau (Apr 10).",
    "description": "Boulder City Chamber of Commerce's monthly wine walk through 25+ shops in the historic downtown, with a themed dress-up each month.",
    "know": [
     "21+ only; bring a valid physical ID.",
@@ -120,20 +122,6 @@
    "lng": -114.83725
   },
   {
-   "name": "Christmas Fest at Hope Church",
-   "category": "Holiday",
-   "date": "2026-12-11",
-   "place": "Hope Church Boulder City, 850 Avenue B",
-   "time": "6:30pm–8:30pm",
-   "free": true,
-   "source": "https://www.sosradio.net/lasvegas/calendar/event/christmas-fest-2026/",
-   "description": "A free family Christmas celebration with a live nativity, petting zoo, trunk-or-treat candy, carnival games, photo booths, cookies and hot cocoa.",
-   "note": "Free, family-friendly.",
-   "id": "bc-christmas-fest-at-hope-church",
-   "lat": 35.97253,
-   "lng": -114.83732
-  },
-  {
    "name": "Community Christmas Dinner",
    "category": "Holiday",
    "date": "2026-12-25",
@@ -146,20 +134,6 @@
    "id": "bc-community-christmas-dinner",
    "lat": 35.972034,
    "lng": -114.835435
-  },
-  {
-   "name": "Caroling Karaoke: A Night at the North Pole",
-   "category": "Holiday",
-   "place": "Christian Center, 571 Adams Blvd",
-   "time": "4pm–7pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/members/calendar/calendar_summary_pdf.php?org_id=BCCC",
-   "date": "2026-12-12",
-   "note": "First-year event; a community carol sing turned into a winter wonderland.",
-   "description": "Christian Center turns its building into a little North Pole for an evening of Christmas karaoke carols, community and holiday fun, in place of driving around town to carol.",
-   "id": "bc-caroling-karaoke-night-at-the-north-pole-2026-12-12",
-   "lat": 35.96835,
-   "lng": -114.82576
   },
   {
    "name": "Reaper Madness Mountain Bike Races",
@@ -229,19 +203,6 @@
    "note": "Free kids' New Year's countdown at noon.",
    "description": "New Year's activities for kids with a countdown at noon in the library's Community Room.",
    "id": "bc-noon-years-eve-at-boulder-city-librar-2026-12-31",
-   "lat": 35.96851,
-   "lng": -114.82946
-  },
-  {
-   "name": "How Not to Burn Toast: Holiday Treats",
-   "category": "Holiday",
-   "place": "Boulder City Library, 701 Adams Blvd",
-   "time": "2pm–3pm",
-   "free": true,
-   "source": "https://bclibrary.libnet.info/event/17008435",
-   "date": "2026-12-12",
-   "description": "A library cooking session on making holiday treats, for ages 16 and up.",
-   "id": "bc-how-not-to-burn-toast-holiday-treats",
    "lat": 35.96851,
    "lng": -114.82946
   },
@@ -323,6 +284,33 @@
    "id": "bc-nevada-yacht-club-winter-series-regatta-r",
    "lat": 36.05192,
    "lng": -114.8086
+  },
+  {
+   "name": "Library Karaoke",
+   "category": "Family",
+   "place": "Boulder City Library, 701 Adams Blvd",
+   "time": "2pm–3:30pm",
+   "free": true,
+   "source": "https://bclibrary.libnet.info/event/17720475",
+   "date": "2027-01-31",
+   "note": "All ages; beginners welcome.",
+   "description": "Sing your favorite songs, from country and Christmas to metal, musicals and oldies, at the Boulder City Library's all-ages karaoke afternoon.",
+   "id": "bc-library-karaoke",
+   "lat": 35.96851,
+   "lng": -114.82946
+  },
+  {
+   "name": "Valentine Origami",
+   "category": "Art & Craft",
+   "place": "Boulder City Library, 701 Adams Blvd",
+   "time": "11am–12:30pm",
+   "free": true,
+   "source": "https://bclibrary.libnet.info/event/17720767",
+   "date": "2027-02-14",
+   "description": "Fold handmade Valentine's origami gifts at the Boulder City Library.",
+   "id": "bc-valentine-origami",
+   "lat": 35.96851,
+   "lng": -114.82946
   }
  ],
  "center": [

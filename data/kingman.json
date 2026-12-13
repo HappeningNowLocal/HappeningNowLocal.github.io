@@ -1,23 +1,7 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
-  {
-   "name": "Downtown Cookie Crawl",
-   "category": "Holiday",
-   "place": "Historic Downtown Kingman (Chamber, 309 E Beale St)",
-   "time": "10am–4pm",
-   "free": false,
-   "source": "https://www.explorekingman.com/2026-12-12-event-cookie-crawl/",
-   "date": "2026-12-12",
-   "note": "Check the Chamber for ticket details.",
-   "description": "Grab a cookie container and stroll downtown, collecting holiday cookies from participating businesses. Hosted by the Kingman Area Chamber of Commerce.",
-   "id": "ki-downtown-cookie-crawl-2026-12-12",
-   "lat": 35.18999,
-   "lng": -114.0539,
-   "featured": true,
-   "why": "Downtown holiday crawl"
-  },
   {
    "name": "Community Christmas Concert",
    "category": "Holiday",
@@ -78,7 +62,6 @@
    "source": "https://mycarculture.com/events/bad-gass-garage-cars-coffee-2026-12-12",
    "rule": {
     "dates": [
-     "2026-12-12",
      "2027-01-09"
     ]
    },
@@ -87,20 +70,6 @@
    "id": "ki-bad-gass-garage-cars-coffee",
    "lat": 35.18755,
    "lng": -114.04291
-  },
-  {
-   "name": "Cerbat Market Christmas",
-   "category": "Market",
-   "place": "Cerbat Lanes parking lot, 3631 Stockton Hill Rd",
-   "time": "8am–12pm",
-   "free": true,
-   "source": "https://everythingkingman.com/5930/event/cerbat-market-christmas-december-12th",
-   "date": "2026-12-12",
-   "note": "Free to browse.",
-   "description": "A Christmas edition of Cerbat Market, a community farmers and craft market of locally handmade, handcrafted and homegrown products.",
-   "id": "ki-cerbat-market-christmas-2026-12-12",
-   "lat": 35.22917,
-   "lng": -114.03681
   },
   {
    "name": "Kingman 75th Anniversary Celebration",
@@ -134,19 +103,6 @@
    "id": "ki-kingman-concert-band-an-american-chri-2026-12-13",
    "lat": 35.22359,
    "lng": -114.02805
-  },
-  {
-   "name": "Gingerbread Houses at Kingman Library",
-   "category": "Family",
-   "place": "Kingman Library, 3269 N. Burbank St",
-   "time": "2pm–4pm",
-   "free": true,
-   "source": "https://www.trumba.com/calendars/Kingman?trumbaEmbed=view%3Devent%26eventid%3D210775628",
-   "date": "2026-12-11",
-   "description": "A free family gingerbread-house craft afternoon at the Mohave County Library's Kingman branch.",
-   "id": "ki-gingerbread-houses-at-kingman-library",
-   "lat": 35.21894,
-   "lng": -114.02971
   },
   {
    "name": "Story Time with Santa at Kingman Library",
@@ -201,7 +157,6 @@
    "source": "https://www.explorekingman.com/2026-event-kingman-farmers-market-at-thunder-rode",
    "rule": {
     "dates": [
-     "2026-12-12",
      "2026-12-19",
      "2026-12-26"
     ]
@@ -211,20 +166,6 @@
    "id": "ki-kingman-farmers-market-at-thunder-rode",
    "lat": 35.18755,
    "lng": -114.04291
-  },
-  {
-   "name": "Crafts, Cookies & Caroling with Mrs. Claus",
-   "category": "Family",
-   "place": "Centennial Park Community Center, 3345 Harrison St, Kingman",
-   "time": "9:30am–12pm (ages 5–7); 12:30pm–3pm (ages 7–9)",
-   "free": false,
-   "source": "https://www.explorekingman.com/2026-12-event-crafts-cookies-and-caroling",
-   "date": "2026-12-12",
-   "price": "$45; registration required",
-   "description": "A Kingman Parks & Rec holiday workshop where kids make crafts, decorate cookies and sing carols with Mrs. Claus.",
-   "id": "ki-crafts-cookies-caroling-with-mrs-claus",
-   "lat": 35.22367,
-   "lng": -114.02487
   },
   {
    "name": "Santa at the Kingman Railroad Museum",
@@ -254,34 +195,6 @@
    "lng": -114.03312
   },
   {
-   "name": "Sale-A-Brations Vendor Fair",
-   "category": "Market",
-   "place": "Beale Celebrations, 201 N 4th St, Kingman",
-   "time": "10am",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-event-sale-a-brations-vendor-fair",
-   "date": "2026-12-12",
-   "description": "A holiday vendor fair downtown with local crafters and small businesses, good for gift shopping.",
-   "id": "ki-sale-a-brations-vendor-fair",
-   "lat": 35.18974,
-   "lng": -114.05301
-  },
-  {
-   "id": "ki-donuts-with-santa-dunkin-2026-12-12",
-   "name": "Donuts With Santa",
-   "category": "Holiday",
-   "place": "Dunkin', 3535 N Stockton Hill Rd Unit A",
-   "time": "Noon–2pm",
-   "free": false,
-   "source": "https://allevents.in/kingman/donuts-with-santa/200031151095126",
-   "date": "2026-12-12",
-   "note": "Listing shows 1–3pm in one spot; organizer text says noon–2pm.",
-   "description": "Santa visits Dunkin' on Stockton Hill Road, with a kids' donut decorating contest.",
-   "price": "Not listed",
-   "lat": 35.22639,
-   "lng": -114.03714
-  },
-  {
    "name": "Miracle on 34th Street The Musical (Beale Street Theater)",
    "category": "Holiday",
    "place": "Beale Street Theater, 301 E Beale St",
@@ -291,9 +204,6 @@
    "source": "https://www.explorekingman.com/2026-12-10-miracle-on-34th-street-the-musical",
    "rule": {
     "dates": [
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-17",
      "2026-12-18",
      "2026-12-19"
@@ -301,6 +211,40 @@
    },
    "description": "Beale Street Theater's community production of the family holiday musical, with songs like \"It's Beginning to Look a Lot Like Christmas\".",
    "id": "ki-miracle-on-34th-street-the-musical-beale-r",
+   "lat": 35.18982,
+   "lng": -114.05434
+  },
+  {
+   "name": "The Great Oatman Bed Races",
+   "category": "Festival",
+   "place": "Main Street, Oatman, AZ",
+   "time": "1pm (sign-ups from 11:30am)",
+   "free": true,
+   "source": "https://www.explorekingman.com/2027-01-30-event-oatman-be-races",
+   "date": "2027-01-30",
+   "note": "Free for spectators. Team entry $50 (5 people, 18+); beds provided.",
+   "description": "Five-person teams in pajamas and costumes race beds down Oatman's main drag, with prizes, raffles, local shopping and gunfight shows before and after. Officials clear the burros off the street first.",
+   "know": [
+    "About 30 miles southwest of Kingman on Route 66."
+   ],
+   "id": "ki-the-great-oatman-bed-races",
+   "lat": 35.20567,
+   "lng": -114.03135,
+   "featured": true,
+   "why": "Quirky annual Oatman tradition"
+  },
+  {
+   "name": "Princess Party at Beale Street Theater",
+   "category": "Family",
+   "place": "Beale Street Theater, 301 E Beale St",
+   "time": "6pm–10pm",
+   "free": false,
+   "price": "See theater",
+   "source": "https://www.explorekingman.com/2027-02-06-event-princess-party",
+   "date": "2027-02-06",
+   "note": "Come dressed as a princess.",
+   "description": "A royal-themed party at the historic Beale Street Theater with games, food and a big-screen showing of Beauty and the Beast.",
+   "id": "ki-princess-party-at-beale-street-theater",
    "lat": 35.18982,
    "lng": -114.05434
   }

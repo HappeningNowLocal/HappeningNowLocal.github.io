@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Graham Cracker Cottages",
@@ -31,20 +31,6 @@
    "why": "Big annual boat parade"
   },
   {
-   "name": "The Great Christmas Carnival",
-   "category": "Holiday",
-   "place": "Anderson Auto Group Fieldhouse, Bullhead City",
-   "time": "9am Laughlin time (10am Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/12/647088/the-great-christmas-carnival/",
-   "date": "2026-12-12",
-   "note": "Free.",
-   "description": "The Great Christmas Carnival at Anderson Auto Group Fieldhouse, Bullhead City. Free.",
-   "id": "lau-the-great-christmas-carnival",
-   "lat": 35.056548,
-   "lng": -114.599075
-  },
-  {
    "name": "New Year, Fresh Start Farmers Market",
    "category": "Market",
    "place": "Optimum Community Center, Bullhead City",
@@ -57,19 +43,6 @@
    "id": "lau-new-year-fresh-start-farmers-market",
    "lat": 35.14479,
    "lng": -114.56535
-  },
-  {
-   "name": "Personal Winter Wonderland",
-   "category": "Family",
-   "place": "Laughlin Library, 2840 S Needles Hwy",
-   "time": "3pm–4:30pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17875449",
-   "date": "2026-12-11",
-   "description": "Make fake snow from common household ingredients and take home your own piece of winter.",
-   "id": "lau-personal-winter-wonderland",
-   "lat": 35.14551,
-   "lng": -114.62487
   },
   {
    "name": "12th Annual Slab-O-Rama BBQ Challenge",
@@ -158,21 +131,6 @@
    "lng": -114.5725
   },
   {
-   "name": "Christmas Nights in Oatman",
-   "category": "Holiday",
-   "place": "Oatman Historic Ghost Town, 234-100 Oatman Hwy, Oatman, AZ",
-   "time": "Fri 5–8pm; Sat from 3pm (Arizona time)",
-   "free": false,
-   "source": "https://www.bullheadcity.com/2026/12/11/667502/christmas-nights-in-oatman-holiday-fun-on-route-66/",
-   "date": "2026-12-11",
-   "end": "2026-12-12",
-   "note": "Santa arrives Saturday at 3pm with a fire-truck escort. Cost not listed. Times are Arizona time (one hour ahead of Laughlin).",
-   "description": "A holiday evening in the old Route 66 mining town of Oatman, about 30 miles from Laughlin.",
-   "id": "lau-christmas-nights-in-oatman",
-   "lat": 35.02639,
-   "lng": -114.38357
-  },
-  {
    "name": "Bullhead City Cars and Coffee",
    "category": "Shows & Expos",
    "place": "Hobby Lobby parking lot, 2250 Highway 95, Bullhead City",
@@ -220,8 +178,6 @@
    "source": "https://www.bullheadcity.com/2026/12/10/682354/santas-coming-to-bullhead-city/",
    "rule": {
     "dates": [
-     "2026-12-10",
-     "2026-12-11",
      "2026-12-14",
      "2026-12-15",
      "2026-12-16"
@@ -241,18 +197,57 @@
    "lng": -114.6083433
   },
   {
-   "name": "Pancakes with Santa at Chaparral",
-   "category": "Holiday",
-   "place": "Chaparral Golf Course & Restaurant, 1260 Mohave Dr, Bullhead City",
-   "time": "9am–11am (Arizona time)",
+   "name": "XOXO Bullhead City Farmers Market",
+   "category": "Market",
+   "place": "Community Park, 1251 Highway 95, Bullhead City",
+   "time": "9am–1pm (AZ time)",
    "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/11/672756/pancakes-with-santa-at-chaparral/",
-   "date": "2026-12-11",
-   "note": "Free pancakes. Arizona time.",
-   "description": "Free pancakes with plenty of toppings and a visit with Santa for the whole family at Chaparral Golf Course & Restaurant in Bullhead City.",
-   "id": "lau-pancakes-with-santa-at-chaparral-2026-12-11",
-   "lat": 35.0825922,
-   "lng": -114.6052377
+   "source": "https://www.bullheadcity.com/2027/2/6/617628/xoxo-bullhead-city-farmers-market/",
+   "date": "2027-02-06",
+   "note": "Free Kid Zone with bounce houses.",
+   "description": "A Valentine-themed edition of the Bullhead City Farmers Market with more than 80 vendors, food trucks, live music and a free Kid Zone along the Colorado River.",
+   "id": "lau-xoxo-bullhead-city-farmers-market",
+   "lat": 35.13934,
+   "lng": -114.571,
+   "featured": true,
+   "why": "Free and family-friendly"
+  },
+  {
+   "name": "Mesquite Bread Making Workshop",
+   "category": "Food",
+   "place": "Colorado River Museum, 1239 Hwy 95, Bullhead City",
+   "time": "Varies (1pm or 6pm, AZ time)",
+   "free": false,
+   "price": "$10 per person",
+   "source": "https://www.bullheadcity.com/2027/1/12/683640/mesquite-bread-making-workshop-taste-the-traditions-of-the-desert-4/",
+   "rule": {
+    "dates": [
+     "2027-01-12",
+     "2027-01-20",
+     "2027-02-01",
+     "2027-02-10"
+    ]
+   },
+   "note": "Space is limited; reserve by calling (928) 754-3399.",
+   "description": "The Colorado River Historical Society Museum's hands-on workshop on mesquite as a traditional desert food. Grind mesquite beans into flour by hand, mix dough and cook flatbread to taste.",
+   "id": "lau-mesquite-bread-making-workshop",
+   "lat": 35.17757,
+   "lng": -114.56554
+  },
+  {
+   "name": "The Showdown Super Show 2027",
+   "category": "Shows & Expos",
+   "place": "Avi Resort & Casino, 10000 Aha Macav Pkwy, Laughlin",
+   "time": "Starts 9am",
+   "free": false,
+   "price": "TBD",
+   "source": "https://motorevents.net/event/e714219d-3fdd-4a0f-8eed-c09813c6b102-the-showdown-super-show-2027-mt9w0azv",
+   "date": "2027-02-27",
+   "note": "Billed as a two-day show; only Feb 27 is listed so far. Open to the public.",
+   "description": "A mobile audio, car, truck and bike show at Avi Resort with SPL and sound quality lanes, an audio demo area and a full show with Top 25 and Best Of awards.",
+   "id": "lau-the-showdown-super-show-2027",
+   "lat": 35.0158,
+   "lng": -114.64132
   }
  ],
  "center": [

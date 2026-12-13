@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Downtown Farmers Market",
@@ -51,8 +51,6 @@
    "source": "https://www.sgcityutah.gov/activity/special_events/special_events/north_pole_express.php",
    "rule": {
     "dates": [
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-14",
      "2026-12-18",
      "2026-12-19",
@@ -166,21 +164,6 @@
    "id": "st-lunch-and-learn-at-snow-canyon-2026-12-18"
   },
   {
-   "name": "Holiday Village in Downtown St. George",
-   "category": "Market",
-   "place": "Downtown St. George, near Town Square",
-   "time": "See official page",
-   "free": true,
-   "source": "https://downtownfarmerstg.com/pages/holiday-village",
-   "date": "2026-12-11",
-   "end": "2026-12-12",
-   "note": "Downtown Farmers Market and Roam Wild Market holiday market. Shopper hours not posted on the organizer page yet.",
-   "description": "Downtown St. George becomes a Holiday Village of artisan gifts, handcrafted goods and festive food under the town square holiday lights.",
-   "id": "st-holiday-village-downtown",
-   "lat": 37.1083,
-   "lng": -113.584
-  },
-  {
    "name": "Roam Wild Night Market",
    "category": "Market",
    "place": "Historic Downtown St. George",
@@ -195,21 +178,6 @@
    "id": "st-roam-wild-night-market-2027-01-22",
    "lat": 37.10725,
    "lng": -113.58492
-  },
-  {
-   "name": "Live Nativity at Staheli Family Farm",
-   "category": "Holiday",
-   "place": "Staheli Family Farm, 3400 S Washington Fields Rd, Washington",
-   "time": "6pm–6:30pm",
-   "free": true,
-   "source": "https://stahelifamilyfarm.com/events/",
-   "date": "2026-12-07",
-   "end": "2026-12-09",
-   "note": "Free and open to all. Arrive on time and dress warmly.",
-   "description": "A live re-enactment of the Christmas story guided by shepherds. Afterward, gather at fire pits with hot chocolate, kettle corn and s'mores (for purchase).",
-   "id": "st-live-nativity-at-staheli-family-farm",
-   "lat": 37.078436,
-   "lng": -113.498143
   },
   {
    "name": "Staheli Family Farm Christmas Light Show",
@@ -232,20 +200,6 @@
    "lng": -113.498143
   },
   {
-   "name": "Cookies with Mrs. Claus",
-   "category": "Holiday",
-   "place": "Staheli Family Farm, 3400 S Washington Fields Rd, Washington",
-   "time": "10am–12pm (Santa 12–1pm)",
-   "free": false,
-   "price": "Ticketed",
-   "source": "https://stahelifamilyfarm.com/events/",
-   "date": "2026-12-12",
-   "description": "Kids decorate a boxed set of sugar cookies with Mrs. Claus and her elves, then enjoy story time, a Christmas dance party, an indoor snowball fight and a visit with Santa. One adult chaperone included per child.",
-   "id": "st-cookies-with-mrs-claus",
-   "lat": 37.078436,
-   "lng": -113.498143
-  },
-  {
    "name": "Santa on The Farm",
    "category": "Holiday",
    "place": "Staheli Family Farm, 3400 S Washington Fields Rd, Washington",
@@ -255,7 +209,6 @@
    "source": "https://stahelifamilyfarm.com/events/",
    "rule": {
     "dates": [
-     "2026-12-12",
      "2026-12-14"
     ]
    },
@@ -288,10 +241,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-14",
      "2026-12-15",
      "2026-12-16",
@@ -327,23 +276,6 @@
    "lng": -113.50436
   },
   {
-   "name": "\"Artist's Choice\" Southern Utah Art Guild Show",
-   "category": "Art & Craft",
-   "place": "Red Cliff Gallery, 220 N 200 East",
-   "time": "Weekdays 9am–5pm; Sat 12pm–4pm",
-   "free": true,
-   "source": "https://www.sltrib.com/news/2026/11/09/southern-utah-listings-events-week/",
-   "rule": {
-    "dates": [
-     "2026-12-09"
-    ]
-   },
-   "description": "Works in a variety of media by Southern Utah Art Guild members at the Red Cliff Gallery. Free.",
-   "id": "st-artist-s-choice-southern-utah-art-guild",
-   "lat": 37.11352,
-   "lng": -113.57905
-  },
-  {
    "name": "Southern Utah Funday Market",
    "category": "Market",
    "place": "160 N Bluff St",
@@ -364,20 +296,6 @@
    "id": "st-southern-utah-funday-market",
    "lat": 37.10955,
    "lng": -113.59379
-  },
-  {
-   "name": "Dimon Legacy Theatre Grand Opening",
-   "category": "Festival",
-   "place": "Dimon Legacy Theatre, 950 S Main St",
-   "time": "10:45am–5pm",
-   "free": true,
-   "source": "https://sgwom.com/events/dimon-legacy-theatre-grand-opening-and-ribbon-cutting-2026/",
-   "date": "2026-12-12",
-   "note": "Admission details not posted; check with St. George Musical Theater.",
-   "description": "St. George Musical Theater opens its new home with a walk down Main Street from the Historic Opera House, food trucks and music, a 12:30pm ribbon cutting, open-house tours and two Homecoming shows.",
-   "id": "st-dimon-legacy-theatre-grand-opening",
-   "lat": 37.09256,
-   "lng": -113.58351
   },
   {
    "name": "Utah Golf Expo – St. George",
@@ -656,19 +574,6 @@
    "lng": -113.56807
   },
   {
-   "name": "World's Largest Jigsaw Puzzle Display",
-   "category": "Family",
-   "place": "St. George Branch Library, 88 W 100 S (Forsyth Community Room B)",
-   "time": "10am–7:45pm",
-   "free": true,
-   "source": "https://washco.libcal.com/event/18131571",
-   "date": "2026-12-10",
-   "description": "See Eric Dowdle's \"What a Wonderful World,\" billed as the world's largest jigsaw puzzle: 60 assembled 1,000-piece panels joined into a 30-foot display that features St. George among places around the world. One day only.",
-   "id": "st-world-s-largest-jigsaw-puzzle-display",
-   "lat": 37.10685,
-   "lng": -113.58507
-  },
-  {
    "name": "St. George Astronomy Group Meetup",
    "category": "Outdoors & Nature",
    "place": "Washington Branch Library, 220 N 300 E, Washington",
@@ -680,35 +585,6 @@
    "id": "st-st-george-astronomy-group-meetup",
    "lat": 37.13439,
    "lng": -113.50436
-  },
-  {
-   "name": "Winter in the Mojave Ranger Hike",
-   "category": "Outdoors & Nature",
-   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins",
-   "time": "10am–12pm",
-   "free": false,
-   "price": "Standard park entrance fee",
-   "source": "https://stateparks.utah.gov/event/winter-in-the-mojave/",
-   "date": "2026-12-12",
-   "note": "Registration required: call (435) 628-2255.",
-   "description": "A park ranger leads a moderate hike to explore how winter changes Snow Canyon's Mojave Desert landscape.",
-   "id": "st-winter-in-the-mojave-ranger-hike-2026-12-12",
-   "lat": 37.1957,
-   "lng": -113.64952
-  },
-  {
-   "name": "Cocoa & Constellations at Snow Canyon",
-   "category": "Outdoors & Nature",
-   "place": "Snow Canyon Scenic Overlook, Snow Canyon State Park, Ivins",
-   "time": "6pm–7:30pm",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/cocoa-constellations-eko/",
-   "date": "2026-12-12",
-   "note": "Rescheduled from Dec 5 due to weather. Bring your own mug, a chair, blanket and red flashlight.",
-   "description": "Winter stargazing with telescopes, a ranger-led constellation tour and hot cocoa or cider while supplies last. Kids can earn the Every Kid Outdoors Starry Skies badge.",
-   "id": "st-cocoa-constellations-at-snow-canyon-2026-12-12",
-   "lat": 37.1957,
-   "lng": -113.64952
   },
   {
    "name": "Jolly Jr. Rangers at Snow Canyon",
@@ -752,6 +628,23 @@
    "id": "st-st-george-opera-valentine-s-concert-2027-02-06",
    "lat": 37.10782,
    "lng": -113.58341
+  },
+  {
+   "name": "Virgin River Half Marathon, 10K & 5K",
+   "category": "Outdoors & Nature",
+   "place": "Dixie Convention Center, 1835 S Convention Center Dr",
+   "time": "Half 9am; 5K 9:15am; 10K 9:20am; fun run 11am",
+   "free": false,
+   "price": "Half $75 / 10K $45 / 5K $35 / fun run $15 (early rates)",
+   "source": "https://sgcityutah.gov/activity/recreation/st._george_races/virgin_river_half_marathon.php",
+   "date": "2027-02-13",
+   "note": "Prices rise after Jan 4 and Feb 1. Packet pickup Feb 12, 4–8pm at the Dixie Convention Center.",
+   "description": "Southern Utah's longest-running half marathon, run by the City of St. George on paved trails along the Virgin River. There are also 10K, 5K and kids' fun run options, and every finisher gets a medal.",
+   "id": "st-virgin-river-half-marathon-10k-5k",
+   "lat": 37.07713,
+   "lng": -113.5822,
+   "featured": true,
+   "why": "S. Utah's longest-running half"
   }
  ],
  "center": [

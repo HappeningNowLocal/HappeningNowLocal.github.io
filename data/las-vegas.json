@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -22,32 +22,6 @@
    "id": "la-arts-district-first-friday",
    "lat": 36.15953,
    "lng": -115.15128
-  },
-  {
-   "name": "Her Story Through Art: Market in the Plaza",
-   "category": "Art & Craft",
-   "place": "Las Vegas Civic Center Plaza",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-12-12",
-   "description": "A free market at the Las Vegas Civic Center Plaza, part of the city's Her Story Through Art series.",
-   "id": "la-her-story-through-art-market-in-the-plaz",
-   "lat": 36.1673,
-   "lng": -115.1485
-  },
-  {
-   "name": "Vegas City Opera: A Symphonic Holiday Concert",
-   "category": "Holiday",
-   "place": "Historic Fifth Street School, 401 S. Fourth St",
-   "time": "2pm–4pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-12-12",
-   "description": "A free holiday choir concert by Vegas City Opera at the Historic Fifth Street School, listed in the City of Las Vegas cultural season.",
-   "id": "la-vegas-city-opera-a-symphonic-holiday-con",
-   "lat": 36.16539,
-   "lng": -115.14361
   },
   {
    "name": "The Corner Open Mic: CommUNITY",
@@ -159,65 +133,6 @@
    "id": "la-las-vegas-farmers-market-the-uncommons",
    "lat": 36.06379,
    "lng": -115.27803
-  },
-  {
-   "name": "Las Vegas Gun Show (MAC Shows)",
-   "category": "Shows & Expos",
-   "place": "Alexis Park Resort, 375 E Harmon Ave",
-   "time": "9am–5pm",
-   "free": false,
-   "source": "https://macshows.com/show/las-vegas-gun-show-12-12/",
-   "date": "2026-12-12",
-   "price": "$13",
-   "note": "Adults $13, kids under 12 free. Tickets at the door too.",
-   "description": "MAC Shows' Las Vegas gun show at Alexis Park Resort.",
-   "know": [
-    "Adults $13; kids under 12 free.",
-    "Tickets online or at the door."
-   ],
-   "id": "la-las-vegas-gun-show-mac-shows",
-   "lat": 36.10534,
-   "lng": -115.15617
-  },
-  {
-   "name": "NFR Cowboy Christmas Gift Show",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center South Halls, 3150 Paradise Rd",
-   "time": "9am–4pm",
-   "free": true,
-   "source": "https://www.nfrexperience.com/cowboychristmas/",
-   "date": "2026-12-03",
-   "note": "OPEN TO THE PUBLIC · free admission. 375+ western vendors.",
-   "description": "The official gift show of the Wrangler National Finals Rodeo and a Las Vegas tradition since 1986. More than 375 exhibitors fill 500,000+ sq ft with custom jewelry, western wear, boots, furniture, original art and handmade crafts. Open to the public with free admission; no NFR ticket needed.",
-   "know": [
-    "Open to the public, free admission.",
-    "LVCC South Halls, levels 1 & 2."
-   ],
-   "id": "la-cowboy-christmas",
-   "end": "2026-12-12",
-   "convention": true,
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "RMEF Hunter & Outdoor Christmas Expo",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center South Halls (Upper Level), 3150 Paradise Rd",
-   "time": "9am–4pm",
-   "free": true,
-   "source": "https://rmef.org/events/hunter-outdoor-christmas/",
-   "date": "2026-12-03",
-   "note": "OPEN TO THE PUBLIC · free admission. 200+ hunting & outdoor exhibitors.",
-   "description": "The Rocky Mountain Elk Foundation's expo runs alongside Cowboy Christmas during NFR. 200+ exhibitors show hunting and outdoor gear, firearms, optics, outfitters, apparel and western décor, plus the Ariat Rodeo Live Stage. Admission is free and open to the public.",
-   "know": [
-    "Open to the public, free admission.",
-    "Upstairs in the South Halls; bags may be searched."
-   ],
-   "id": "la-rmef-hunter-outdoor-christmas-expo",
-   "end": "2026-12-12",
-   "convention": true,
-   "lat": 36.13102,
-   "lng": -115.15018
   },
   {
    "name": "CES 2027",
@@ -361,7 +276,6 @@
    ],
    "rule": {
     "dates": [
-     "2026-12-10",
      "2026-12-17"
     ]
    },
@@ -380,20 +294,6 @@
    "note": "Free entry and free parking.",
    "description": "Shop & Seek's Winter Trail holiday market with local makers, holiday gifts, food trucks and seasonal treats at the Fantastic Indoor Swap Meet. Free entry and parking.",
    "id": "la-the-winter-trail-holiday-market",
-   "lat": 36.16219,
-   "lng": -115.20604
-  },
-  {
-   "name": "Jingle & Mingle Market",
-   "category": "Market",
-   "place": "Fantastic Indoor Swap Meet lot, 1717 S Decatur Blvd",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://vegaseventsandmore.com/upcoming_events.php",
-   "date": "2026-12-12",
-   "note": "Free.",
-   "description": "Jingle & Mingle Market at Fantastic Indoor Swap Meet lot, 1717 S Decatur Blvd. Free.",
-   "id": "la-jingle-mingle-market",
    "lat": 36.16219,
    "lng": -115.20604
   },
@@ -478,8 +378,6 @@
    "source": "https://summerlin.com/celebrate-the-holidays-at-downtown-summerlin/",
    "rule": {
     "dates": [
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-18",
      "2026-12-19"
     ]
@@ -537,42 +435,6 @@
    "id": "la-reclaim-night-market-2027-01-15",
    "lat": 36.1263,
    "lng": -115.1963
-  },
-  {
-   "name": "Downtown Christmas Expo",
-   "category": "Market",
-   "place": "Plaza Hotel & Casino, 3rd floor convention space, 1 Main St",
-   "time": "9am–5pm",
-   "free": true,
-   "source": "https://downtownchristmasexpo.com/plan-your-visit/",
-   "date": "2026-12-03",
-   "end": "2026-12-12",
-   "note": "Free admission, daily 9am–5pm.",
-   "description": "A holiday shopping expo in the Plaza Hotel & Casino convention space at the entrance to Fremont Street, running daily Dec 3–12 during NFR.",
-   "know": [
-    "Free admission.",
-    "Free parking with a vendor purchase (ask the expo for validation)."
-   ],
-   "id": "la-downtown-christmas-expo-2026-12-03",
-   "lat": 36.17159,
-   "lng": -115.14709
-  },
-  {
-   "name": "Ugly Sweater Run",
-   "category": "Outdoors & Nature",
-   "place": "Craig Ranch Regional Park, 628 W Craig Rd (North Las Vegas)",
-   "time": "9am–10:30am",
-   "free": true,
-   "source": "https://events.yodel.today/downtownlasvegas-nv/event/Craig-Ranch-Regional-Park/Ugly-Sweater-Run/6ae7a4af2d5dd686883ccad9",
-   "date": "2026-12-12",
-   "note": "Free; register online or call (702) 633-2418.",
-   "description": "A festive Ugly Sweater 5K run and 3K walk at Craig Ranch Regional Park. Free to participate.",
-   "know": [
-    "Registration is required: online or call the park office at (702) 633-2418."
-   ],
-   "id": "la-ugly-sweater-run-2026-12-12",
-   "lat": 36.23866,
-   "lng": -115.20799
   },
   {
    "name": "Wetlands Park Family Nature Walk",
@@ -687,86 +549,6 @@
    "lng": -115.11721
   },
   {
-   "name": "Irrigation Show & Education Week (industry only)",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
-   "time": "See show schedule",
-   "free": false,
-   "price": "Industry only",
-   "source": "https://www.irrigation.org/2026Show",
-   "date": "2026-12-07",
-   "end": "2026-12-10",
-   "convention": true,
-   "industry": true,
-   "description": "The Irrigation Association's annual trade show and education week for irrigation professionals.",
-   "id": "la-irrigation-show-education-week-industry",
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "Groundwater Week 2026 (industry only)",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
-   "time": "Exhibit hall Wed 10am–5pm; Thu 10am–3pm",
-   "free": false,
-   "price": "Industry only",
-   "source": "https://groundwaterweek.com/",
-   "date": "2026-12-08",
-   "end": "2026-12-10",
-   "convention": true,
-   "industry": true,
-   "description": "The National Ground Water Association's trade show and workshops for drillers, contractors, scientists and engineers.",
-   "id": "la-groundwater-week-2026-industry-only",
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "World IBJJF Jiu-Jitsu No-Gi Championship",
-   "category": "Shows & Expos",
-   "place": "Las Vegas Convention Center, 3150 Paradise Rd (Hall N3/N4)",
-   "time": "All day",
-   "free": false,
-   "price": "$25/day spectators; 12 & under free",
-   "source": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026/pre_schedule",
-   "date": "2026-12-10",
-   "end": "2026-12-12",
-   "convention": true,
-   "note": "Spectators welcome; finals on Saturday.",
-   "description": "The biggest no-gi jiu-jitsu tournament of the year, with all belts competing at the Las Vegas Convention Center.",
-   "know": [
-    "Parking at the convention center lots is $20."
-   ],
-   "id": "la-world-ibjjf-jiu-jitsu-no-gi-championship",
-   "lat": 36.13102,
-   "lng": -115.15018
-  },
-  {
-   "name": "Hanukkah: Festival of Light and Freedom",
-   "category": "Holiday",
-   "place": "Summerlin Library, 1771 Inner Circle Dr",
-   "time": "3pm–6pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17732140",
-   "date": "2026-12-10",
-   "description": "Discover the story and traditions of Hanukkah, the Jewish Festival of Lights, with history and stories about hope, courage and freedom.",
-   "id": "la-hanukkah-festival-of-light-and-freedom",
-   "lat": 36.19132,
-   "lng": -115.30179
-  },
-  {
-   "name": "Holiday Concert with Ms. BB",
-   "category": "Holiday",
-   "place": "West Las Vegas Library, 951 W Lake Mead Blvd",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17164094",
-   "date": "2026-12-11",
-   "description": "An evening of live festive music and holiday cheer. Free and open to everyone.",
-   "id": "la-holiday-concert-with-ms-bb",
-   "lat": 36.19513,
-   "lng": -115.15425
-  },
-  {
    "name": "Las Vegas Brass Band Holiday Concert",
    "category": "Holiday",
    "place": "Clark County Library, 1401 E Flamingo Rd",
@@ -826,10 +608,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-13",
      "2026-12-14",
      "2026-12-15",
@@ -863,25 +641,6 @@
    "lng": -115.23199,
    "featured": true,
    "why": "Big annual holiday tradition"
-  },
-  {
-   "name": "A Ranch Christmas at Spring Mountain Ranch",
-   "category": "Holiday",
-   "place": "Spring Mountain Ranch State Park, 6375 NV-159, Blue Diamond",
-   "time": "10am–2pm",
-   "free": false,
-   "price": "Park entry $10/vehicle NV residents; $15 non-residents",
-   "source": "https://parks.nv.gov/events/a-ranch-christmas-2026",
-   "date": "2026-12-12",
-   "note": "Santa, cookie decorating, hay rides, s'mores and an elf hunt.",
-   "description": "Bring your Christmas wish list for Santa, then enjoy cookie decorating, handmade ornaments, a hay ride, s'mores and an elf hunt on the trail at Spring Mountain Ranch.",
-   "know": [
-    "Santa is there 10am–2pm on this day only.",
-    "Included with the park entrance fee."
-   ],
-   "id": "la-a-ranch-christmas-at-spring-mountain-ran",
-   "lat": 36.06959,
-   "lng": -115.45759
   },
   {
    "name": "History Hike at Red Rock Canyon (December)",
@@ -1025,76 +784,6 @@
    "id": "la-first-friday-half-off-book-sale",
    "lat": 36.14505,
    "lng": -115.30547
-  },
-  {
-   "name": "Perk Up! Holiday Coffee Break Concert",
-   "category": "Holiday",
-   "place": "Windmill Library, 7060 W Windmill Ln",
-   "time": "3pm–4pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17114055",
-   "date": "2026-12-09",
-   "description": "Electric violinist Austin Lightfoot plays Christmas carols, classical favorites and his own arrangements of popular songs.",
-   "id": "la-perk-up-holiday-coffee-break-concert",
-   "lat": 36.04241,
-   "lng": -115.24632
-  },
-  {
-   "name": "Holiday Movie After Dark: Elf",
-   "category": "Movies & Music",
-   "place": "Sahara West Library, 9600 W Sahara Ave",
-   "time": "6pm–7:45pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16564288",
-   "date": "2026-12-09",
-   "description": "A free evening screening of the holiday comedy Elf (rated PG) at the Sahara West Library.",
-   "id": "la-holiday-movie-after-dark-elf",
-   "lat": 36.14505,
-   "lng": -115.30547
-  },
-  {
-   "name": "Snowfall Express",
-   "category": "Holiday",
-   "place": "Paradise Recreation Center, 4775 McLeod Dr",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://events.yodel.today/downtownlasvegas-nv/event/Clark-County-Parks---Recreation/Snowfall-Express---Paradise-Recreation-Center/6aed6f9536f3b8db8f277267",
-   "date": "2026-12-11",
-   "note": "Free; registration opened Nov 9 at (702) 455-7513 or at the center.",
-   "description": "Clark County Parks and Recreation's free holiday night with train rides, Santa, crafts, cookie decorating and raffles. The first 300 registered kids 12 and under get a free toy, and the first 500 guests get a tamale dinner.",
-   "know": [
-    "Children must be with an adult 18+ at all times.",
-    "Toy pickup slots run 5:30pm–6:45pm."
-   ],
-   "id": "la-snowfall-express",
-   "lat": 36.0989,
-   "lng": -115.1101
-  },
-  {
-   "name": "A Blues Harmonica Holiday",
-   "category": "Holiday",
-   "place": "Windmill Library, 7060 W Windmill Ln",
-   "time": "7pm–8pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16633974",
-   "date": "2026-12-11",
-   "description": "Mark Hummel leads an all-star blues harmonica lineup with Junior Watson and Anson Funderburgh on guitars for a free holiday concert.",
-   "id": "la-a-blues-harmonica-holiday",
-   "lat": 36.04241,
-   "lng": -115.24632
-  },
-  {
-   "name": "A Hawaiian Holiday",
-   "category": "Holiday",
-   "place": "Windmill Library, 7060 W Windmill Ln",
-   "time": "2pm–3pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16875410",
-   "date": "2026-12-12",
-   "description": "Hawaiian trio Kawili and the dancers of Halau Hula 'O Kaleimomi celebrate the season with Hawaiian music and hula.",
-   "id": "la-a-hawaiian-holiday",
-   "lat": 36.04241,
-   "lng": -115.24632
   },
   {
    "name": "Africa Town Market",
@@ -1261,20 +950,6 @@
    "lng": -115.2311
   },
   {
-   "name": "Free Holiday Photoshoot (Whitney Library)",
-   "category": "Family",
-   "date": "2026-12-09",
-   "place": "Whitney Library, 5175 E Tropicana Ave",
-   "time": "5pm–7pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17222350",
-   "description": "Get a free professional holiday photo at the Whitney Library. The digital photo is emailed the following week.",
-   "note": "Free; registration required. Groups up to 5, no pets.",
-   "lat": 36.0998,
-   "lng": -115.06035,
-   "id": "la-free-holiday-photoshoot-whitney-library"
-  },
-  {
    "name": "ARMOR Las Vegas Gun Show",
    "category": "Shows & Expos",
    "date": "2027-01-16",
@@ -1382,21 +1057,6 @@
    "lng": -115.20604
   },
   {
-   "name": "Mirabelli's Merry Grinchmas Celebration",
-   "category": "Holiday",
-   "place": "Mirabelli Community Center, 6200 Hargrove Ave",
-   "time": "5pm–7pm",
-   "free": false,
-   "price": "$6 per person",
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-11",
-   "note": "Ages 3+. Advance registration required.",
-   "description": "Cookie decorating, ornament making and holiday games at a City of Las Vegas community center.",
-   "id": "la-mirabellis-merry-grinchmas-celebratio-2026-12-11",
-   "lat": 36.17323,
-   "lng": -115.22704
-  },
-  {
    "name": "Reindeer Winterfest",
    "category": "Holiday",
    "place": "Cimarron Rose Community Center, 5591 N Cimarron Rd",
@@ -1409,21 +1069,6 @@
    "id": "la-reindeer-winterfest-2026-12-21",
    "lat": 36.25801,
    "lng": -115.26983
-  },
-  {
-   "name": "Christmas Classic Car Show & Toy Drive",
-   "category": "Holiday",
-   "place": "Veterans Memorial Community Center, 101 N Pavilion Center Dr",
-   "time": "9am–12pm",
-   "free": false,
-   "price": "Admission: one new, unwrapped toy",
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-12",
-   "note": "Bring a new unwrapped toy for admission.",
-   "description": "A City of Las Vegas classic car show that doubles as a holiday toy drive.",
-   "id": "la-christmas-classic-car-show-toy-drive-2026-12-12",
-   "lat": 36.17442,
-   "lng": -115.33369
   },
   {
    "name": "Unidos Por Los Niños",
@@ -1482,7 +1127,7 @@
    "time": "Exhibits Jan 12–14",
    "free": false,
    "price": "Industry only · registration required",
-   "source": "https://www.ppai.org/events/ppai-expo/",
+   "source": "https://www.ppai.org/expo/",
    "date": "2027-01-12",
    "end": "2027-01-14",
    "note": "INDUSTRY ONLY · branded merchandise trade show.",
@@ -1548,10 +1193,11 @@
    "place": "Hollywood Aquatic Center, 1550 S. Hollywood Blvd",
    "time": "5pm–8pm",
    "free": true,
-   "source": "https://familyfun.vegas/event/flick-float-at-hollywood-aquatic-center/2026-11-20/",
+   "source": "https://familyfun.vegas/event/flick-float-at-hollywood-aquatic-center/2027-01-22/",
    "rule": {
     "dates": [
-     "2026-12-18"
+     "2026-12-18",
+     "2027-01-22"
     ]
    },
    "note": "Free Friday movie nights in the heated indoor pool.",
@@ -1664,19 +1310,6 @@
    "id": "la-ready-set-glow-kids-night-out",
    "lat": 36.05532,
    "lng": -115.16336
-  },
-  {
-   "name": "A Holly Jolly Caroling Performance (East Las Vegas Library)",
-   "category": "Holiday",
-   "place": "East Las Vegas Library, 2851 E. Bonanza Rd",
-   "time": "3pm–4pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16338895",
-   "date": "2026-12-12",
-   "description": "Free festive Christmas carols by Vegas Voices, a local a cappella group.",
-   "id": "la-a-holly-jolly-caroling-performance-east",
-   "lat": 36.17371,
-   "lng": -115.11159
   },
   {
    "name": "A Holly Jolly Caroling Performance (West Charleston Library)",
@@ -1864,20 +1497,6 @@
    "why": "Strip-wide New Year's fireworks"
   },
   {
-   "id": "la-nlv-holiday-tree-lighting-liberty-park-2026-12-10",
-   "name": "North Las Vegas Holiday Tree Lighting",
-   "category": "Holiday",
-   "place": "Liberty Park at North Las Vegas City Hall, 2250 Las Vegas Blvd N",
-   "time": "4pm–5:30pm",
-   "free": true,
-   "source": "https://nlvnews.com/north-las-vegas-continues-holiday-event-lineup-following-thanksgiving-giveaways/",
-   "date": "2026-12-10",
-   "note": "Free city event.",
-   "description": "The City of North Las Vegas lights its holiday tree at Liberty Park with story time with the mayor, holiday performances, hot cocoa and an ornament-making station from the North Las Vegas Library District.",
-   "lat": 36.17433,
-   "lng": -115.13758
-  },
-  {
    "id": "la-nlv-toy-giveaway-liberty-park-2026-12-19",
    "name": "North Las Vegas Annual Toy Giveaway",
    "category": "Holiday",
@@ -1977,28 +1596,6 @@
    "lng": -114.06848
   },
   {
-   "name": "UnCommons Holiday Market",
-   "category": "Market",
-   "place": "Etho Wellness Park, UnCommons, 6880 Helen Toland St",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://uncommons.com/event/uncommons-holiday-market-2/2026-12-04/",
-   "rule": {
-    "dates": [
-     "2026-12-11",
-     "2026-12-12"
-    ]
-   },
-   "note": "Dec 4, 5, 11 and 12. Curated by Market in the Alley.",
-   "description": "Four evenings of holiday shopping at UnCommons with local artisans, live music, carolers, hot chocolate and fire pits for roasting s'mores.",
-   "know": [
-    "Dec 12 also has the New Vista Wine Walk (ticketed, benefits New Vista)."
-   ],
-   "id": "la-uncommons-holiday-market",
-   "lat": 36.06379,
-   "lng": -115.27803
-  },
-  {
    "name": "Horse-Drawn Carriage Rides at Tivoli Village",
    "category": "Holiday",
    "place": "Tivoli Village, 400 S. Rampart Blvd",
@@ -2022,19 +1619,6 @@
    "id": "la-horse-drawn-carriage-rides-at-tivoli-vil",
    "lat": 36.16657,
    "lng": -115.28628
-  },
-  {
-   "name": "Holoholo City Lights Market",
-   "category": "Market",
-   "place": "Fergusons Downtown, 1028 E. Fremont St",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/holoholo-city-lights-tickets-2004931097885",
-   "date": "2026-12-12",
-   "description": "A free holiday market inspired by Honolulu City Lights, with Hawaiian and Pacific Island food, local vendors, live music, poetry and a taiko performance.",
-   "id": "la-holoholo-city-lights-market",
-   "lat": 36.16704,
-   "lng": -115.13385
   },
   {
    "name": "A Very Merry Makeke at Silverton",
@@ -2386,6 +1970,207 @@
    "id": "la-first-day-hike-valley-of-fire-advanced-off-2027-01-01",
    "lat": 36.49885,
    "lng": -114.53412
+  },
+  {
+   "name": "Mesquite Hot Air Balloon Festival",
+   "category": "Festival",
+   "place": "Outdoor grounds, 950 W Mesquite Blvd, Mesquite",
+   "time": "Launches 7:30am; night glows Fri–Sat",
+   "free": true,
+   "source": "https://www.visitmesquite.com/event/mesquite-hot-air-balloon-festival/55126/",
+   "date": "2027-01-29",
+   "end": "2027-01-31",
+   "note": "Free to watch the balloons. Launches each morning, weather permitting.",
+   "description": "Mesquite's annual hot air balloon festival fills the morning sky with launches each day, plus Friday and Saturday evening night glows with live entertainment. The finale launch is Sunday at 7:30am.",
+   "know": [
+    "About 80 miles northeast of Las Vegas.",
+    "Launches depend on the weather."
+   ],
+   "id": "la-mesquite-hot-air-balloon-festival",
+   "lat": 36.80213,
+   "lng": -114.10088,
+   "featured": true,
+   "why": "Big annual balloon festival"
+  },
+  {
+   "name": "Makes and Models Car Meet at Auntee M's",
+   "category": "Shows & Expos",
+   "place": "Auntee M's, 4300 W Tropicana Ave",
+   "time": "9am–12pm",
+   "free": true,
+   "source": "https://motorevents.net/event/81928487-f3fd-41b7-979e-796fc01cd37b-makes-and-models-mncs8312",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "nth": [
+     1
+    ]
+   },
+   "note": "1st Saturday of each month. Free coffee; first 15 cars get a free breakfast.",
+   "description": "A monthly first-Saturday car meet at Auntee M's on West Tropicana with free coffee, raffle tickets and bonus prizes for early arrivals. All makes welcome.",
+   "id": "la-makes-and-models-car-meet-at-auntee-m-s",
+   "lat": 36.10179,
+   "lng": -115.19727
+  },
+  {
+   "name": "Las Vegas Spring Festival (Lunar New Year) Parade",
+   "category": "Festival",
+   "place": "Fremont East Entertainment District, 8th St & Fremont St",
+   "time": "11am–12pm",
+   "free": true,
+   "source": "https://www.cnyinthedesert.com/schedule",
+   "date": "2027-02-20",
+   "note": "Announcers' stage and limited bleachers at 8th & Fremont. After-party 11am–3pm at Downtown Container Park.",
+   "description": "CNY in the Desert's Lunar New Year parade rolls through the Fremont East district downtown, followed by cultural performances, a vendor showcase and dance fitness at Downtown Container Park.",
+   "know": [
+    "Free to watch.",
+    "After-party at Downtown Container Park until 3pm."
+   ],
+   "id": "la-las-vegas-spring-festival-lunar-new-year",
+   "lat": 36.1685,
+   "lng": -115.13896
+  },
+  {
+   "name": "Las Vegas RV & Overland Show",
+   "category": "Shows & Expos",
+   "place": "The Expo at World Market Center, 435 S Grand Central Pkwy",
+   "time": "Fri–Sat 9am–5pm; Sun 9am–4pm",
+   "free": false,
+   "price": "$15 online",
+   "source": "https://www.rvsupershows.com/events/las-vegas-rv-overland-show-attendee-tickets",
+   "date": "2027-03-05",
+   "end": "2027-03-07",
+   "note": "Open to the public. Cashless admission.",
+   "description": "RV Supershows brings motorhomes, travel trailers, overland rigs and camping gear to The Expo at World Market Center for a three-day public RV show.",
+   "know": [
+    "Admission is cashless."
+   ],
+   "id": "la-las-vegas-rv-overland-show",
+   "convention": true,
+   "lat": 36.1679,
+   "lng": -115.15533
+  },
+  {
+   "name": "Dice Tower West 2027",
+   "category": "Shows & Expos",
+   "place": "Westgate Las Vegas Resort, 3000 Paradise Rd",
+   "time": "Opens 8am Wed; closes 3pm Sun",
+   "free": false,
+   "price": "Multi-day badges only (3- or 5-day)",
+   "source": "https://dicetowerwest.com/faqs/",
+   "date": "2027-03-10",
+   "end": "2027-03-14",
+   "note": "Public board game convention; no single-day badges.",
+   "description": "A five-day board gaming convention at the Westgate with a huge game library, open gaming, publisher demos and tournaments. Around 3,800 gamers attend each year.",
+   "know": [
+    "Only 5-day and 3-day badges are sold."
+   ],
+   "id": "la-dice-tower-west-2027",
+   "convention": true,
+   "lat": 36.13566,
+   "lng": -115.15134
+  },
+  {
+   "name": "Bar & Restaurant Expo 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center South Hall, 3150 Paradise Rd",
+   "time": "Expo hall Tue 11am–5pm, Wed 11am–4pm",
+   "free": false,
+   "price": "Industry registration required",
+   "source": "https://www.barandrestaurantexpo.com/ncbshow-faqs",
+   "date": "2027-03-22",
+   "end": "2027-03-24",
+   "note": "INDUSTRY ONLY · for bar and restaurant professionals.",
+   "description": "The bar and restaurant industry's big Las Vegas trade show, with an expo hall of food, drink and equipment suppliers plus education sessions. Expo hall is open March 23–24.",
+   "id": "la-bar-restaurant-expo-2027-industry-only",
+   "convention": true,
+   "industry": true,
+   "lat": 36.13102,
+   "lng": -115.15018
+  },
+  {
+   "name": "Amusement Expo International 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center North Hall, 3150 Paradise Rd",
+   "time": "Trade show Mar 17–18, 10am–5pm",
+   "free": false,
+   "price": "Industry registration required",
+   "source": "https://www.amusementexpo.org/2027/Public/Enter.aspx",
+   "date": "2027-03-15",
+   "end": "2027-03-18",
+   "note": "INDUSTRY ONLY · education Mar 15–16, trade show Mar 17–18.",
+   "description": "The trade show for the arcade, bowling, family entertainment center and coin-op amusement industry, with education days followed by a two-day show floor at the LVCC.",
+   "id": "la-amusement-expo-international-2027-indust",
+   "convention": true,
+   "industry": true,
+   "lat": 36.13102,
+   "lng": -115.15018
+  },
+  {
+   "name": "Neighborhood Market DTLV",
+   "category": "Market",
+   "place": "Akin Cooperative, 1325 S Commerce St",
+   "time": "10am–3pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/neighborhood-market-dtlv-tickets-1993212260527",
+   "rule": {
+    "dow": [
+     0
+    ]
+   },
+   "note": "Every Sunday, in the back of Akin Cooperative. Under 16 with a parent or guardian.",
+   "description": "A new weekly Sunday market in the Arts District from the Market in the Alley team, set up behind Akin Cooperative with local vendors and makers.",
+   "id": "la-neighborhood-market-dtlv",
+   "lat": 36.15535,
+   "lng": -115.15508
+  },
+  {
+   "name": "Makers Hive Market at Town Square",
+   "category": "Market",
+   "place": "Town Square Las Vegas",
+   "time": "11am–4pm",
+   "free": true,
+   "source": "https://themakershivemarket.com/upcoming-markets",
+   "date": "2027-02-27",
+   "description": "The Makers Hive Market brings local small businesses, makers and eateries to Town Square for an open-air shopping day.",
+   "id": "la-makers-hive-market-at-town-square",
+   "lat": 36.06734,
+   "lng": -115.17638
+  },
+  {
+   "name": "Crossroads of the West Gun Show (February)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Motor Speedway, 7000 Las Vegas Blvd N",
+   "time": "Sat 9am–5pm; Sun 9am–3pm",
+   "free": false,
+   "price": "Tickets not yet on sale; kids 12 and under free",
+   "source": "https://www.crossroadsgunshows.com/event/las-vegas-motor-speedway-las-vegas-nv-13/",
+   "date": "2027-02-06",
+   "end": "2027-02-07",
+   "note": "One ticket covers both days.",
+   "description": "Crossroads of the West brings its gun show to Las Vegas Motor Speedway with dealers of firearms, ammunition, knives, accessories and collectibles.",
+   "id": "la-crossroads-of-the-west-gun-show-february",
+   "lat": 36.27119,
+   "lng": -115.00942
+  },
+  {
+   "name": "Black History Month Festival at Springs Preserve",
+   "category": "Festival",
+   "place": "Springs Preserve, 333 S Valley View Blvd",
+   "time": "10am–4pm",
+   "free": false,
+   "price": "Adults $9.95, kids 3–17 $4.95; 2 and under free",
+   "source": "https://www.springspreserve.org/events/?id=2161",
+   "date": "2027-02-13",
+   "note": "Tickets must be bought online in advance; all sales final. Overflow parking at Meadows Mall.",
+   "description": "Springs Preserve's annual Black History Month Festival, one of its signature special events, with performers and vendors celebrating Black history and culture.",
+   "know": [
+    "Reservations are required."
+   ],
+   "id": "la-black-history-month-festival-at-springs",
+   "lat": 36.17127,
+   "lng": -115.18986
   }
  ],
  "center": [

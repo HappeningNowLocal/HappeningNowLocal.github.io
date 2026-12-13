@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -141,25 +141,6 @@
    "lng": -115.12532
   },
   {
-   "name": "Reindeer Dash 5K",
-   "category": "Holiday",
-   "place": "Cornerstone Park",
-   "time": "10am–12pm",
-   "free": true,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT",
-   "date": "2026-12-12",
-   "note": "5K is free with registration (1-mile walk is $25). Holiday market and Santa photos after.",
-   "description": "A festive 5K fun run from Cornerstone Park along the Pittman Wash Trail; costumes and ugly holiday sweaters encouraged. Afterwards there's a holiday market and photos with Santa. The first 400 participants get a souvenir shirt and 5K runners get a finisher medal.",
-   "know": [
-    "Registration required. The 5K is free; the 1-mile walk is $25.",
-    "Packet pickup Dec 10 (10am–7pm), Dec 11 (10am–3pm), or race day 8–9:30am.",
-    "Ages 5+."
-   ],
-   "id": "he-reindeer-dash-5k",
-   "lat": 36.0372,
-   "lng": -115.053
-  },
-  {
    "name": "Water Street Holiday Artisan Fair",
    "category": "Holiday",
    "place": "Water Street Plaza",
@@ -171,7 +152,9 @@
    "description": "A free holiday artisan fair at Water Street Plaza with dozens of local makers: candles, leather goods, knitted textiles, ceramics and holiday treats. There will be hot cocoa stations and live acoustic holiday music.",
    "id": "he-water-street-holiday-artisan-fair",
    "lat": 36.03031,
-   "lng": -114.98094
+   "lng": -114.98094,
+   "featured": true,
+   "why": "Free Water Street holiday fair"
   },
   {
    "name": "Whitney Mesa Solstice Sunset Hike",
@@ -216,10 +199,12 @@
    "place": "The District at Green Valley Ranch",
    "time": "11am–4pm",
    "free": true,
-   "source": "https://shopthedistrictgvr.com/events/the-district-at-green-valley-ranch-the-makers-hive-market-946de5cf-26b1-45dc-9e4b-dd81384512e9/",
+   "source": "https://themakershivemarket.com/upcoming-markets",
    "rule": {
     "dates": [
-     "2026-12-19"
+     "2026-12-19",
+     "2027-02-20",
+     "2027-03-20"
     ]
    },
    "note": "Nov 14, Nov 28 and Dec 19. Free.",
@@ -243,34 +228,6 @@
    "id": "he-great-migratory-elf-hunt",
    "lat": 36.07868,
    "lng": -115.00119
-  },
-  {
-   "name": "Toys for Tots Fill the Truck",
-   "category": "Holiday",
-   "place": "The District at Green Valley Ranch",
-   "time": "5pm–7pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/toys-for-tots-fill-the-truck-tickets-2002825576213",
-   "date": "2026-12-10",
-   "note": "Free; bring a new unwrapped toy.",
-   "description": "Toys for Tots Fill the Truck at The District at Green Valley Ranch. Free; bring a new unwrapped toy.",
-   "id": "he-toys-for-tots-fill-the-truck",
-   "lat": 36.02129,
-   "lng": -115.08621
-  },
-  {
-   "name": "Ugly Sweater Winter Festival",
-   "category": "Holiday",
-   "place": "Paseo Vista Park, Henderson",
-   "time": "3pm–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/ugly-sweater-winter-carnival-tickets-2003936659493",
-   "date": "2026-12-12",
-   "note": "Free with registration.",
-   "description": "Ugly Sweater Winter Carnival at Paseo Vista Park, Henderson. Free with registration.",
-   "id": "he-ugly-sweater-winter-carnival",
-   "lat": 36.01819,
-   "lng": -115.09892
   },
   {
    "name": "Winter Solstice at the Bird Viewing Preserve",
@@ -326,24 +283,6 @@
    "lng": -115.04265
   },
   {
-   "name": "Friends of Henderson Libraries Used Book Sale",
-   "category": "Market",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "Fri 9am–5pm; Sat 9am–3pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/14534408",
-   "date": "2026-12-11",
-   "end": "2026-12-12",
-   "note": "Fill a bag of books for $5. Pre-sale Thu Dec 10, 5–6:30pm ($20 donation).",
-   "description": "Bargain used books from the Friends of Henderson Libraries, with a bag of books for $5 (bags provided). Shoppers who donate $20 can shop the pre-sale on Thursday evening.",
-   "know": [
-    "Pre-sale Thursday, Dec 10, 5–6:30pm with a $20 donation per shopper."
-   ],
-   "id": "he-friends-of-henderson-libraries-used-book",
-   "lat": 36.01729,
-   "lng": -115.08007
-  },
-  {
    "name": "Witches & Wizards Bash",
    "category": "Family",
    "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
@@ -356,19 +295,6 @@
    "id": "he-witches-wizards-bash",
    "lat": 36.01729,
    "lng": -115.08007
-  },
-  {
-   "name": "Lake Las Vegas Chanukah Celebration",
-   "category": "Holiday",
-   "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
-   "time": "5pm–6pm",
-   "free": true,
-   "source": "https://lakelasvegas.com/events/",
-   "date": "2026-12-10",
-   "description": "A Chanukah celebration in The Village at Lake Las Vegas.",
-   "id": "he-lake-las-vegas-chanukah-celebration",
-   "lat": 36.10308,
-   "lng": -114.92941
   },
   {
    "name": "Holiday Concert on the Lake",
@@ -400,20 +326,6 @@
    "why": "Free New Year's fireworks"
   },
   {
-   "name": "Market in the Alley at The District",
-   "category": "Market",
-   "place": "The Green at The District at Green Valley Ranch, 100 S Green Valley Pkwy",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/market-in-the-alley-in-the-green-at-the-district-at-green-valley-ranch-tickets-1985230070582",
-   "date": "2026-12-12",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "A local vendor market on The Green at The District at Green Valley Ranch, with handmade and unique finds for holiday shopping.",
-   "id": "he-market-in-the-alley-at-the-district",
-   "lat": 36.02337,
-   "lng": -115.0825
-  },
-  {
    "name": "Holiday Storytime at Galleria at Sunset",
    "category": "Family",
    "rule": {
@@ -432,20 +344,6 @@
    "lat": 36.06735,
    "lng": -115.04265,
    "id": "he-holiday-storytime-at-galleria-at-sunset"
-  },
-  {
-   "name": "Breakfast with Santa at Galleria at Sunset",
-   "category": "Holiday",
-   "date": "2026-12-12",
-   "place": "Galleria at Sunset, 1300 W Sunset Rd (restaurant space across from Red Robin)",
-   "time": "9am–11am",
-   "free": false,
-   "price": "Tickets required — see source",
-   "source": "https://www.galleriaatsunset.com/events/breakfast-with-santa-2026",
-   "description": "Galleria at Sunset's annual Breakfast with Santa, with a family breakfast, festive activities and a visit from Santa.",
-   "lat": 36.06735,
-   "lng": -115.04265,
-   "id": "he-breakfast-with-santa-at-galleria-at-sunset"
   },
   {
    "name": "Line It Up: Line Dancing for Adults",
@@ -500,7 +398,6 @@
    "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
    "rule": {
     "dates": [
-     "2026-12-09",
      "2026-12-16"
     ]
    },
@@ -514,38 +411,6 @@
    "id": "he-christmas-baking-with-bluey",
    "lat": 36.01778,
    "lng": -115.08305
-  },
-  {
-   "name": "Make a Gnome (50+)",
-   "category": "Art & Craft",
-   "place": "Downtown Senior Center, 27 E Texas Ave",
-   "time": "1:30pm–3:30pm",
-   "free": true,
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-09",
-   "note": "Free registration; $5 supply fee. Ages 50+.",
-   "description": "A new City of Henderson craft session for adults 50+: sew a garden, kitchen or Christmas gnome. Bring 1/2 yard of cotton (or 2 fat quarters) and matching thread.",
-   "know": [
-    "$5 supply fee covers stuffing and noses."
-   ],
-   "id": "he-make-a-gnome-50-2026-12-09",
-   "lat": 36.03342,
-   "lng": -114.98244
-  },
-  {
-   "name": "Naughty or Nice Gala (50+)",
-   "category": "Holiday",
-   "place": "Heritage Park Senior Facility, 300 S Racetrack Rd",
-   "time": "See site",
-   "free": false,
-   "price": "$10",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-10",
-   "note": "Ages 50+. Registration $10.",
-   "description": "A holiday dance for adults 50+ with entertainment and light refreshments. Dress in your winter finest or naughty-or-nice holiday attire.",
-   "id": "he-naughty-or-nice-gala-50-2026-12-10",
-   "lat": 36.03294,
-   "lng": -114.95156
   },
   {
    "name": "Winter Bird House Holiday Workshop",
@@ -652,32 +517,6 @@
    "lng": -115.02134
   },
   {
-   "name": "Jingle Jamboree at Church at Lake Mead",
-   "category": "Holiday",
-   "place": "Church at Lake Mead North Campus, 655 E. Lake Mead Pkwy",
-   "time": "1pm–4pm",
-   "free": true,
-   "source": "https://thecalm.org/events/christmas-2026/",
-   "date": "2026-12-12",
-   "description": "A free public holiday event with Christmas-themed trunk-or-treating, carnival games, cookie decorating, free popcorn and cocoa, and food trucks.",
-   "id": "he-jingle-jamboree-at-church-at-lake-mead",
-   "lat": 36.0672,
-   "lng": -114.95975
-  },
-  {
-   "name": "Somerset Stephanie Winter Craft Market",
-   "category": "Market",
-   "place": "Somerset Academy Stephanie Campus, Henderson",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.somersetstephanie.org/apps/news/show_news.jsp?REC_ID=1039690&id=0",
-   "date": "2026-12-12",
-   "description": "A school community holiday market with fresh food, herbs, handmade crafts and finds from student and family vendors, supporting One Voice's clean-water work.",
-   "id": "he-somerset-stephanie-winter-craft-market",
-   "lat": 36.03239,
-   "lng": -115.04696
-  },
-  {
    "name": "Noon Year's Eve Balloon Drop at Galleria at Sunset",
    "category": "Family",
    "place": "Galleria at Sunset, 1300 W Sunset Rd (Center Court)",
@@ -692,22 +531,6 @@
    "lng": -115.04239,
    "featured": true,
    "why": "Free and family-friendly"
-  },
-  {
-   "name": "Heritage Holidays at Clark County Museum",
-   "category": "Holiday",
-   "place": "Clark County Museum, 1830 S Boulder Hwy, Henderson",
-   "time": "5pm–8pm",
-   "free": true,
-   "source": "https://www.clarkcountynv.gov/news/111626-heritage-holidays",
-   "date": "2026-12-11",
-   "end": "2026-12-12",
-   "description": "The only nights you can see Heritage Street's historic homes lit up for the holidays, with strolling carolers, a kids' craft tent, Santa and hot chocolate.",
-   "id": "he-heritage-holidays-at-clark-county-museum",
-   "lat": 35.99877,
-   "lng": -114.93595,
-   "featured": true,
-   "why": "Historic homes lit up, 2 nights only"
   },
   {
    "name": "Winter Solstice Festival at the Bird Preserve",
@@ -753,7 +576,6 @@
    "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
    "rule": {
     "dates": [
-     "2026-12-10",
      "2026-12-17",
      "2026-12-19"
     ]
@@ -872,19 +694,6 @@
    "lng": -115.13898
   },
   {
-   "name": "Henderson Symphony Holiday Spectacular",
-   "category": "Holiday",
-   "place": "Coronado High School, 1001 Coronado Center Dr",
-   "time": "7pm–9pm",
-   "free": true,
-   "source": "https://hendersonsymphonynv.com/event/henderson-symphony-holiday-spectacular/",
-   "date": "2026-12-12",
-   "description": "The Henderson Symphony Orchestra's annual family holiday concert, conducted by Timothy Thomas, with carols, festive holiday songs and classical Christmas favorites. Tagged as a free performance.",
-   "id": "he-henderson-symphony-holiday-spectacular-2026-12-12",
-   "lat": 35.99512,
-   "lng": -115.11176
-  },
-  {
    "name": "Makers Hive Market at The Village",
    "category": "Market",
    "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
@@ -897,6 +706,66 @@
    "id": "he-makers-hive-market-at-the-village-2026-12-13",
    "lat": 36.10308,
    "lng": -114.92941
+  },
+  {
+   "name": "Food Truck Market Days at Cadence Crossing",
+   "category": "Food",
+   "place": "Cadence Crossing Casino, 920 N Boulder Hwy",
+   "time": "12pm–6pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/food-truck-market-days-tickets-2006548557751",
+   "date": "2027-02-28",
+   "note": "Free admission and parking. Rain or shine; dog friendly.",
+   "description": "LV Craft Shows brings food and dessert trucks, local crafters, a DJ and a kids' chalk zone to the Cadence Crossing Casino lot. Free food truck bingo can win a $15 food truck coupon.",
+   "id": "he-food-truck-market-days-at-cadence-crossi",
+   "lat": 36.0768,
+   "lng": -115.02414,
+   "featured": true,
+   "why": "Food truck festival"
+  },
+  {
+   "name": "Take Your Sweetheart to the Big Game 5K",
+   "category": "Outdoors & Nature",
+   "place": "Cornerstone Park, 1600 Wigwam Pkwy",
+   "time": "7:30am–9:30am",
+   "free": false,
+   "price": "$30 (rises after Dec 31)",
+   "source": "https://runsignup.com/Race/NV/Henderson/TakeYourSweetheartToTheBigGameForValentineSDay",
+   "date": "2027-02-14",
+   "note": "Every participant gets a T-shirt and medal. All paces welcome.",
+   "description": "A playful Valentine's, big game and Presidents' Day themed 5K at Cornerstone Park. Run, walk or stroll, then head to your game-day party.",
+   "id": "he-take-your-sweetheart-to-the-big-game-5k",
+   "lat": 36.03341,
+   "lng": -115.05015
+  },
+  {
+   "name": "Upscale Craft Sale at Heritage Senior Facility",
+   "category": "Art & Craft",
+   "place": "Heritage Park Senior Facility, 300 S Racetrack Rd",
+   "time": "9am–12pm",
+   "free": true,
+   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT",
+   "date": "2027-01-09",
+   "note": "Free admission for all ages to shop. Handmade items only; no commercial vendors.",
+   "description": "A City of Henderson craft sale where local makers sell hand-crafted items, art, jewelry and collectibles from tables at the Heritage Park Senior Facility.",
+   "id": "he-upscale-craft-sale-at-heritage-senior-fa",
+   "lat": 36.03294,
+   "lng": -114.95156
+  },
+  {
+   "name": "Kids Night Out: New Year's Resolution",
+   "category": "Family",
+   "place": "Silver Springs Recreation Center, Henderson",
+   "time": "6pm–9pm",
+   "free": false,
+   "price": "$20 resident / $23 non-resident",
+   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT",
+   "date": "2027-01-08",
+   "note": "Ages 5–12. Dinner provided; register through City of Henderson Parks & Rec.",
+   "description": "A City of Henderson kids' night out with games, creative activities and a goals-and-resolutions craft to kick off the new year. Dinner is included.",
+   "id": "he-kids-night-out-new-year-s-resolution",
+   "lat": 36.04524,
+   "lng": -115.07544
   }
  ],
  "center": [

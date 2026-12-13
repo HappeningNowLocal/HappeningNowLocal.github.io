@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -83,22 +83,6 @@
    "lng": -112.18559
   },
   {
-   "name": "Holidays at the Homestead",
-   "category": "Holiday",
-   "place": "Frontier Homestead State Park, 635 N Main St",
-   "time": "6pm–8pm",
-   "free": false,
-   "source": "https://www.duckcreekvillageinn.com/events/holidays-at-the-homestead-cedar-city-2026-12-07",
-   "price": "$4; $20 per family",
-   "date": "2026-12-07",
-   "end": "2026-12-09",
-   "note": "$4, or $20 per family.",
-   "description": "Holidays at the Homestead at Frontier Homestead State Park, 635 N Main St. $4, or $20 per family.",
-   "id": "ce-holidays-at-the-homestead",
-   "lat": 37.68838,
-   "lng": -113.06193
-  },
-  {
    "name": "Lights at the Homestead",
    "category": "Holiday",
    "place": "Frontier Homestead State Park, 635 N Main St",
@@ -170,7 +154,6 @@
    "source": "https://www.duckcreekvillageinn.com/cedar-city-events",
    "rule": {
     "dates": [
-     "2026-12-12",
      "2026-12-19"
     ]
    },
@@ -209,7 +192,6 @@
     "from": "2026-11-14",
     "until": "2027-04-03",
     "skip": [
-     "2026-12-10",
      "2026-12-25"
     ]
    },
@@ -225,20 +207,6 @@
    "lat": 37.62296,
    "lng": -112.16609,
    "id": "ce-bryce-canyon-geology-ranger-talk"
-  },
-  {
-   "name": "Winter Solstice at SUMA",
-   "category": "Holiday",
-   "date": "2026-12-12",
-   "place": "Southern Utah Museum of Art, 13 S 300 W",
-   "time": "4pm–6pm",
-   "free": true,
-   "source": "https://events.suu.edu/event/winter-solstice-5947",
-   "description": "The Southern Utah Museum of Art marks the longest nights of the year with storytelling, music performances and traditional solstice activities.",
-   "note": "Free. Soup, rolls, cookies and cider served.",
-   "lat": 37.65709,
-   "lng": -113.06635,
-   "id": "ce-winter-solstice-at-suma"
   },
   {
    "name": "Bryce Canyon Visitor Center Ranger Talk",
@@ -260,8 +228,6 @@
     "from": "2026-11-16",
     "until": "2027-04-03",
     "skip": [
-     "2026-12-09",
-     "2026-12-10",
      "2026-12-25"
     ]
    },
@@ -285,8 +251,6 @@
    "source": "https://www.theforgearts.com/event-details/santa-claus-is-coming-to-town-2026-12-12-14-00",
    "rule": {
     "dates": [
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-14"
     ]
    },
@@ -363,19 +327,6 @@
    "why": "Free nightly drive-through lights"
   },
   {
-   "name": "Spirit of Christmas Festival",
-   "category": "Holiday",
-   "place": "Stratum Real Estate, 365 S Main St, Cedar City",
-   "time": "1pm–5pm",
-   "free": true,
-   "source": "https://go-do.live/event/spirit-of-christmas-festival-stratum-real-estate-office-cedar-city-ut-b3159ae31194c915/",
-   "date": "2026-12-12",
-   "description": "The 11th annual free holiday festival on Main Street with treats, kids' crafts and visits with Santa.",
-   "id": "ce-spirit-of-christmas-festival",
-   "lat": 37.69079,
-   "lng": -113.06198
-  },
-  {
    "id": "ce-voices-votes-smithsonian-frontier-homestead-2027",
    "name": "Voices & Votes: Democracy in America (Smithsonian Exhibit)",
    "category": "Family",
@@ -437,21 +388,6 @@
    "lng": -113.06014
   },
   {
-   "name": "Holiday Hoopla: Breakfast with Santa",
-   "category": "Family",
-   "place": "Cross Hollows Event Center, 11 S Cross Hollows Dr",
-   "time": "8:30am–10:30am",
-   "free": false,
-   "price": "$10 adults; $8 kids; $32 family of 4; 2 and under free",
-   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
-   "date": "2026-12-12",
-   "note": "Limited tickets; reserve at (435) 531-9368 or (435) 233-5862. Indoors.",
-   "description": "An indoor community Christmas celebration with breakfast with Santa.",
-   "id": "ce-holiday-hoopla-breakfast-with-santa-2026-12-12",
-   "lat": 37.67786,
-   "lng": -113.10829
-  },
-  {
    "name": "Yuletide! Christmas Dance Production",
    "category": "Holiday",
    "place": "Heritage Center Theater, 105 N 100 E",
@@ -471,6 +407,61 @@
    "id": "ce-yuletide-christmas-dance-production-r",
    "lat": 37.68031,
    "lng": -113.06014
+  },
+  {
+   "name": "Bryce Canyon Winter Festival",
+   "category": "Festival",
+   "place": "Ruby's Inn, 26 S Main St, Bryce Canyon City",
+   "time": "All weekend",
+   "free": true,
+   "source": "https://www.rubysinn.com/winter-activities/",
+   "date": "2027-02-13",
+   "end": "2027-02-15",
+   "note": "Free clinics, demos and tours over Presidents' Day weekend. Held regardless of snow conditions.",
+   "description": "Ruby's Inn hosts its annual Bryce Canyon Winter Festival over Presidents' Day weekend with free cross-country ski tours and clinics, Bryce Canyon National Park programs and other winter activities.",
+   "know": [
+    "All participants must sign the festival waiver.",
+    "Detailed schedule is released closer to the date."
+   ],
+   "id": "ce-bryce-canyon-winter-festival",
+   "lat": 37.70376,
+   "lng": -113.06347,
+   "featured": true,
+   "why": "Big annual winter festival"
+  },
+  {
+   "name": "South Area Polar Plunge (Special Olympics Utah)",
+   "category": "Outdoors & Nature",
+   "place": "Lake at the Hills, Cedar City",
+   "time": "10am",
+   "free": false,
+   "price": "Fundraising registration",
+   "source": "https://charity.pledgeit.org/POLARPLUNGEUT",
+   "date": "2027-02-20",
+   "note": "Costumes encouraged. Non-plungers can join as 'chickens' from the shore.",
+   "description": "The final stop of the 2027 Special Olympics Utah Polar Plunge Series. Plungers raise money for Special Olympics Utah athletes and take a cold dip in the lake; spectators are welcome to cheer.",
+   "id": "ce-south-area-polar-plunge-special-olympics",
+   "lat": 37.66212,
+   "lng": -113.08806
+  },
+  {
+   "name": "Bryce Canyon Full Moon Hike (February)",
+   "category": "Outdoors & Nature",
+   "place": "Bryce Canyon National Park (meeting spot varies)",
+   "time": "5:30pm–6:30pm",
+   "free": false,
+   "price": "$1 Recreation.gov reservation fee; park entrance fee applies",
+   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=F97C55F8-BE6B-12F4-7452F99CC46B1CC1",
+   "date": "2027-02-20",
+   "note": "Ranger hike; reserve on Recreation.gov (released 14 and 5 days ahead).",
+   "description": "February's ranger's-choice full moon hike at sunset, from an easy rim walk to a steeper descent into the canyon.",
+   "know": [
+    "Park entrance fee applies.",
+    "Weather permitting; dress for winter cold."
+   ],
+   "id": "ce-bryce-canyon-full-moon-hike-february",
+   "lat": 37.57079,
+   "lng": -112.18559
   }
  ],
  "center": [

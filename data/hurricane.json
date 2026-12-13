@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -15,23 +15,9 @@
    "description": "The Farm's winter season with holiday lights, Christmas music and barnyard animals. Depending on the day there are Santa visits, tractor rides, slides and kid zones. Tickets are booked online by date.",
    "id": "hu-christmas-on-the-farm-2026-11-28",
    "lat": 37.12665,
-   "lng": -113.3363
-  },
-  {
-   "name": "Hurricane Valley Christmas Tree Festival",
-   "category": "Holiday",
-   "place": "Hurricane Community Center, 63 S 100 W",
-   "time": "Opens 4pm Thu Dec 10",
-   "free": true,
-   "source": "https://events.greaterzion.com/event/2026-hurricane-valley-christmas-tree-festival/",
-   "date": "2026-12-10",
-   "end": "2026-12-12",
-   "description": "Decorated Christmas trees up for auction, a bake sale, local vendors, Christmas trains, nativity displays, raffles and live entertainment, plus Santa. Proceeds benefit the Hurricane Police Department's Shop with a Cop program.",
-   "id": "hu-hurricane-valley-christmas-tree-festival-2026-12-10",
-   "lat": 37.17559,
-   "lng": -113.28952,
+   "lng": -113.3363,
    "featured": true,
-   "why": "City holiday festival"
+   "why": "Holiday lights, Santa and tractor rides"
   },
   {
    "name": "Southern Utah Market Christmas Pop-Up",
@@ -63,62 +49,18 @@
   },
   {
    "name": "Southern Utah Home Show",
-   "category": "Market",
-   "place": "Legacy Park, Hurricane",
-   "time": "See site",
+   "category": "Shows & Expos",
+   "place": "Washington County Legacy Park, 5500 W 700 S, Hurricane",
+   "time": "Fri 12pm–7pm; Sat 10am–6pm",
    "free": true,
-   "source": "https://www.eventbrite.com/e/free-southern-utah-home-show-jan-2027-tickets-1985448062602",
-   "date": "2027-01-22",
-   "end": "2027-01-24",
-   "note": "Free.",
-   "description": "Southern Utah Home Show at Legacy Park, Hurricane. Free.",
+   "source": "https://southernutahhomeshow.com/",
+   "date": "2027-02-19",
+   "end": "2027-02-20",
+   "note": "Free admission and parking; reserve a free ticket on Eventbrite.",
+   "description": "A free home and remodeling show at Washington County Legacy Park from Nationwide Expos, with local contractors for kitchens, baths, solar, roofing, windows, HVAC, pools and more. Moved from the January dates listed earlier.",
    "id": "hu-southern-utah-home-show",
    "lat": 37.16248,
    "lng": -113.41287
-  },
-  {
-   "name": "Cozy Corner Christmas Boutique",
-   "category": "Market",
-   "place": "Grafton Building, Washington County Legacy Park, 5500 W 700 S, Hurricane",
-   "time": "Fri 2pm–8pm; Sat 10am–6pm",
-   "free": true,
-   "source": "https://thelegacypark.com/events/cozy-corner-christmas-boutique-2/",
-   "date": "2026-12-11",
-   "end": "2026-12-12",
-   "note": "Free and open to the public.",
-   "description": "Two days of holiday shopping with handmade crafts, jewelry, ceramics, leather goods, candles and decor from local vendors.",
-   "id": "hu-cozy-corner-christmas-boutique",
-   "lat": 37.16248,
-   "lng": -113.41287
-  },
-  {
-   "name": "LEGO Club at Hurricane Library",
-   "category": "Family",
-   "date": "2026-12-10",
-   "place": "Hurricane Valley Library, 36 S 300 W (Community Room)",
-   "time": "4pm–5pm",
-   "free": true,
-   "source": "https://washco.libcal.com/event/17366203",
-   "description": "Kids build and create with the library's LEGO collection at the Hurricane branch of the Washington County Library.",
-   "note": "Free.",
-   "id": "hu-lego-club-at-hurricane-library",
-   "lat": 37.17565,
-   "lng": -113.29425
-  },
-  {
-   "name": "Baker's Dozen Half Marathon, Relay & 5K",
-   "category": "Outdoors & Nature",
-   "place": "Three Falls Park, 663 W 900 S, Hurricane",
-   "time": "9am start",
-   "free": false,
-   "price": "Registration fee",
-   "source": "https://runsignup.com/Race/UT/Hurricane/BakerSDozenHalfMarathonRelay5K",
-   "date": "2026-12-12",
-   "note": "Registration closes Dec 11 at 11:59pm. Spectators welcome.",
-   "description": "A flat 3.25-mile loop race in Hurricane: half marathoners run four loops, with relay and 5K options.",
-   "id": "hu-bakers-dozen-half-marathon-2026-12-12",
-   "lat": 37.16383,
-   "lng": -113.29909
   },
   {
    "name": "Red Rock Region Chocolate & Fine Foods Festival",
@@ -137,40 +79,6 @@
    "lng": -113.41287,
    "featured": true,
    "why": "Food festival"
-  },
-  {
-   "name": "Winged Wonders Birding at Sand Hollow",
-   "category": "Outdoors & Nature",
-   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
-   "time": "8am–9am",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/winged-wonders-18/",
-   "date": "2026-12-09",
-   "note": "Free; park entry required. Binoculars provided.",
-   "description": "Join a park ranger off the main boat ramp near the dam to spot some of the 250+ bird species that visit Sand Hollow, and chat with local birders. Bring a chair or blanket.",
-   "know": [
-    "The event is free; park entry fee applies."
-   ],
-   "id": "hu-winged-wonders-birding-at-sand-hollow-2026-12-09",
-   "lat": 37.10561,
-   "lng": -113.39361
-  },
-  {
-   "name": "Art of Adventure at Sand Hollow",
-   "category": "Outdoors & Nature",
-   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
-   "time": "10am–11am",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/art-of-adventure-10/",
-   "date": "2026-12-12",
-   "note": "Free; park entry required.",
-   "description": "A ranger-led nature journaling session along the water's edge. Follow the guided prompt or draw and color at your own pace.",
-   "know": [
-    "The event is free; park entry fee applies."
-   ],
-   "id": "hu-art-of-adventure-at-sand-hollow-2026-12-12",
-   "lat": 37.10561,
-   "lng": -113.39361
   },
   {
    "name": "Movie Meetup at Sand Hollow (December)",
@@ -281,7 +189,9 @@
    "note": "Fundraiser for the Utah Food Bank.",
    "description": "A one-day, two-round charity disc golf tournament benefiting the Utah Food Bank, with a custom disc for every player, hot chocolate, a hot chili lunch and a Best Chili award for cook-off contestants. Players can buy 'string' to extend throws, with all proceeds going to the food bank.",
    "lat": 37.17706,
-   "lng": -113.37647
+   "lng": -113.37647,
+   "featured": true,
+   "why": "Chili cook-off & charity disc golf"
   },
   {
    "name": "Noon Year's Eve Party at Hildale Library",
@@ -381,6 +291,34 @@
    "lat": 37.10561,
    "lng": -113.39361,
    "id": "hu-adventure-the-arts-at-sand-hollow-2027-01-09"
+  },
+  {
+   "name": "Adventure the Arts at Sand Hollow (February)",
+   "category": "Art & Craft",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
+   "time": "10am–11am",
+   "free": false,
+   "price": "Free program; park entry fee required",
+   "source": "https://stateparks.utah.gov/event/adventure-the-arts-5/",
+   "date": "2027-02-13",
+   "description": "Join a park ranger and a local guest artist to explore a new art form outdoors. All materials are provided.",
+   "id": "hu-adventure-the-arts-at-sand-hollow-februa",
+   "lat": 37.10561,
+   "lng": -113.39361
+  },
+  {
+   "name": "Full Moon Stroll at Sand Hollow (February)",
+   "category": "Outdoors & Nature",
+   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd, Hurricane",
+   "time": "6:30pm–8pm",
+   "free": false,
+   "price": "Free program; park entry fee required",
+   "source": "https://stateparks.utah.gov/event/full-moon-stroll-5/",
+   "date": "2027-02-20",
+   "description": "Chat with a park ranger about the full moon on an evening stroll along the Sand Hollow beach.",
+   "id": "hu-full-moon-stroll-at-sand-hollow-february",
+   "lat": 37.10561,
+   "lng": -113.39361
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -23,24 +23,6 @@
    "lng": -111.85249
   },
   {
-   "name": "Yule Fairs at Crone's Hollow",
-   "category": "Art & Craft",
-   "place": "Crone's Hollow, 3834 S Main St, South Salt Lake",
-   "time": "12pm–6pm",
-   "free": true,
-   "source": "https://nowplayingutah.com/event/yule-fairs-at-crones-hollow/",
-   "rule": {
-    "dates": [
-     "2026-12-12"
-    ]
-   },
-   "note": "Free; different vendors each week.",
-   "description": "A three-Saturday series of Yule vendor fairs with handcrafted goods and magical treasures from local artisans. Dec 5 brings the Holly King and Krampus; Dec 12 has a Father and Mother Yule photo booth.",
-   "id": "sl-yule-fairs-at-crone-s-hollow",
-   "lat": 40.72958,
-   "lng": -111.8911
-  },
-  {
    "name": "Bird Walk at Fielding Garr Ranch",
    "category": "Outdoors & Nature",
    "place": "Fielding Garr Ranch, Antelope Island State Park",
@@ -60,35 +42,6 @@
    "id": "sl-bird-walk-at-fielding-garr-ranch",
    "lat": 40.92508,
    "lng": -112.16893
-  },
-  {
-   "name": "Spirit of the Season at Camp Floyd",
-   "category": "Holiday",
-   "place": "Camp Floyd State Park Museum, Fairfield",
-   "time": "10am–4pm",
-   "free": false,
-   "source": "https://stateparks.utah.gov/event/spirit-of-the-season-at-camp-floyd/",
-   "price": "See source",
-   "date": "2026-12-12",
-   "note": "Holiday decorations and a Santa visit.",
-   "description": "See how the soldiers of Camp Floyd celebrated the winter holidays, tour the Commissary and the Inn decorated for the season, and visit with Santa Claus.",
-   "id": "sl-spirit-of-the-season-at-camp-floyd-2026-12",
-   "lat": 40.25247,
-   "lng": -112.09895
-  },
-  {
-   "name": "Wisdom Keepers Holiday Arts Market",
-   "category": "Art & Craft",
-   "place": "Urban Indian Center of Salt Lake, 120 W 1300 S",
-   "time": "10am–4pm",
-   "free": true,
-   "source": "https://uicsl.org/event/%f0%9f%8e%84-wisdom-keepers-holiday-arts-market-%f0%9f%8e%84/",
-   "date": "2026-12-12",
-   "note": "Free entry; donations welcome.",
-   "description": "Handcrafted art and gifts from local artisans at the Urban Indian Center of Salt Lake.",
-   "id": "sl-wisdom-keepers-holiday-arts-market",
-   "lat": 40.74166,
-   "lng": -111.90308
   },
   {
    "name": "Las Posadas Celebration",
@@ -133,21 +86,6 @@
    "lng": -111.88143
   },
   {
-   "name": "Veteran-Owned Business Holiday Market",
-   "category": "Market",
-   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
-   "time": "11am–3pm",
-   "free": true,
-   "source": "https://veterans.utah.gov/venue/mountain-america-expo-center/",
-   "date": "2026-12-12",
-   "note": "Free admission. 3rd annual; presented by Cyprus Credit Union.",
-   "description": "Utah's largest veteran-owned business holiday market, with handcrafted products, specialty foods and holiday gifts from veteran-owned businesses.",
-   "id": "sl-veteran-owned-business-holiday-market-2026-12-12",
-   "convention": true,
-   "lat": 40.5745,
-   "lng": -111.8907
-  },
-  {
    "name": "Salt Lake Home Show",
    "category": "Shows & Expos",
    "place": "Mountain America Expo Center, 9575 S State St, Sandy",
@@ -190,27 +128,12 @@
    "source": "https://slcpl.libnet.info/event/17843820",
    "rule": {
     "dates": [
-     "2026-12-10",
      "2026-12-14"
     ]
    },
    "note": "Free. Nov 30: Orem High Acapella Choir, then Lehi Jr. High Handbell Choir · Dec 10: Skyridge High Singers · Dec 14: Skyridge High Handbell Choir.",
    "description": "A City Library holiday tradition: visiting school choirs and handbell ensembles perform short concerts of seasonal music in the Main Library's Urban Room.",
    "id": "sl-holiday-choir-handbell-concerts-main-library",
-   "lat": 40.76069,
-   "lng": -111.88389
-  },
-  {
-   "name": "Gingerbread Jamboree",
-   "category": "Family",
-   "place": "Salt Lake City Main Library, 210 E 400 S",
-   "time": "10:15am–11am",
-   "free": true,
-   "source": "https://slcpl.libnet.info/event/17789511",
-   "date": "2026-12-12",
-   "note": "Space limited. Also at branches Dec 1 (Anderson-Foothill), Dec 4 (Day-Riverside), Dec 5 (Chapman), Dec 9 (Sprague), Dec 16 (Marmalade), Dec 17 (Sweet), Dec 18 (Glendale).",
-   "description": "A cookie-themed library storytime where kids decorate their own gingerbread person; cookies and supplies provided.",
-   "id": "sl-gingerbread-jamboree-2026-12-12",
    "lat": 40.76069,
    "lng": -111.88389
   },
@@ -316,22 +239,6 @@
    "lng": -111.85246
   },
   {
-   "name": "Always Queer Holiday Market (December)",
-   "category": "Market",
-   "place": "Under the Umbrella Bookstore & Café, Salt Lake City",
-   "time": "12pm–5pm",
-   "free": true,
-   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
-   "date": "2026-12-12",
-   "description": "A holiday market of local queer makers and creatives at Under the Umbrella.",
-   "know": [
-    "Masks are required."
-   ],
-   "id": "sl-always-queer-holiday-market-december",
-   "lat": 40.76475,
-   "lng": -111.90574
-  },
-  {
    "name": "Temple Square Christmas Lights",
    "category": "Holiday",
    "place": "Temple Square, 50 N Temple, Salt Lake City",
@@ -420,10 +327,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-13",
      "2026-12-14",
      "2026-12-15",
@@ -601,6 +504,58 @@
    "lat": 41.0279,
    "lng": -112.25052,
    "id": "sl-first-day-hike-antelope-island-2027-01-01"
+  },
+  {
+   "name": "Daybreak Polar Plunge (Special Olympics Utah)",
+   "category": "Outdoors & Nature",
+   "place": "Daybreak Pool, South Jordan",
+   "time": "10am",
+   "free": false,
+   "price": "Fundraising registration",
+   "source": "https://charity.pledgeit.org/POLARPLUNGEUT",
+   "date": "2027-01-16",
+   "note": "Costumes encouraged. Non-plungers can join as 'chickens' from the shore.",
+   "description": "The kickoff of the 2027 Special Olympics Utah Polar Plunge Series. Teams raise money for Special Olympics Utah athletes, then take a cold plunge; spectators welcome.",
+   "id": "sl-daybreak-polar-plunge-special-olympics-u",
+   "lat": 40.55307,
+   "lng": -112.00746
+  },
+  {
+   "name": "The Stadium Polar Plunge at America First Field",
+   "category": "Outdoors & Nature",
+   "place": "America First Field, 9256 S State St, Sandy",
+   "time": "6pm",
+   "free": false,
+   "price": "Fundraising registration",
+   "source": "https://charity.pledgeit.org/POLARPLUNGEUT",
+   "date": "2027-01-28",
+   "note": "After-hours plunge under the stadium lights with music and costumes.",
+   "description": "An evening Special Olympics Utah Polar Plunge under the lights at America First Field, with music and costumes. Funds support Special Olympics Utah athletes.",
+   "id": "sl-the-stadium-polar-plunge-at-america-firs",
+   "lat": 40.58296,
+   "lng": -111.89329
+  },
+  {
+   "name": "DinoFest: Rise of the Raptors",
+   "category": "Family",
+   "place": "Natural History Museum of Utah, 301 Wakara Way",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "Free with museum admission; workshops extra",
+   "source": "https://nhmu.utah.edu/events/dinofest-rise-raptors-saturday",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "note": "11th annual DinoFest. Workshop tickets can't be bought onsite.",
+   "description": "The Natural History Museum of Utah's 11th annual DinoFest explores Utahraptor and its relatives, with rare access to the paleo prep lab and collections, guided tours, scientists on hand and a taco food truck outside.",
+   "know": [
+    "Museum members get in free.",
+    "Register ahead for paid workshops."
+   ],
+   "id": "sl-dinofest-rise-of-the-raptors",
+   "lat": 40.76411,
+   "lng": -111.82261,
+   "featured": true,
+   "why": "Big annual museum festival"
   }
  ],
  "center": [

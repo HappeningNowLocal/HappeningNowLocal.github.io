@@ -1,23 +1,7 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
-  {
-   "name": "Springdale Light Parade & Sweets Social",
-   "category": "Holiday",
-   "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
-   "time": "7pm–8:30pm",
-   "free": true,
-   "source": "https://sgwom.com/events/springdale-light-parade-and-sweets-social-2026/",
-   "date": "2026-12-11",
-   "note": "Parade travels SR-9 from Canyon Springs Rd to the Canyon Community Center.",
-   "description": "Springdale's lighted holiday parade ends at the Canyon Community Center with a Sweets Social and photos with Mr. & Mrs. Claus.",
-   "id": "zi-springdale-light-parade-sweets-social",
-   "lat": 37.19539,
-   "lng": -112.99831,
-   "featured": true,
-   "why": "Town's signature holiday event"
-  },
   {
    "name": "Springdale New Year's Eve Celebration",
    "category": "Holiday",
@@ -75,7 +59,6 @@
    "source": "https://suindependent.com/holidays-at-the-bumbleberry-features-movies-karaoke-and-a-joshua-creek-christmas/",
    "rule": {
     "dates": [
-     "2026-12-11",
      "2026-12-19"
     ]
    },
@@ -83,7 +66,9 @@
    "description": "The Bumbleberry Inn's theater in Springdale screens free holiday movies on three December evenings, plus a free Christmas karaoke night.",
    "id": "zi-bumbleberry-free-christmas-movies",
    "lat": 37.18861,
-   "lng": -112.99911
+   "lng": -112.99911,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Zion Canyon Visitor Center Ranger Talk",
@@ -94,13 +79,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=65F7188C-ECEC-F9B9-5BA9F29D6C48E50E",
    "rule": {
     "dates": [
-     "2026-12-06",
-     "2026-12-07",
-     "2026-12-08",
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-13",
      "2026-12-14",
      "2026-12-15",
@@ -162,20 +140,6 @@
    "why": "Free daily ranger talks in Zion"
   },
   {
-   "id": "zi-james-palmer-piano-recital-2026-12-10",
-   "name": "James Palmer Piano Recital with Composer Sam Wu",
-   "category": "Movies & Music",
-   "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://sgwom.com/events/james-palmer-piano-recital-with-composer-sam-wu-2026/",
-   "date": "2026-12-10",
-   "note": "Free; presented by Z-Arts.",
-   "description": "Award-winning pianist James Palmer plays music depicting America's social and physical landscapes, ending with the world premiere of a piece by former Zion Artist in Residence Sam Wu. Free and open to everyone.",
-   "lat": 37.19539,
-   "lng": -112.99831
-  },
-  {
    "name": "Carlos y Charlos at Canyon Community Center",
    "category": "Movies & Music",
    "place": "Canyon Community Center, 126 Lion Blvd, Springdale",
@@ -221,6 +185,49 @@
    "id": "zi-ranger-led-meteor-shower-program-2026-12-13",
    "lat": 37.20447,
    "lng": -112.98111
+  },
+  {
+   "name": "Zion Canyon Visitor Center Ranger Talk (Feb–Mar)",
+   "category": "Outdoors & Nature",
+   "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
+   "time": "10:30am, 1pm and 2:30pm (30 min)",
+   "free": true,
+   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=660673B7-9A1B-6ED1-2DD0B6B94D4EEC4B",
+   "date": "2027-02-13",
+   "end": "2027-03-06",
+   "note": "Free; park entrance fee applies.",
+   "description": "Short outdoor ranger talks by the shuttle stop on geology, wildlife, plants or human history, now three times a day. No two talks are the same.",
+   "id": "zi-zion-canyon-visitor-center-ranger-talk-f",
+   "lat": 37.20012,
+   "lng": -112.98686
+  },
+  {
+   "name": "Story Time with Santa at Springdale Library",
+   "category": "Family",
+   "place": "Springdale Library, 126 Lion Blvd, Springdale",
+   "time": "4pm",
+   "free": true,
+   "source": "https://springdalesun.com/events",
+   "date": "2026-12-22",
+   "note": "Bring a letter for Santa; cookie decorating afterward.",
+   "description": "Kids can bring their letters to Santa at the Springdale Library's holiday story time, then stay for cookie decorating.",
+   "id": "zi-story-time-with-santa-at-springdale-libr",
+   "lat": 37.19539,
+   "lng": -112.99831
+  },
+  {
+   "name": "Springdale Library Paint Night",
+   "category": "Art & Craft",
+   "place": "Springdale Library, 126 Lion Blvd, Springdale",
+   "time": "5pm",
+   "free": true,
+   "source": "https://springdalesun.com/events",
+   "date": "2026-12-17",
+   "note": "Adults 18+. All materials provided; space is limited, register at (435) 772-3676.",
+   "description": "A free adult paint night at the Springdale Library with all materials provided.",
+   "id": "zi-springdale-library-paint-night",
+   "lat": 37.19539,
+   "lng": -112.99831
   }
  ],
  "center": [

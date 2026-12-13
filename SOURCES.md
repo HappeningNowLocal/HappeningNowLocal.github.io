@@ -545,3 +545,31 @@ Notes from 2026-12-06 (scheduled refresh): No dead sources removed. Eventbrite c
 | Las Vegas | https://www.park-finder.com/ | Aggregator; confirm with organizer |
 
 Notes from 2026-12-09 (scheduled refresh): No dead sources removed. The carsandcoffeeevents Celebrity Cars & Coffee URL is dead; switched to the carshowcollective.com page. Utah State Parks event slugs change between refreshes (the Sand Hollow cleanup moved from -10 to -14), so re-check the source URLs. The Story Time Trains museum URL now 404s; not re-added. The Cedar City Arts Council Winter Arts Social "Jan 12, 2027" listing copies the 2026 post and is not confirmed. San Diego Tết Festival: sdtet.com says Feb 12–14, sandiego.org says Feb 5–7; not added. lake.com lists Havasu Winterfest as Jan 30–31, which is wrong (official: Feb 6–7). parks.ca.gov First Day Hikes pages are JS-only. bouldercitysbest.com mirrors the chamber feed; confirm with organizer.
+
+## Added 2026-12-13 (Dec 13, 2026 scheduled refresh)
+
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://www.connecthenderson.com/event-list | Discover Henderson event list (Water Street bars, Chicken N Pickle, Lee's Family Forum); mostly bar nights, check each |
+| Henderson | https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT | City of Henderson Parks & Rec special events (craft sales, kids nights out) |
+| Las Vegas | https://www.springspreserve.org/events/ | Springs Preserve signature festivals (Black History Month Festival, etc.) |
+| Las Vegas | https://www.visitmesquite.com/ | Mesquite event calendar (Hot Air Balloon Festival) |
+| Las Vegas | https://www.rvsupershows.com/ | Las Vegas RV & Overland Show (public consumer show) |
+| Las Vegas | https://dicetowerwest.com/ | Dice Tower West board game convention (Westgate) |
+| Las Vegas | https://www.barandrestaurantexpo.com/ | Bar & Restaurant Expo, LVCC (industry) |
+| Las Vegas | https://www.amusementexpo.org/ | Amusement Expo International, LVCC (industry) |
+| Las Vegas | https://eventing.ing/ | Eventbrite mirror; open the linked Eventbrite page and use that as source |
+| Cedar City | https://www.rubysinn.com/winter-activities/ | Bryce Canyon Winter Festival dates |
+| Cedar City / Salt Lake City | https://charity.pledgeit.org/POLARPLUNGEUT | Special Olympics Utah Polar Plunge series (all Utah stops) |
+| Salt Lake City | https://nhmu.utah.edu/events | Natural History Museum of Utah (DinoFest) |
+| Phoenix | https://www.phxfoodfair.com/ | Phoenix Food Fair (Lunar New Year edition, Tempe) |
+| Phoenix | https://www.scottsdaleshow.com/ | Scottsdale Arabian Horse Show & Shopping Expo |
+| Los Angeles | https://www.lachinesechamber.org/events | Golden Dragon Parade (Chinese Chamber of Commerce LA) |
+| San Diego | https://www.sandiegoalphas.com/mlk-parade | Official San Diego MLK Parade organizer page (use over dosd.com) |
+| San Diego | https://www.eventbrite.com/o/little-saigon-san-diego | SD Lunar New Year Festival (Little Saigon San Diego) |
+| Lake Havasu City | https://havasuhappens.com/coming-up/ | Local aggregator with dated listings (car meets, rodeo, swap meets); confirm with organizer when possible |
+| Lake Havasu City | https://callingallcontestants.com/ | Q's & Brews Bighorn BBQ (KCBS state championship) details |
+| Hurricane | https://southernutahhomeshow.com/ | Southern Utah Home Show (Legacy Park) |
+| All | https://bbqdb.co/events | BBQ competition aggregator (KCBS, FBA, LFCA); confirm on organizer page |
+
+Notes from 2026-12-13 (scheduled refresh): No dead sources removed. Southern Utah Home Show moved from Jan 22–24 to Feb 19–20, 2027 (fixed). San Diego MLK Parade: the organizer (sandiegoalphas.com) now lists Sat Jan 16, 10am on Sixth Ave in Balboa Park; dosd.com still shows Sun Jan 17 at Waterfront Park (fixed to the organizer's date). The Henderson YMCA "Rise Against Hunger MLK Day" page in search results is Henderson, NC, not NV; skip it. LA Golden Dragon Parade Feb 13 confirmed on lachinesechamber.org. Lee's Family Forum calendar is mostly pro/minor-league sports; skip.

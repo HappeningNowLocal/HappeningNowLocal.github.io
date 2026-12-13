@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "center": [
   34.4839,
   -114.3225
@@ -15,10 +15,6 @@
    "source": "https://www.golakehavasu.com/events/12-days-of-christmas/",
    "rule": {
     "dates": [
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11",
-     "2026-12-12",
      "2026-12-16",
      "2026-12-17",
      "2026-12-18",
@@ -35,44 +31,6 @@
    "id": "lh-havasu-12-days-of-christmas",
    "lat": 34.4703,
    "lng": -114.349
-  },
-  {
-   "name": "Lake Havasu Dock Glow",
-   "category": "Holiday",
-   "place": "Bridgewater Channel, 422 English Village, Lake Havasu City, AZ",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/annual-event-calendar/boat-parade/",
-   "date": "2026-12-11",
-   "note": "Lake Havasu City, AZ, about 150 miles from Las Vegas. Times are shown in Las Vegas (Pacific) time; local Arizona time is 1 hour later. 5–9pm Arizona time. See the lit parade boats up close; donations accepted for a local charity.",
-   "description": "The night before the Boat Parade of Lights, view the glowing boats in the marina, meet their captains, and browse local vendors.",
-   "know": [
-    "This is in Lake Havasu City, Arizona, about 150 miles south of Las Vegas.",
-    "Arizona is 1 hour ahead of Las Vegas this time of year; the time shown is Las Vegas time."
-   ],
-   "id": "lh-havasu-dock-glow",
-   "lat": 34.4717,
-   "lng": -114.3473
-  },
-  {
-   "name": "Lake Havasu Boat Parade of Lights",
-   "category": "Holiday",
-   "place": "Bridgewater Channel at London Bridge, Lake Havasu City, AZ",
-   "time": "5pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/annual-event-calendar/boat-parade/",
-   "date": "2026-12-12",
-   "note": "Lake Havasu City, AZ, about 150 miles from Las Vegas. Times are shown in Las Vegas (Pacific) time; local Arizona time is 1 hour later. Parade at 6pm Arizona time. Free to watch.",
-   "description": "The 45th annual Parade of Lights sends 100+ lit boats through the Bridgewater Channel and under the London Bridge.",
-   "know": [
-    "This is in Lake Havasu City, Arizona, about 150 miles south of Las Vegas.",
-    "Arizona is 1 hour ahead of Las Vegas this time of year; the time shown is Las Vegas time."
-   ],
-   "id": "lh-havasu-boat-parade-of-lights",
-   "lat": 34.4717,
-   "lng": -114.3473,
-   "featured": true,
-   "why": "Big annual boat parade"
   },
   {
    "name": "Buses by the Bridge",
@@ -210,20 +168,6 @@
    "lng": -114.35696
   },
   {
-   "name": "Christmas Market & Pet Adoption Event at The Views",
-   "category": "Market",
-   "date": "2026-12-12",
-   "place": "The Views at Lake Havasu, 2110 Swanson Ave",
-   "time": "9am–2pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/christmas-market-adoption-event-at-the-views-at-lake-havasu/",
-   "description": "The Views partners with the Western Arizona Humane Society for a holiday vendor market with unique gifts, plus adoptable pets looking for homes.",
-   "note": "Free entry.",
-   "id": "lh-christmas-market-pet-adoption-event-at-the-views",
-   "lat": 34.47309,
-   "lng": -114.32508
-  },
-  {
    "name": "The Gathering Car Show and Swap Meet (January)",
    "category": "Shows & Expos",
    "place": "Havasu 95 Speedway, 7260 Dub Campbell Pkwy",
@@ -236,23 +180,6 @@
    "id": "lh-the-gathering-car-show-and-swap-meet--2027-01-09",
    "lat": 34.44604,
    "lng": -114.24874
-  },
-  {
-   "name": "Lake Havasu City Community Dinner",
-   "category": "Holiday",
-   "place": "Lake Havasu Aquatic Center, 100 Park Ave",
-   "time": "Seatings 4pm–5:30pm and 6pm–7:30pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/lake-havasu-city-community-dinner/",
-   "date": "2026-12-11",
-   "note": "Free annual holiday dinner, two seatings.",
-   "description": "Lake Havasu City's annual free community holiday dinner at the Aquatic Center.",
-   "know": [
-    "Call 928-453-8686 for details."
-   ],
-   "id": "lh-lake-havasu-city-community-dinner-2026-12-11",
-   "lat": 34.46348,
-   "lng": -114.33667
   },
   {
    "name": "Pickleball & Pancakes",
@@ -268,23 +195,6 @@
    "id": "lh-pickleball-pancakes-2026-12-24",
    "lat": 34.46348,
    "lng": -114.33667
-  },
-  {
-   "name": "Gingerbread House Workshop at the Library",
-   "category": "Family",
-   "place": "Lake Havasu City Library, 1770 N. McCulloch Blvd",
-   "time": "9:30am–11am or 2:30pm–4pm",
-   "free": true,
-   "source": "https://www.trumba.com/calendars/Havasu?trumbaEmbed=view%3Devent%26eventid%3D209510307",
-   "date": "2026-12-12",
-   "description": "Free family gingerbread-house sessions for kids 18 and under at the Mohave County Library's Lake Havasu City branch.",
-   "know": [
-    "Pre-registration required: call 928-453-0718.",
-    "Children under 10 need an adult."
-   ],
-   "id": "lh-gingerbread-house-workshop-at-the-librar",
-   "lat": 34.47381,
-   "lng": -114.34461
   },
   {
    "name": "Missing Gingerbread People Hunt",
@@ -359,8 +269,6 @@
    "source": "https://www.golakehavasu.com/events/holiday-craft-classes-at-the-aquatic-center/",
    "rule": {
     "dates": [
-     "2026-12-08",
-     "2026-12-09",
      "2026-12-15",
      "2026-12-16",
      "2026-12-29",
@@ -503,6 +411,98 @@
    "id": "lh-first-day-hike-cattail-cove-state-park-2027-01-01",
    "lat": 34.36115,
    "lng": -114.16832
+  },
+  {
+   "name": "Cruizin' Lake Havasu Car Meet",
+   "category": "Shows & Expos",
+   "place": "Rotary Park, 1400 S Smoketree Ave",
+   "time": "10am–about noon",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "rule": {
+    "dow": [
+     0
+    ],
+    "nth": [
+     1
+    ],
+    "until": "2027-05-31"
+   },
+   "note": "1st Sunday of each month, October through May. Parking lot north of the restrooms, near the cabanas.",
+   "description": "A casual first-Sunday car meet by the lake at Rotary Park. Bring any cool ride or just come look; free for participants and spectators.",
+   "id": "lh-cruizin-lake-havasu-car-meet",
+   "lat": 34.46767,
+   "lng": -114.33992
+  },
+  {
+   "name": "Havasu 95 Speedway Automotive Swap Meet & Car Show",
+   "category": "Shows & Expos",
+   "place": "Havasu 95 Speedway, SARA Park, 7260 Dub Campbell Pkwy",
+   "time": "See organizer",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "rule": {
+    "dates": [
+     "2027-01-09",
+     "2027-02-20"
+    ]
+   },
+   "note": "Times and admission not listed yet; check with the speedway.",
+   "description": "An automotive swap meet and car show at Havasu 95 Speedway in SARA Park, with parts vendors and show cars.",
+   "id": "lh-havasu-95-speedway-automotive-swap-meet",
+   "lat": 34.44207,
+   "lng": -114.25241
+  },
+  {
+   "name": "The Real Sandbox Show",
+   "category": "Family",
+   "place": "SARA Park Rodeo Grounds, 1799 S McCulloch Blvd",
+   "time": "Fri 3–7pm; Sat 8am–6pm",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-01-22",
+   "end": "2027-01-23",
+   "note": "2nd annual. Free for spectators.",
+   "description": "A family show of heavy equipment and historic trucks with touch-a-truck fun and skilled-trades displays at the SARA Park rodeo grounds.",
+   "id": "lh-the-real-sandbox-show",
+   "lat": 34.45368,
+   "lng": -114.2646
+  },
+  {
+   "name": "Grand Canyon Rodeo & Delbert Days",
+   "category": "Family",
+   "place": "SARA Park Rodeo Grounds, 7206 Dub Campbell Pkwy",
+   "time": "Gates 10am; rodeo 1–4pm",
+   "free": false,
+   "price": "GA $15 (16+); 15 and under free; reserved $25",
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "description": "A Grand Canyon Rodeo Association rodeo at SARA Park with bull riding and barrel racing, plus kids' Delbert Days activities.",
+   "id": "lh-grand-canyon-rodeo-delbert-days",
+   "lat": 34.44207,
+   "lng": -114.25241
+  },
+  {
+   "name": "Q's & Brews Bighorn BBQ Competition",
+   "category": "Food",
+   "place": "164 Sunray Dr, Lake Havasu City",
+   "time": "10am–5pm",
+   "free": false,
+   "price": "See organizer for tasting tickets",
+   "source": "https://callingallcontestants.com/contest/2027-qs-brews-bighorn-bbq-competition/",
+   "date": "2027-02-19",
+   "end": "2027-02-20",
+   "note": "KCBS-sanctioned Arizona state championship. Tasting event benefits Hospice of Havasu.",
+   "description": "A KCBS-sanctioned state championship BBQ competition in Lake Havasu City. The public tasting event benefits Hospice of Havasu.",
+   "know": [
+    "BBQ teams compete for a state title."
+   ],
+   "id": "lh-q-s-brews-bighorn-bbq-competition",
+   "lat": 34.48102,
+   "lng": -114.3257,
+   "featured": true,
+   "why": "BBQ festival"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-09",
+ "checked": "2026-12-13",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -56,35 +56,6 @@
    "lng": -118.25883
   },
   {
-   "name": "Marina del Rey Holiday Boat Parade",
-   "category": "Holiday",
-   "place": "Burton Chace Park, 13650 Mindanao Way",
-   "time": "4pm–8pm (parade 6pm)",
-   "free": true,
-   "source": "https://beaches.lacounty.gov/holidayboatparade/",
-   "date": "2026-12-12",
-   "note": "Rain or shine.",
-   "description": "The 64th annual parade of decorated boats, with carolers, food trucks, a photo booth and kids' art corner in Burton Chace Park and a light show at 5:45 p.m.",
-   "id": "lac-marina-del-rey-holiday-boat-parade-2026-12",
-   "lat": 33.97819,
-   "lng": -118.44316,
-   "featured": true,
-   "why": "Big annual boat parade"
-  },
-  {
-   "name": "Redondo Beach Pier Holiday Celebration",
-   "category": "Holiday",
-   "place": "Fisherman's Wharf, Redondo Beach Pier",
-   "time": "1pm–4pm",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-12",
-   "description": "A free afternoon with a holiday concert, carolers, crafts, a photo station and a Candy Cane Lane treat hunt.",
-   "id": "lac-redondo-beach-pier-holiday-celebration-202",
-   "lat": 33.83973,
-   "lng": -118.39266
-  },
-  {
    "name": "Manhattan Beach Holiday Fireworks",
    "category": "Holiday",
    "place": "Manhattan Beach Pier",
@@ -110,23 +81,6 @@
    "id": "lac-l-a-county-holiday-celebration-2026-12-20",
    "lat": 34.05661,
    "lng": -118.24892
-  },
-  {
-   "name": "Winter Festival Toy Distribution & Health Fair",
-   "category": "Holiday",
-   "place": "Salt Lake Park, 3401 E Florence Ave, Huntington Park",
-   "time": "8am–1pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/toy-distribution-health-fair-distribucion-de-juguetes-y-feria-de-salud-tickets-1998514732363",
-   "date": "2026-12-12",
-   "note": "Free; one toy per child, child must be present.",
-   "description": "A free bilingual winter festival with toy giveaways for kids, health screenings, haircuts, kids' activities, raffles and pantry distribution.",
-   "know": [
-    "Haircuts limited to the first 200 people."
-   ],
-   "id": "lac-winter-festival-toy-distribution-health-eb",
-   "lat": 33.97263,
-   "lng": -118.20579
   },
   {
    "name": "Unique Markets Holiday Market",
@@ -615,6 +569,22 @@
    "id": "lac-first-saturdays-at-leimert-park-village-2027-01-02",
    "lat": 34.00426,
    "lng": -118.33151
+  },
+  {
+   "name": "128th Golden Dragon Parade",
+   "category": "Festival",
+   "place": "Chinatown, Los Angeles",
+   "time": "1pm–4pm",
+   "free": true,
+   "source": "https://www.lachinesechamber.org/events/golden-dragon/2027/parade",
+   "date": "2027-02-13",
+   "note": "Free to watch along the route.",
+   "description": "The Chinese Chamber of Commerce of Los Angeles hosts its 128th annual Golden Dragon Parade through Chinatown for the Lunar New Year, with floats, dragon and lion dancers, marching bands and community groups.",
+   "id": "lac-128th-golden-dragon-parade",
+   "lat": 34.06384,
+   "lng": -118.23587,
+   "featured": true,
+   "why": "Big annual parade"
   }
  ],
  "center": [
