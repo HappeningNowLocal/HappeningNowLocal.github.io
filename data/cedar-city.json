@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Festival City Christmas Market",
@@ -129,23 +129,6 @@
    "lng": -112.834
   },
   {
-   "name": "86th Annual Handel's Messiah",
-   "category": "Holiday",
-   "place": "Heritage Center Theater, 105 N 100 East",
-   "time": "7:30pm",
-   "free": true,
-   "source": "https://www.ksl.com/events/details/596957",
-   "date": "2026-12-13",
-   "end": "2026-12-14",
-   "note": "Free, but tickets are required.",
-   "description": "The Orchestra of Southern Utah and community singers perform Handel's Messiah in Cedar City's long-running holiday tradition.",
-   "id": "ce-86th-annual-handel-s-messiah",
-   "lat": 37.68031,
-   "lng": -113.06014,
-   "featured": true,
-   "why": "Long-running annual tradition"
-  },
-  {
    "name": "Parowan Winter Wonderland Chamber Nights",
    "category": "Holiday",
    "place": "Parowan Main Street Park",
@@ -242,25 +225,6 @@
    "lng": -112.1696
   },
   {
-   "name": "Santa Claus Is Coming to Town (The Forge)",
-   "category": "Family",
-   "place": "The Forge at Cedar Fun Center, 170 E Fiddlers Canyon Rd",
-   "time": "7pm (Dec 12 matinee 2pm)",
-   "free": false,
-   "price": "Tickets online",
-   "source": "https://www.theforgearts.com/event-details/santa-claus-is-coming-to-town-2026-12-12-14-00",
-   "rule": {
-    "dates": [
-     "2026-12-14"
-    ]
-   },
-   "note": "Runs Dec 5–19 (6 performances); listed dates confirmed, check site for the rest.",
-   "description": "A family holiday stage show with music and audience participation: three mischievous elves help a Christmas skeptic discover what the season is really about.",
-   "id": "ce-forge-santa-claus-is-coming-to-town",
-   "lat": 37.71184,
-   "lng": -113.05919
-  },
-  {
    "name": "Bryce Canyon Full Moon Hike (January)",
    "category": "Outdoors & Nature",
    "place": "Bryce Canyon National Park (meeting spot varies)",
@@ -297,12 +261,12 @@
    "name": "Brian Head New Year's Eve Torchlight Parade & Fireworks",
    "category": "Holiday",
    "place": "Giant Steps base area, Brian Head Resort, 329 S Hwy 143, Brian Head",
-   "time": "Torchlight 6:15pm; fireworks 6:30pm",
+   "time": "6pm–7pm",
    "free": true,
-   "source": "https://suindependent.com/brian-head-resort-opens-giant-steps-express-lift-adds-new-terrain/",
+   "source": "https://www.brianhead.com/event/new-years-eve-torchlight-parade-fireworks/",
    "date": "2026-12-31",
-   "note": "Free to watch from the Giant Steps base area.",
-   "description": "Brian Head ski instructors and patrol carry torches down the mountain to the Giant Steps base area, followed by fireworks to ring in the new year.",
+   "note": "Free. Best views from the Giant Steps patio and base area.",
+   "description": "Watch the torchlight parade descend toward the Giant Steps base at Brian Head Resort, then a fireworks display put on with the Town of Brian Head Fire Department.",
    "id": "ce-brian-head-new-years-eve-torchlight-p-2026-12-31",
    "lat": 37.7019,
    "lng": -112.8504,
@@ -462,6 +426,20 @@
    "id": "ce-bryce-canyon-full-moon-hike-february",
    "lat": 37.57079,
    "lng": -112.18559
+  },
+  {
+   "name": "Ski with Santa at Brian Head",
+   "category": "Holiday",
+   "place": "Brian Head Resort (Navajo base), Brian Head",
+   "time": "9:30am–2pm",
+   "free": true,
+   "price": "Free photo; lift ticket needed to ride",
+   "source": "https://www.brianhead.com/event/ski-with-santa/",
+   "date": "2026-12-25",
+   "description": "Christmas Day at Brian Head: kids can get a photo with Santa at Navajo late morning, then try to find him riding the chairs in the afternoon. The first guests to catch him on Chairs 1 and 2 win a prize coupon.",
+   "id": "ce-ski-with-santa-at-brian-head",
+   "lat": 37.7019,
+   "lng": -112.8504
   }
  ],
  "center": [

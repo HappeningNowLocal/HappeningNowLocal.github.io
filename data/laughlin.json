@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Graham Cracker Cottages",
@@ -63,26 +63,6 @@
    "why": "BBQ festival"
   },
   {
-   "name": "SNORE Rage at the River Off-Road Race",
-   "category": "Outdoors & Nature",
-   "place": "Laughlin Events Park (spectator pits off Bruce Woodbury Dr)",
-   "time": "All day",
-   "free": true,
-   "source": "https://www.snoreracing.net/",
-   "date": "2026-12-11",
-   "end": "2026-12-13",
-   "note": "Free for spectators. Bring sun and ear protection and closed-toe shoes.",
-   "description": "Southern Nevada Off Road Enthusiasts' season-ending desert race (Riverside Hotel Rage at the River) with trucks, buggies and UTVs racing the Laughlin desert course.",
-   "know": [
-    "Spectator info: https://www.festivalsinamerica.com/festival/snore-maxxis-tires-rage-at-the-river-laughlin"
-   ],
-   "id": "lg-snore-rage-at-the-river-2026-12",
-   "lat": 35.15375,
-   "lng": -114.60252,
-   "featured": true,
-   "why": "Season-ending desert off-road race"
-  },
-  {
    "name": "Oatman Christmas Bush Decorating",
    "category": "Holiday",
    "place": "Oatman Hwy / Main Street, Oatman, AZ",
@@ -114,21 +94,6 @@
    "id": "lau-new-year-s-eve-storytime-celebration",
    "lat": 35.14551,
    "lng": -114.62487
-  },
-  {
-   "id": "lau-15th-christmas-tree-silent-auction-2026",
-   "name": "15th Annual Christmas Tree Silent Auction",
-   "category": "Holiday",
-   "place": "Aquarius Casino Resort, Laughlin",
-   "time": "During resort hours",
-   "free": true,
-   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
-   "date": "2026-11-29",
-   "end": "2026-12-15",
-   "note": "Also at Edgewater Casino Resort. Benefits Feed A Family.",
-   "description": "Nine uniquely themed, fully decorated Christmas trees (Polar Express, Wizard of Oz, Mickey Mouse, A Coffee House Christmas and more) are up for silent auction at the Aquarius and Edgewater, supporting the Feed A Family initiative. Free to view.",
-   "lat": 35.1632,
-   "lng": -114.5725
   },
   {
    "name": "Bullhead City Cars and Coffee",
@@ -178,8 +143,6 @@
    "source": "https://www.bullheadcity.com/2026/12/10/682354/santas-coming-to-bullhead-city/",
    "rule": {
     "dates": [
-     "2026-12-14",
-     "2026-12-15",
      "2026-12-16"
     ]
    },
@@ -248,6 +211,19 @@
    "id": "lau-the-showdown-super-show-2027",
    "lat": 35.0158,
    "lng": -114.64132
+  },
+  {
+   "name": "Santa's Last Stops in Bullhead City",
+   "category": "Holiday",
+   "place": "Corwin Rd & Lariat Dr (5:30pm); Scooter's Family Fun Center, 2750 Miracle Mile (6:15pm)",
+   "time": "5:30pm and 6:15pm",
+   "free": true,
+   "source": "https://www.bullheadcity.com/2026/12/16/682360/santas-last-stops-in-bullhead-city/",
+   "date": "2026-12-16",
+   "description": "Santa arrives by sleigh with a police escort for his final neighborhood visits in south Bullhead City. Kids get a blue Santa hat and a candy cane. Sponsored by FOP Lodge #50 and BHC Shop with a Cop.",
+   "id": "lau-santa-s-last-stops-in-bullhead-city",
+   "lat": 35.08544,
+   "lng": -114.59534
   }
  ],
  "center": [

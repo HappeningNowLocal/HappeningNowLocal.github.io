@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -360,20 +360,6 @@
    "lng": -115.08007
   },
   {
-   "name": "Winter Preschool Party",
-   "category": "Family",
-   "place": "James I. Gibson Library, 100 W Lake Mead Pkwy",
-   "time": "10am–10:45am",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17690095",
-   "date": "2026-12-14",
-   "note": "Ages 3–5 with caregivers. Pick up a pass at the desk. Also Dec 15 Paseo Verde, Dec 17 Green Valley, Dec 18 West Henderson.",
-   "description": "Winter-themed stories, music and activities for preschoolers and their caregivers at Henderson Libraries.",
-   "id": "he-winter-preschool-party-2026-12-14",
-   "lat": 36.03976,
-   "lng": -114.98903
-  },
-  {
    "name": "Light the World Giving Machines",
    "category": "Holiday",
    "place": "The District at Green Valley Ranch (near Pottery Barn), 2240 Village Walk Dr",
@@ -586,21 +572,6 @@
    "lng": -115.08659
   },
   {
-   "id": "he-paint-with-santa-color-me-mine-2026-12-13",
-   "name": "Paint with Santa at Color Me Mine",
-   "category": "Holiday",
-   "place": "Color Me Mine, The District at Green Valley Ranch, 2240 Village Walk Dr",
-   "time": "9am–10:30am",
-   "free": false,
-   "price": "$45 per person",
-   "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
-   "date": "2026-12-13",
-   "note": "Registration required ($19 deposit).",
-   "description": "Families paint a mini Santa or reindeer ceramic and a 4-inch ornament while enjoying cookies and milk and photos with Santa. Registration through Color Me Mine Henderson.",
-   "lat": 36.02178,
-   "lng": -115.08659
-  },
-  {
    "name": "Free Saturday Night Concerts at The Village",
    "category": "Movies & Music",
    "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
@@ -694,20 +665,6 @@
    "lng": -115.13898
   },
   {
-   "name": "Makers Hive Market at The Village",
-   "category": "Market",
-   "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
-   "time": "11am–4pm",
-   "free": true,
-   "source": "https://themakershivemarket.com/upcoming-markets",
-   "date": "2026-12-13",
-   "note": "Free.",
-   "description": "A curated makers market with local artisans and small brands at The Village at Lake Las Vegas, just in time for holiday shopping.",
-   "id": "he-makers-hive-market-at-the-village-2026-12-13",
-   "lat": 36.10308,
-   "lng": -114.92941
-  },
-  {
    "name": "Food Truck Market Days at Cadence Crossing",
    "category": "Food",
    "place": "Cadence Crossing Casino, 920 N Boulder Hwy",
@@ -766,6 +723,34 @@
    "id": "he-kids-night-out-new-year-s-resolution",
    "lat": 36.04524,
    "lng": -115.07544
+  },
+  {
+   "name": "City of Henderson MLK Celebration",
+   "category": "Festival",
+   "place": "Water Street Plaza, 280 S Water St",
+   "time": "11am–2pm",
+   "free": true,
+   "source": "https://www.eventeny.com/events/martin-luther-king-celebration-36996/",
+   "date": "2027-01-16",
+   "description": "The City of Henderson celebrates Dr. Martin Luther King Jr. in the Water Street District with live entertainment, cultural performances, local vendors and community activities.",
+   "id": "he-city-of-henderson-mlk-celebration",
+   "lat": 36.03084,
+   "lng": -114.98123,
+   "featured": true,
+   "why": "City flagship MLK celebration"
+  },
+  {
+   "name": "Handmade Crafts & Gift Market at Paseo Verde Library",
+   "category": "Market",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
+   "time": "9:30am–2:30pm",
+   "free": true,
+   "source": "https://www.meetup.com/henderson-libraries/events/316697689/",
+   "date": "2027-02-13",
+   "description": "Friends of Henderson Libraries hosts a community craft and vendor fair with local crafts and other merchandise.",
+   "id": "he-handmade-crafts-gift-market-at-paseo-ver",
+   "lat": 36.01729,
+   "lng": -115.08007
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -58,20 +58,6 @@
    "lng": -111.91687
   },
   {
-   "name": "Brass & Organ Christmas Concert",
-   "category": "Holiday",
-   "date": "2026-12-13",
-   "place": "Cathedral of the Madeleine, 331 E South Temple",
-   "time": "8pm",
-   "free": true,
-   "source": "https://ecclesorganfestival.weebly.com/2026-2027-season.html",
-   "description": "The Eccles Organ Festival's annual Christmas concert pairs the brass section of the Utah Symphony with the cathedral's Eccles Memorial Organ, one of Salt Lake's favorite holiday music traditions.",
-   "note": "Unticketed; first-come seating until full.",
-   "id": "sl-brass-organ-christmas-concert",
-   "lat": 40.76974,
-   "lng": -111.88143
-  },
-  {
    "name": "Eccles Organ Festival: Jillian Gardner",
    "category": "Movies & Music",
    "date": "2027-01-10",
@@ -118,24 +104,6 @@
    "convention": true,
    "lat": 40.5745,
    "lng": -111.8907
-  },
-  {
-   "name": "Holiday Choir & Handbell Concerts at the Main Library",
-   "category": "Holiday",
-   "place": "Salt Lake City Main Library (Urban Room), 210 E 400 S",
-   "time": "Nov 30 1:15pm & 2:45pm; Dec 10 5:30pm; Dec 14 6pm",
-   "free": true,
-   "source": "https://slcpl.libnet.info/event/17843820",
-   "rule": {
-    "dates": [
-     "2026-12-14"
-    ]
-   },
-   "note": "Free. Nov 30: Orem High Acapella Choir, then Lehi Jr. High Handbell Choir · Dec 10: Skyridge High Singers · Dec 14: Skyridge High Handbell Choir.",
-   "description": "A City Library holiday tradition: visiting school choirs and handbell ensembles perform short concerts of seasonal music in the Main Library's Urban Room.",
-   "id": "sl-holiday-choir-handbell-concerts-main-library",
-   "lat": 40.76069,
-   "lng": -111.88389
   },
   {
    "name": "Last Hurrah New Year's Eve at The Gateway",
@@ -202,27 +170,6 @@
    "id": "sl-nutcracker-suite-holiday-celebration-2026-12-17",
    "lat": 40.66619,
    "lng": -111.82866
-  },
-  {
-   "name": "Craft Lake City Holiday Market",
-   "category": "Market",
-   "place": "Mountain America Expo Center, 9575 S. State St, Sandy",
-   "time": "Sat 10am–8pm, Sun 10am–6pm",
-   "free": false,
-   "price": "$8.35 single day",
-   "source": "https://craftlakecity.com/holiday-market/",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "convention": true,
-   "description": "The 8th annual Craft Lake City Holiday Market, now at the Expo Center, with 300+ local artisans, vintage vendors, foodies, indie game developers, youth entrepreneurs and Santa.",
-   "know": [
-    "TRAX Blue Line runs to the Expo Center."
-   ],
-   "id": "sl-craft-lake-city-holiday-market",
-   "lat": 40.75059,
-   "lng": -111.88814,
-   "featured": true,
-   "why": "Big holiday market"
   },
   {
    "name": "Utah's Own Holiday Shoppes",
@@ -327,9 +274,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-13",
-     "2026-12-14",
-     "2026-12-15",
      "2026-12-16",
      "2026-12-17",
      "2026-12-18",
@@ -556,6 +500,110 @@
    "lng": -111.82261,
    "featured": true,
    "why": "Big annual museum festival"
+  },
+  {
+   "name": "Utah Chinese New Year Festival",
+   "category": "Festival",
+   "place": "2001 S State St, Salt Lake City",
+   "time": "11am–4pm",
+   "free": true,
+   "price": "Free general entry; paid options on Eventbrite",
+   "source": "https://www.eventbrite.com/e/2027-utah-chinese-new-year-festival-tickets-1993309850421",
+   "date": "2027-02-06",
+   "description": "A Lunar New Year festival welcoming the Year of the Fire Goat with traditional performances, food and cultural activities in Salt Lake City.",
+   "id": "sl-utah-chinese-new-year-festival",
+   "lat": 40.72674,
+   "lng": -111.88749
+  },
+  {
+   "name": "After Noon Year's Eve at Clark Planetarium",
+   "category": "Family",
+   "place": "Clark Planetarium, 110 S 400 W",
+   "time": "12pm–4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/after-noon-years-eve-tickets-2004911495253",
+   "date": "2026-12-31",
+   "note": "Free tickets on Eventbrite.",
+   "description": "A family-friendly afternoon countdown to 2027 at Clark Planetarium in downtown Salt Lake City.",
+   "id": "sl-after-noon-year-s-eve-at-clark-planetari",
+   "lat": 40.74262,
+   "lng": -111.90256
+  },
+  {
+   "name": "Christmas Around the World at This Is The Place",
+   "category": "Holiday",
+   "place": "This Is The Place Heritage Park, 2601 E Sunnyside Ave",
+   "time": "See listing (Dec 18–27)",
+   "free": true,
+   "price": "Free RSVP on Eventbrite",
+   "source": "https://www.eventbrite.com/e/christmas-around-the-world-slc-tickets-2000767550603",
+   "date": "2026-12-18",
+   "end": "2026-12-27",
+   "description": "Explore holiday traditions from around the globe in a cozy setting at This Is The Place Heritage Park.",
+   "id": "sl-christmas-around-the-world-at-this-is-th",
+   "lat": 40.75094,
+   "lng": -111.81651
+  },
+  {
+   "name": "Winter Solstice Market at SL Crossing",
+   "category": "Market",
+   "place": "Sunroom Coffee, 470 W 200 N",
+   "time": "Fri 3pm–close; Sat until 4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/ccm-x-sunroom-coffee-x-sl-crossing-winter-solstice-market-tickets-2005555122359",
+   "date": "2026-12-18",
+   "end": "2026-12-19",
+   "description": "Two days of local vendors, artists, makers and curators in the lobby of SL Crossing, with drinks and pastries from Sunroom Coffee.",
+   "id": "sl-winter-solstice-market-at-sl-crossing",
+   "lat": 40.77449,
+   "lng": -111.9045
+  },
+  {
+   "name": "Creator's Collective SLC Valentine's Market",
+   "category": "Market",
+   "place": "2531 S 400 E, Salt Lake City",
+   "time": "11am–4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/creators-collective-slc-valentines-market-tickets-2006684603668",
+   "date": "2027-02-06",
+   "description": "A big Valentine's shop-small market with 80+ local vendors, permanent jewelry, treats and more.",
+   "id": "sl-creator-s-collective-slc-valentine-s-mar",
+   "lat": 40.76924,
+   "lng": -111.87965
+  },
+  {
+   "name": "Utah Boat Show & Watersports Expo",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Thu 2–9pm; Fri 12–10pm; Sat 11am–9pm; Sun 11am–6pm",
+   "free": false,
+   "price": "About $12 online, $14 at the door",
+   "source": "https://www.utahboatshow.com/tickets-2/",
+   "date": "2027-02-04",
+   "end": "2027-02-07",
+   "description": "Utah's annual boat and watersports show at the Mountain America Expo Center.",
+   "id": "sl-utah-boat-show-watersports-expo",
+   "convention": true,
+   "lat": 40.57802,
+   "lng": -111.88793,
+   "featured": true,
+   "why": "Big annual boat show"
+  },
+  {
+   "name": "Utah Sportsman's, Vacation & RV Show",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Thu 2–9pm; Fri 12–10pm; Sat 11am–9pm; Sun 11am–6pm",
+   "free": false,
+   "price": "About $13 online, $15 at the door",
+   "source": "https://www.utahrvshow.com/tickets-2/",
+   "date": "2027-02-18",
+   "end": "2027-02-21",
+   "description": "Utah's annual sportsman's, vacation and RV show at the Mountain America Expo Center.",
+   "id": "sl-utah-sportsman-s-vacation-rv-show",
+   "convention": true,
+   "lat": 40.57802,
+   "lng": -111.88793
   }
  ],
  "center": [

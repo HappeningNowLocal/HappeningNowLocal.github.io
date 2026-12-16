@@ -573,3 +573,38 @@ Notes from 2026-12-09 (scheduled refresh): No dead sources removed. The carsandc
 | All | https://bbqdb.co/events | BBQ competition aggregator (KCBS, FBA, LFCA); confirm on organizer page |
 
 Notes from 2026-12-13 (scheduled refresh): No dead sources removed. Southern Utah Home Show moved from Jan 22–24 to Feb 19–20, 2027 (fixed). San Diego MLK Parade: the organizer (sandiegoalphas.com) now lists Sat Jan 16, 10am on Sixth Ave in Balboa Park; dosd.com still shows Sun Jan 17 at Waterfront Park (fixed to the organizer's date). The Henderson YMCA "Rise Against Hunger MLK Day" page in search results is Henderson, NC, not NV; skip it. LA Golden Dragon Parade Feb 13 confirmed on lachinesechamber.org. Lee's Family Forum calendar is mostly pro/minor-league sports; skip.
+
+## Added 2026-12-16 (Dec 16, 2026 scheduled refresh)
+
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://www.meetup.com/henderson-libraries/events/ | Henderson Libraries Meetup group (Friends of Henderson Libraries craft markets); loads when the library site 403s |
+| Henderson | https://www.eventeny.com/events/martin-luther-king-celebration-36996/ | City of Henderson MLK Celebration at Water Street (Eventeny host page lists the city's Water Street events) |
+| Las Vegas | https://www.intlsurfaceevent.com/ | TISE, Mandalay Bay (industry) |
+| Las Vegas | https://www.affiliatesummit.com/west | Affiliate Summit West, Caesars Forum (industry) |
+| Las Vegas | https://manifestvegas.com/ | Manifest supply chain show, The Venetian (industry) |
+| Las Vegas | https://www.wppiexpo.com/ | WPPI photography conference & expo, Rio (convention) |
+| Las Vegas | https://lvcvaexpresscatering.ezplanit.com/ | LVCC show list from the LVCVA catering portal (dates for every LVCC show) |
+| Las Vegas | https://southernnevadabeaglerescue.com/category/events/ | SNBRF Chili Cook-Off and rescue fundraisers |
+| Las Vegas | https://www.cardshowtimes.com/nevada/las-vegas/ | Card show listings (Compass Card Show); confirm with organizer when possible |
+| Las Vegas | https://imomalv.com/index.php/retail-tickets/ | International Market of Miniature Artisans public show, Gold Coast |
+| Las Vegas | https://motorevents.net/ | Car meet aggregator (Espresso and Exotics, Boca Park); confirm with organizer when possible |
+| Las Vegas | https://www.ccwetlandspark.com/ (monthly PDF program guide on clarkcountynv.gov) | Wetlands Park programs and gallery exhibits |
+| Boulder City | https://www.bouldercity.com/ | Boulder City Review community news (Dam Short Film Festival venue/dates) |
+| Boulder City | https://damshortfilm.org/ | Dam Short Film Festival (curl returns almost nothing; use search/news) |
+| St. George | https://stgeorgedirect.com/events/ | Southern Utah community calendar with organizer links |
+| St. George | https://kayentaarts.org/february-art-festival/ | Kayenta February Art Festival (Ivins) and Kayenta Arts series |
+| St. George | https://washingtonutah.gov/recreation/dogtownraces | Dogtown Races (Washington City) |
+| Cedar City | https://www.brianhead.com/events/ | Brian Head Resort events (NYE torchlight, Ski with Santa, passholder days). Official source for the NYE fireworks |
+| Cedar City | https://cedarcitymusicarts.org/currentseason/ | Cedar City Music Arts concert season (Heritage Theater); paid concerts, usually skip |
+| Kingman | https://parks.mohave.gov/fairgrounds/ | Mohave County Fairgrounds calendar (Treasure Market monthly, reptile expo, gun show) |
+| Laughlin | https://www.bullheadcity.com/calendar/ | Chamber calendar; individual event pages load (Santa's Last Stops, farmers markets) |
+| Phoenix | https://azmatsuri.org/ | Arizona Matsuri (Feb, Steele Indian School Park) |
+| Phoenix | https://www.lostdutchmandays.org/events-2/ | Lost Dutchman Days rodeo & carnival (Apache Junction) |
+| Los Angeles | https://www.alhambralunarnewyear.com/ | Alhambra Lunar New Year Festival |
+| San Diego | https://sdstreetfairs.com/ | San Diego street fair listings (SD Chinese New Year Fair, CCBA); organizer sdcny.org |
+| San Diego | https://www.gaslampevent.com/events/ | Gaslamp Mardi Gras (bar-crawl style; skipped) |
+| Salt Lake City | https://www.utahboatshow.com/tickets-2/ | Utah Boat Show (Mountain America Expo Center) |
+| Salt Lake City | https://www.utahrvshow.com/tickets-2/ | Utah Sportsman's, Vacation & RV Show |
+
+Notes from 2026-12-16 (scheduled refresh): No dead sources removed. Real 404s this run: neonmuseum.org/whats-on/ (use neonmuseum.org), foreverandcompany.ticketspice.com root, vegaslatest.com/calendar/, sandiego.gov/event/, summerlin.com/event, and the eventbrite.com/o/little-saigon-san-diego organizer page; the events using them stay listed until their dates pass. Most other failures are known bot blocks (403/520/timeouts). kingmanarena.com is Kingman, KANSAS (again showed up in search results with a youth rodeo); don't use it. Boulder City chamber feed (bouldercitysbest.com) lists the Dam Short Film Festival on Feb 14 at the Elaine K. Smith Building, but the festival society and Boulder City Review say Feb 17–21 at the Historic Boulder Theatre (used those). Legacy Park's page still shows the Southern Utah Home Show on Jan 22–24; the organizer site says Feb 19–20 (kept). Kingman Treasure Market hours are 10am–4pm per the fairgrounds calendar (fixed from 9am) and it is monthly. Brian Head NYE source switched to brianhead.com (official, 6–7pm). Utah State Parks API is flooded with daily light-show entries; use per-park searches. Parade of Homes (St. George) has no single address, so it has no map pin.

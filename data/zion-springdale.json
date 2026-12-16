@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Springdale New Year's Eve Celebration",
@@ -79,9 +79,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=65F7188C-ECEC-F9B9-5BA9F29D6C48E50E",
    "rule": {
     "dates": [
-     "2026-12-13",
-     "2026-12-14",
-     "2026-12-15",
      "2026-12-16",
      "2026-12-17",
      "2026-12-18",
@@ -154,39 +151,6 @@
    "lng": -112.99831
   },
   {
-   "name": "Springdale Pickleball Christmas Party",
-   "category": "Holiday",
-   "place": "Camp Outpost Co., 709 Zion Park Blvd",
-   "time": "6pm–8pm",
-   "free": false,
-   "price": "$15 per person",
-   "source": "https://springdalesun.com/events?c=community",
-   "date": "2026-12-14",
-   "note": "RSVP and buy tickets in advance (details in the Springdale Sun listing).",
-   "description": "Players, spouses and friends of Springdale pickleball gather for a holiday party with dinner, dessert and non-alcoholic drinks (adult beverages for purchase), following the afternoon play session.",
-   "id": "zi-springdale-pickleball-christmas-party-2026-12-14",
-   "lat": 37.18999,
-   "lng": -112.99516
-  },
-  {
-   "name": "Ranger-led Meteor Shower Program",
-   "category": "Outdoors & Nature",
-   "place": "South Campground Amphitheater (park at Zion Nature Center), Zion National Park",
-   "time": "6pm–6:45pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=F95DD206-B541-A056-31A4A0F3EF715E07",
-   "date": "2026-12-13",
-   "note": "Free program; park entrance fee applies.",
-   "description": "A laser-guided stargazing talk timed with the Geminid meteor shower. Tour the constellations at the South Campground Amphitheater. Bring a red light only (no white lights) and dress warmly.",
-   "know": [
-    "Program is full when Nature Center parking is full; it's a 10–15 minute walk from the visitor center on the Pa'rus Trail.",
-    "Canceled for rain or thunder."
-   ],
-   "id": "zi-ranger-led-meteor-shower-program-2026-12-13",
-   "lat": 37.20447,
-   "lng": -112.98111
-  },
-  {
    "name": "Zion Canyon Visitor Center Ranger Talk (Feb–Mar)",
    "category": "Outdoors & Nature",
    "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
@@ -228,6 +192,20 @@
    "id": "zi-springdale-library-paint-night",
    "lat": 37.19539,
    "lng": -112.99831
+  },
+  {
+   "name": "Super Reader Party at Springdale Library",
+   "category": "Family",
+   "place": "Springdale Library, 126 Lion Blvd, Springdale",
+   "time": "9am",
+   "free": true,
+   "source": "https://springdalesun.com/events",
+   "date": "2027-01-23",
+   "note": "Kids preschool–6th grade earn a ticket by reading 20 minutes a day Dec 17–28 (PBS Reading Marathon).",
+   "description": "A party for young readers who finish the winter PBS Reading Marathon at the Springdale Library.",
+   "id": "zi-super-reader-party-at-springdale-library",
+   "lat": 37.18784,
+   "lng": -112.99849
   }
  ],
  "center": [

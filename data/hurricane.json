@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -149,19 +149,6 @@
    "lng": -113.41208,
    "featured": true,
    "why": "Big annual event"
-  },
-  {
-   "name": "Story Time Christmas Party at Hurricane Library",
-   "category": "Holiday",
-   "place": "Hurricane Library, 36 S. 300 W",
-   "time": "10:30am",
-   "free": true,
-   "source": "https://washco.libcal.com/event/16899193",
-   "date": "2026-12-15",
-   "description": "A Christmas party edition of story time at the Washington County Library's Hurricane branch.",
-   "id": "hu-story-time-christmas-party-at-hurricane",
-   "lat": 37.17503,
-   "lng": -113.28989
   },
   {
    "name": "Toquerville Wreaths Across America",

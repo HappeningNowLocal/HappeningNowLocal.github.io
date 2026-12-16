@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Pickers Playground Vintage Market",
@@ -152,37 +152,6 @@
    "lng": -112.06897
   },
   {
-   "name": "S'edav Va'aki Museum Indian Market",
-   "category": "Festival",
-   "place": "S'edav Va'aki Museum, 4619 E Washington St",
-   "time": "9am–4pm",
-   "free": false,
-   "price": "Up to $10; kids 12 and under free",
-   "source": "https://svmfoundation.org/event/indian-market-2026/",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "description": "The 49th annual Indian Market with dozens of Native American artists, mainstage performances, cultural demonstrations, Native food and hands-on kids' activities.",
-   "id": "ph-s-edav-va-aki-museum-indian-market",
-   "lat": 33.44573,
-   "lng": -111.98475
-  },
-  {
-   "name": "Tamale Festival",
-   "category": "Festival",
-   "place": "St. Mary's Basilica, 231 N 3rd St",
-   "time": "11am–5pm",
-   "free": true,
-   "source": "https://dtphx.org/do/tamale-festival",
-   "date": "2026-12-13",
-   "note": "Free entry.",
-   "description": "The fourth annual downtown Tamale Festival with tamale vendors, a Christmas mercado, Santa photos, a 1,000-toy giveaway, ballet folklorico and mariachis.",
-   "id": "ph-tamale-festival",
-   "lat": 33.45076,
-   "lng": -112.06939,
-   "featured": true,
-   "why": "Food festival"
-  },
-  {
    "name": "Highline Autos Cars & Coffee",
    "category": "Festival",
    "rule": {
@@ -205,7 +174,6 @@
    "category": "Festival",
    "rule": {
     "dates": [
-     "2026-12-13",
      "2027-01-10"
     ]
    },
@@ -237,23 +205,6 @@
    "id": "ph-peoria-asian-night-market",
    "lat": 33.57483,
    "lng": -112.23982
-  },
-  {
-   "name": "Front Row Card Show – Phoenix",
-   "category": "Shows & Expos",
-   "place": "State Farm Stadium, 1 Cardinals Dr, Glendale",
-   "time": "11am–5pm",
-   "free": false,
-   "price": "Tickets via organizer",
-   "source": "https://tcgexpos.com/event/front-row-card-show-phoenix-december-twelve-thirteen/",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "note": "OPEN TO THE PUBLIC · free parking in the stadium lots.",
-   "description": "A stadium-scale collector show on the field at State Farm Stadium with about 775 vendor tables of sports cards, Pokémon and other TCGs, comics, memorabilia, toys, art and autographs to buy, sell and trade.",
-   "id": "ph-front-row-card-show-2026-12",
-   "convention": true,
-   "lat": 33.5276,
-   "lng": -112.2626
   },
   {
    "name": "Crossroads of the West Gun Show (January)",
@@ -403,7 +354,6 @@
    "source": "https://dbg.org/events/seasonal-events/",
    "rule": {
     "dates": [
-     "2026-12-13",
      "2026-12-16",
      "2026-12-17",
      "2026-12-18",
@@ -820,6 +770,95 @@
    "id": "ph-72nd-scottsdale-arabian-horse-show-shopp",
    "lat": 33.63385,
    "lng": -111.87568
+  },
+  {
+   "name": "Chrome for Christmas Car Show & Toy Drive",
+   "category": "Holiday",
+   "place": "West Wind Glendale 9 Drive-In, 5650 N 55th Ave, Glendale",
+   "time": "4pm–8pm",
+   "free": false,
+   "price": "About $29–$45 per car (Eventbrite)",
+   "source": "https://www.eventbrite.com/e/glendale-majestics-chrome-for-christmas-tickets-2000319656941",
+   "date": "2026-12-19",
+   "note": "Bring a toy for the toy drive.",
+   "description": "Glendale Majestics host a holiday lowrider car show and toy drive at the West Wind Glendale drive-in, bringing car culture, community and giving together.",
+   "id": "ph-chrome-for-christmas-car-show-toy-drive",
+   "lat": 33.52069,
+   "lng": -112.17987
+  },
+  {
+   "name": "Downtown Phoenix Holiday Market & Roller Skating",
+   "category": "Holiday",
+   "place": "Holiday at the Acre, 840 N Central Ave",
+   "time": "5pm–10pm",
+   "free": false,
+   "price": "$10 adults, $5 kids",
+   "source": "https://www.eventbrite.com/e/downtown-phoenix-holiday-market-roller-skating-holiday-at-the-acre-tickets-2005095874737",
+   "date": "2026-12-17",
+   "description": "A holiday market with roller skating and live music in downtown Phoenix.",
+   "id": "ph-downtown-phoenix-holiday-market-roller-s",
+   "lat": 33.45805,
+   "lng": -112.07424
+  },
+  {
+   "name": "PV Holiday in the Park Movie Night",
+   "category": "Holiday",
+   "place": "The Park at PV, 12750 N Tatum Blvd",
+   "time": "3:30pm–7:30pm",
+   "free": true,
+   "price": "Free; optional add-ons on Eventbrite",
+   "source": "https://www.eventbrite.com/e/pv-holiday-in-the-park-tickets-2006078857866",
+   "date": "2026-12-20",
+   "description": "A festive outdoor holiday movie night at The Park at PV.",
+   "id": "ph-pv-holiday-in-the-park-movie-night",
+   "lat": 33.60244,
+   "lng": -111.98222
+  },
+  {
+   "name": "SipZona Wine, Spirits & Food Festival",
+   "category": "Food",
+   "place": "Arizona Center, 455 N 3rd St",
+   "time": "5pm–8:30pm",
+   "free": false,
+   "price": "$25–$45",
+   "source": "https://www.eventbrite.com/e/sipzona-wine-spirits-and-food-festival-2027-jan-23-arizona-center-tickets-2003420276979",
+   "date": "2027-01-23",
+   "note": "21+ for tastings.",
+   "description": "A downtown Phoenix tasting festival with wine, spirits and food samples at the Arizona Center.",
+   "id": "ph-sipzona-wine-spirits-food-festival",
+   "lat": 33.4525,
+   "lng": -112.06897
+  },
+  {
+   "name": "Arizona Matsuri Festival of Japan",
+   "category": "Festival",
+   "place": "Steele Indian School Park, 300 E Indian School Rd",
+   "time": "10am–5pm (parade 9:30am)",
+   "free": true,
+   "source": "https://azmatsuri.org/",
+   "date": "2027-02-27",
+   "end": "2027-02-28",
+   "description": "Arizona's big free Japanese cultural festival, organized since 1984, with taiko, martial arts, traditional dance, food, a beer garden and a parade each morning.",
+   "id": "ph-arizona-matsuri-festival-of-japan",
+   "lat": 33.49488,
+   "lng": -112.06928,
+   "featured": true,
+   "why": "Big free Japanese festival"
+  },
+  {
+   "name": "Lost Dutchman Days Rodeo & Carnival",
+   "category": "Festival",
+   "place": "Rodeo Park, 1590 E Lost Dutchman Blvd, Apache Junction",
+   "time": "Rodeo 1:30pm daily",
+   "free": false,
+   "price": "$2 Main Event Center admission (includes parking); rodeo tickets separate",
+   "source": "https://www.lostdutchmandays.org/events-2/",
+   "date": "2027-02-26",
+   "end": "2027-02-28",
+   "description": "Apache Junction's annual Lost Dutchman Days, with a GCPRA-sanctioned rodeo (bull riding, bronc riding, roping, barrel racing), a carnival and the Main Event Center at Rodeo Park.",
+   "id": "ph-lost-dutchman-days-rodeo-carnival",
+   "lat": 33.43903,
+   "lng": -111.53071
   }
  ],
  "center": [

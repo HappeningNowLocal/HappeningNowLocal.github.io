@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "Griffith Observatory Public Star Party",
@@ -21,26 +21,6 @@
    "lng": -118.30029
   },
   {
-   "name": "Neighborhood Sing (LAPL)",
-   "category": "Movies & Music",
-   "place": "North Hollywood Library, 5211 Tujunga Ave",
-   "time": "2pm",
-   "free": true,
-   "source": "https://www.lapl.org/events/urban-voices-neighborhood-sing-0",
-   "rule": {
-    "dow": [
-     2
-    ],
-    "from": "2026-11-10",
-    "until": "2026-12-15"
-   },
-   "note": "Weekly free drop-in.",
-   "description": "A free weekly drop-in community music workshop with participatory singing and mindfulness activities, led by local teaching artists.",
-   "id": "lac-neighborhood-sing-lapl",
-   "lat": 34.16567,
-   "lng": -118.3794
-  },
-  {
    "name": "Sparkle DTLA Light Show",
    "category": "Holiday",
    "place": "The Bloc, 700 S Flower St",
@@ -56,19 +36,6 @@
    "lng": -118.25883
   },
   {
-   "name": "Manhattan Beach Holiday Fireworks",
-   "category": "Holiday",
-   "place": "Manhattan Beach Pier",
-   "time": "3pm–8pm (fireworks 7pm)",
-   "free": true,
-   "source": "https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026",
-   "date": "2026-12-13",
-   "description": "The 38th annual celebration with carolers, local bands, Santa's float, a Snow Park and fireworks over the pier.",
-   "id": "lac-manhattan-beach-holiday-fireworks-2026-12-",
-   "lat": 33.88387,
-   "lng": -118.41324
-  },
-  {
    "name": "L.A. County Holiday Celebration",
    "category": "Movies & Music",
    "place": "Dorothy Chandler Pavilion, The Music Center",
@@ -81,22 +48,6 @@
    "id": "lac-l-a-county-holiday-celebration-2026-12-20",
    "lat": 34.05661,
    "lng": -118.24892
-  },
-  {
-   "name": "Unique Markets Holiday Market",
-   "category": "Market",
-   "place": "Cooper Design Space, 860 S Los Angeles St",
-   "time": "10am–4pm",
-   "free": false,
-   "price": "From $16.82",
-   "source": "https://www.eventbrite.com/e/unique-markets-19th-holiday-market-tickets-2004154572276",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "note": "Billed as the final Unique Markets show.",
-   "description": "The 19th and final Unique Markets holiday show with 75 exhibitors, a free tote, holiday portraits and DIY block printing.",
-   "id": "lac-unique-markets-holiday-market",
-   "lat": 34.04115,
-   "lng": -118.25331
   },
   {
    "name": "Rose Bowl Flea Market",
@@ -119,19 +70,6 @@
     ]
    },
    "note": "Second Sunday of every month, rain or shine. Free parking."
-  },
-  {
-   "name": "Celebración de las Artes",
-   "category": "Holiday",
-   "place": "Jerry Moss Plaza, The Music Center, 135 N Grand Ave",
-   "time": "4:30pm–6:30pm",
-   "free": true,
-   "source": "https://www.laopera.org/discover-la-opera/about-us/press-room/press-releases-statements/la-opera-presents-free-celebracion-de-las-artes-on-december-13",
-   "date": "2026-12-13",
-   "description": "LA Opera's free holiday celebration of Latino artistry with live music and dance, kids' activities and a holiday mercado of local artists.",
-   "id": "lac-celebracion-de-las-artes",
-   "lat": 34.05661,
-   "lng": -118.24892
   },
   {
    "name": "Locals' Night at Santa Monica Pier",
@@ -173,34 +111,6 @@
    "id": "lac-aacclb-kwanzaa-celebration",
    "lat": 33.83502,
    "lng": -118.1851
-  },
-  {
-   "name": "Holidays in Harmony: Community Winter Festival",
-   "category": "Holiday",
-   "date": "2026-12-13",
-   "place": "LA High Memorial Park, 4625 W Olympic Blvd",
-   "time": "12pm–4pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/holidays-in-harmony-community-winter-festival-tickets-2004612887108",
-   "description": "Councilmember Katy Yaroslavsky's free community winter festival celebrating togetherness through music, culture and family activities in LA High Memorial Park.",
-   "note": "Free; RSVP on Eventbrite.",
-   "id": "lac-holidays-in-harmony-community-winter-festival",
-   "lat": 34.0566,
-   "lng": -118.33235
-  },
-  {
-   "name": "Killer Rides Christmas Show & Toy Drive",
-   "category": "Shows & Expos",
-   "place": "Killer Shrimp, 4211 Admiralty Way, Marina del Rey",
-   "time": "10am–1pm",
-   "free": true,
-   "source": "https://drivenlife.co/events/killer-rides-christmas-show-and-toy-drive-2026-marina-del-rey/",
-   "date": "2026-12-13",
-   "note": "Free (Eventbrite RSVP). Bring a new, unwrapped toy for Children's Hospital Los Angeles.",
-   "description": "Killer Shrimp's annual Christmas car show and toy drive with hot rods, classics, exotics and bikes; toys go to Children's Hospital Los Angeles with the LAFD.",
-   "id": "lac-killer-rides-christmas-show-2026-12-13",
-   "lat": 33.98318,
-   "lng": -118.45669
   },
   {
    "name": "138th Rose Parade",
@@ -320,21 +230,6 @@
    "id": "lac-monterey-park-lunar-new-year-festival",
    "lat": 34.06252,
    "lng": -118.13401
-  },
-  {
-   "name": "Venice Canals Holiday Boat Parade",
-   "category": "Holiday",
-   "place": "Venice Canals, Venice",
-   "time": "4pm",
-   "free": true,
-   "source": "https://venicecanals.org/events/",
-   "date": "2026-12-13",
-   "description": "The Venice Canals Association's long-running holiday tradition: neighbors decorate boats and parade through the canals while spectators watch from the bridges and walkways.",
-   "id": "lac-venice-canals-holiday-boat-parade",
-   "lat": 33.98691,
-   "lng": -118.47359,
-   "featured": true,
-   "why": "Free and family-friendly"
   },
   {
    "id": "lac-vegan-street-fair-westwood",
@@ -585,6 +480,35 @@
    "lng": -118.23587,
    "featured": true,
    "why": "Big annual parade"
+  },
+  {
+   "name": "4th Annual Lantern Paw Festival",
+   "category": "Festival",
+   "place": "Blossom Plaza, 900 N Broadway",
+   "time": "12pm–5pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/4th-annual-lantern-paw-festival-tickets-2004497120848",
+   "date": "2027-02-20",
+   "note": "Free RSVP on Eventbrite. Dog-friendly.",
+   "description": "A dog-friendly Lunar New Year festival in Chinatown's Blossom Plaza celebrating the Year of the Goat with your pups.",
+   "id": "lac-4th-annual-lantern-paw-festival",
+   "lat": 34.06415,
+   "lng": -118.23702
+  },
+  {
+   "name": "33rd Alhambra Lunar New Year Festival",
+   "category": "Festival",
+   "place": "Main Street, Downtown Alhambra",
+   "time": "See festival schedule",
+   "free": true,
+   "source": "https://www.alhambralunarnewyear.com/",
+   "date": "2027-02-13",
+   "description": "Alhambra's annual Lunar New Year celebration on Main Street in the San Gabriel Valley, with a day of culture, food and community.",
+   "id": "lac-33rd-alhambra-lunar-new-year-festival",
+   "lat": 34.09304,
+   "lng": -118.12706,
+   "featured": true,
+   "why": "33rd annual Lunar New Year fest"
   }
  ],
  "center": [

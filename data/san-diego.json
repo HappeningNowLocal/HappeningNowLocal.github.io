@@ -1,6 +1,6 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
   {
    "name": "San Diego Bay Parade of Lights",
@@ -11,7 +11,6 @@
    "source": "https://sdparadeoflights.org/",
    "rule": {
     "dates": [
-     "2026-12-13",
      "2026-12-20"
     ]
    },
@@ -145,19 +144,6 @@
    "lng": -117.1967
   },
   {
-   "name": "Kensington Holiday Lights Bike Ride",
-   "category": "Holiday",
-   "place": "4734 Terrace Dr, Kensington",
-   "time": "4pm–5:30pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/holiday-lights-bike-ride-tickets-2003106749209",
-   "date": "2026-12-13",
-   "description": "The Kensington Community Association's annual ride through the neighborhood's holiday lights. Decorate your bike and join in.",
-   "id": "sd-kensington-holiday-lights-bike-ride",
-   "lat": 32.76422,
-   "lng": -117.10844
-  },
-  {
    "name": "Guided Walking Tour of Cabrillo",
    "category": "Outdoors & Nature",
    "rule": {
@@ -176,22 +162,6 @@
    "lat": 32.67223,
    "lng": -117.24094,
    "id": "sd-guided-walking-tour-of-cabrillo"
-  },
-  {
-   "name": "Makers Arcade Holiday Fair",
-   "category": "Market",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "place": "Broadway Pier, 1000 N Harbor Dr",
-   "time": "10am–5pm",
-   "free": false,
-   "price": "$5 presale / $6 door; kids under 10 free",
-   "source": "https://www.makersarcade.com/holiday-fair-2026",
-   "description": "A two-day holiday fair with 150+ local artists, makers and small businesses, live music, a wreath make-and-take station, food trucks, hot cocoa and bars, run by a San Diego nonprofit.",
-   "note": "Stay on the pier Sunday evening to watch the Parade of Lights.",
-   "id": "sd-makers-arcade-holiday-fair",
-   "lat": 32.72759,
-   "lng": -117.17796
   },
   {
    "name": "Spreckels Organ Sunday Concert",
@@ -260,23 +230,6 @@
    "note": "OPEN TO THE PUBLIC · free with an online pass, or $10 at the door.",
    "description": "A consumer home show with remodeling, outdoor living, hot tub and home-improvement exhibitors in Hall F of the convention center.",
    "id": "sd-san-diego-home-show-winter-2027",
-   "convention": true,
-   "lat": 32.70636,
-   "lng": -117.16178
-  },
-  {
-   "name": "USA Card Show",
-   "category": "Shows & Expos",
-   "place": "San Diego Convention Center, 111 W Harbor Dr",
-   "time": "Show hours vary",
-   "free": false,
-   "price": "See organizer",
-   "source": "https://www.visitsandiego.com/calendar",
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "note": "OPEN TO THE PUBLIC · consumer trading card show (listed as a Consumer Show on the convention center calendar).",
-   "description": "A consumer trading card show with sports and collectible card dealers, buying, selling and trading at the San Diego Convention Center.",
-   "id": "sd-usa-card-show-2026-12",
    "convention": true,
    "lat": 32.70636,
    "lng": -117.16178
@@ -558,6 +511,77 @@
    "lng": -117.21223,
    "featured": true,
    "why": "Free Lunar New Year festival"
+  },
+  {
+   "name": "Mission Valley Holiday Market Family Fun Day",
+   "category": "Holiday",
+   "place": "967 Camino del Rio S",
+   "time": "9am–12pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/free-family-fun-day-mission-valley-holiday-market-tickets-2004327461392",
+   "date": "2026-12-19",
+   "description": "A free holiday market with local makers, pictures with Santa and the Grinch, live music and a $200 ugly sweater contest.",
+   "id": "sd-mission-valley-holiday-market-family-fun",
+   "lat": 32.76393,
+   "lng": -117.15486
+  },
+  {
+   "name": "10th Annual San Diego Black College Expo",
+   "category": "Family",
+   "place": "MLK Center at Bayview, 6134 Pastor Timothy J Winter St",
+   "time": "11am–2pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/sdcoe-presents-10th-annual-san-diego-black-college-expotm-free-tickets-1992458472928",
+   "date": "2027-01-28",
+   "note": "Free; register on Eventbrite.",
+   "description": "The San Diego County Office of Education's free college fair for students and families, focused on getting accepted and finding scholarships.",
+   "id": "sd-10th-annual-san-diego-black-college-expo",
+   "lat": 32.72144,
+   "lng": -117.08475
+  },
+  {
+   "name": "San Diego Family Fun Fest",
+   "category": "Family",
+   "place": "Salvation Army Kroc Center, 6845 University Ave",
+   "time": "10am–1pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/san-diego-family-fun-fest-2027-free-family-fun-activities-more-tickets-2005478747921",
+   "date": "2027-02-21",
+   "description": "A free family day with a zipline, bounce house, crafts, interactive activities and giveaways at the Kroc Center.",
+   "id": "sd-san-diego-family-fun-fest",
+   "lat": 32.75505,
+   "lng": -117.05051
+  },
+  {
+   "name": "Christmas On The Deck at Santee Lakes",
+   "category": "Holiday",
+   "place": "Santee Lakes Recreation Preserve, 9310 Fanita Pkwy, Santee",
+   "time": "2pm–4pm",
+   "free": false,
+   "price": "About $45 (Eventbrite)",
+   "source": "https://www.eventbrite.com/e/christmas-on-the-deck-red-nosed-reindeer-edition-tickets-2004732857944",
+   "date": "2026-12-19",
+   "description": "A Rudolph-themed holiday afternoon on the deck at Santee Lakes with festive activities and holiday cheer.",
+   "id": "sd-christmas-on-the-deck-at-santee-lakes",
+   "lat": 32.84481,
+   "lng": -117.00401
+  },
+  {
+   "name": "San Diego Chinese New Year Fair",
+   "category": "Festival",
+   "place": "CCBA Building, 428 Third Ave",
+   "time": "10am–5pm",
+   "free": true,
+   "source": "https://sdstreetfairs.com/event/san-diego-chinese-new-year-fair/",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "note": "Traditionally free; organizer site sdcny.org.",
+   "description": "The Chinese Consolidated Benevolent Association's Chinese New Year fair, a tradition since 1983, fills Third Avenue and J Street with food and craft vendors, lion and dragon dances, a lantern parade, taiko and martial arts.",
+   "id": "sd-san-diego-chinese-new-year-fair",
+   "lat": 32.70979,
+   "lng": -117.16222,
+   "featured": true,
+   "why": "Lunar New Year fair since 1983"
   }
  ],
  "center": [

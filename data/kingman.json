@@ -1,21 +1,7 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
-  {
-   "name": "Community Christmas Concert",
-   "category": "Holiday",
-   "place": "610 Eastern St",
-   "time": "6pm–7:30pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/community-christmas-concert-tickets-1979144591751",
-   "date": "2026-12-13",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "A free community Christmas concert held at the Church of Jesus Christ of Latter-day Saints building on Eastern Street.",
-   "id": "ki-community-christmas-concert",
-   "lat": 35.19565,
-   "lng": -114.01132
-  },
   {
    "name": "Kingman's Market in the Park",
    "category": "Market",
@@ -91,20 +77,6 @@
    "why": "City flagship celebration"
   },
   {
-   "name": "Kingman Concert Band: An American Christmas",
-   "category": "Holiday",
-   "place": "Kingman High School, 4182 N Bank St",
-   "time": "2pm",
-   "free": true,
-   "source": "https://www.kingmanconcertband.com/schedule",
-   "date": "2026-12-13",
-   "note": "Free community band concert.",
-   "description": "The Kingman Concert Band's free holiday concert, part of its 2026–27 season.",
-   "id": "ki-kingman-concert-band-an-american-chri-2026-12-13",
-   "lat": 35.22359,
-   "lng": -114.02805
-  },
-  {
    "name": "Story Time with Santa at Kingman Library",
    "category": "Holiday",
    "place": "Kingman Library, 3269 N. Burbank St",
@@ -121,17 +93,24 @@
    "name": "Kingman Treasure Market",
    "category": "Market",
    "place": "Mohave County Fairgrounds (Building A), 2600 Fairgrounds Blvd",
-   "time": "9am–4pm",
+   "time": "10am–4pm",
    "free": true,
    "source": "https://parks.mohave.gov/fairgrounds/",
-   "date": "2027-01-09",
    "description": "A treasure and vendor market in Building A at the Mohave County Fairgrounds.",
    "know": [
     "Listed on the fairgrounds events calendar; check for admission details."
    ],
    "id": "ki-kingman-treasure-market",
    "lat": 35.2105,
-   "lng": -114.02902
+   "lng": -114.02902,
+   "rule": {
+    "dates": [
+     "2027-01-09",
+     "2027-02-06",
+     "2027-03-06"
+    ]
+   },
+   "note": "Monthly: Jan 9, Feb 6, Mar 6. Not affiliated with Mohave Market."
   },
   {
    "name": "Arizona Collectibles and Firearms Show",
@@ -247,6 +226,21 @@
    "id": "ki-princess-party-at-beale-street-theater",
    "lat": 35.18982,
    "lng": -114.05434
+  },
+  {
+   "name": "Central Valley Reptile Expo",
+   "category": "Shows & Expos",
+   "place": "Mohave County Fairgrounds (Buildings A, B, D), 2600 Fairgrounds Blvd",
+   "time": "Sat 10am–5pm; Sun 10am–4pm",
+   "free": false,
+   "price": "See organizer",
+   "source": "https://parks.mohave.gov/fairgrounds/",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "description": "A two-day reptile expo filling three buildings at the Mohave County Fairgrounds.",
+   "id": "ki-central-valley-reptile-expo",
+   "lat": 35.2105,
+   "lng": -114.02902
   }
  ],
  "center": [

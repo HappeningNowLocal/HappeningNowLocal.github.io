@@ -1,24 +1,7 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-13",
+ "checked": "2026-12-16",
  "events": [
-  {
-   "name": "Christmas Bird Count at Lake Mead",
-   "category": "Outdoors & Nature",
-   "place": "Lake Mead NRA (location sent on registration)",
-   "time": "8:30am–2pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=7780B225-F604-7546-9231485C5B023A5F",
-   "date": "2026-12-15",
-   "note": "Beginners welcome; hike or boat survey routes. Registration required.",
-   "description": "Join NPS biologists for the nation's longest-running community-science bird project, surveying birds of Lake Mead and Lake Mohave. Choose a hike or a (longer) boat survey route.",
-   "know": [
-    "Register: LAKE_volunteer_coordinator@nps.gov"
-   ],
-   "id": "bc-christmas-bird-count-at-lake-mead-2026-12-",
-   "lat": 35.87221,
-   "lng": -114.69002
-  },
   {
    "name": "Santa Train",
    "category": "Holiday",
@@ -311,6 +294,38 @@
    "id": "bc-valentine-origami",
    "lat": 35.96851,
    "lng": -114.82946
+  },
+  {
+   "name": "23rd Annual Dam Short Film Festival",
+   "category": "Movies & Music",
+   "place": "Historic Boulder Theatre, 1225 Arizona St",
+   "time": "See festival schedule",
+   "free": false,
+   "price": "Ticketed; see festival site",
+   "source": "https://www.bouldercity.com/historic-boulder-theatre-to-host-dam-short-film-festival-in-2027/",
+   "date": "2027-02-17",
+   "end": "2027-02-21",
+   "note": "Festival site: damshortfilm.org.",
+   "description": "Nevada's long-running short film festival returns to Boulder City, with screenings across genres inside the restored Historic Boulder Theatre, which was built during the construction of Hoover Dam.",
+   "id": "bc-23rd-annual-dam-short-film-festival",
+   "lat": 35.97784,
+   "lng": -114.8358,
+   "featured": true,
+   "why": "23rd annual film festival"
+  },
+  {
+   "name": "Winter Makers & Ceramicists Exhibition",
+   "category": "Art & Craft",
+   "place": "Wilbur Square, 999 Colorado St",
+   "time": "9am–4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/the-winter-makers-ceramicists-exhibition-tickets-2006642384389",
+   "date": "2027-01-29",
+   "end": "2027-01-31",
+   "description": "Meet local makers and ceramicists in person and browse their work at this three-day winter exhibition in Wilbur Square.",
+   "id": "bc-winter-makers-ceramicists-exhibition",
+   "lat": 35.97951,
+   "lng": -114.83388
   }
  ],
  "center": [
