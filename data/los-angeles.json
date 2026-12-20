@@ -3,24 +3,6 @@
  "checked": "2026-12-16",
  "events": [
   {
-   "name": "Griffith Observatory Public Star Party",
-   "category": "Outdoors & Nature",
-   "place": "Griffith Observatory lawn",
-   "time": "2pm–9:45pm",
-   "free": true,
-   "source": "https://griffithobservatory.lacity.gov/event/public-star-party-november-14-2026/",
-   "rule": {
-    "dates": [
-     "2026-12-19"
-    ]
-   },
-   "note": "Free, dozens of telescopes.",
-   "description": "Volunteers from the LA Astronomical Society, LA Sidewalk Astronomers and The Planetary Society set up dozens of telescopes to view the Sun, Moon and planets. Lines close so all viewing ends by 9:45 p.m.",
-   "id": "lac-griffith-observatory-public-star-party",
-   "lat": 34.11822,
-   "lng": -118.30029
-  },
-  {
    "name": "Sparkle DTLA Light Show",
    "category": "Holiday",
    "place": "The Bloc, 700 S Flower St",
@@ -70,19 +52,6 @@
     ]
    },
    "note": "Second Sunday of every month, rain or shine. Free parking."
-  },
-  {
-   "name": "Locals' Night at Santa Monica Pier",
-   "category": "Festival",
-   "place": "Santa Monica Pier, 200 Santa Monica Pier",
-   "time": "3:30pm–10pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/locals-night-at-santa-monica-pier-tickets-1999621617085",
-   "date": "2026-12-17",
-   "description": "The pier's monthly Locals' Night party.",
-   "id": "lac-locals-night-at-santa-monica-pier",
-   "lat": 34.01083,
-   "lng": -118.49564
   },
   {
    "name": "East Los Christmas Festival",
@@ -269,20 +238,6 @@
    "lng": -118.19519
   },
   {
-   "id": "lac-fishing-derby-whittier-narrows-2026-12-19",
-   "name": "Youth Fishing Derby at Whittier Narrows",
-   "category": "Outdoors & Nature",
-   "place": "Whittier Narrows Recreation Area, 750 S Santa Anita Ave, South El Monte",
-   "time": "7am–noon",
-   "free": true,
-   "source": "https://parks.lacounty.gov/fishing-derby/",
-   "date": "2026-12-19",
-   "note": "Ages 5–15. Parking $10.",
-   "description": "A free LA County Parks fishing derby for youth ages 5 to 15 with prizes, fishing clinics, nature activities and free food. Bring your own pole; loaners while supplies last.",
-   "lat": 34.13184,
-   "lng": -118.03118
-  },
-  {
    "id": "lac-fishing-derby-kenneth-hahn-2027-01-09",
    "name": "Youth Fishing Derby at Kenneth Hahn",
    "category": "Outdoors & Nature",
@@ -305,10 +260,6 @@
    "source": "https://www.olveraevents.com/olvera-street-las-posadas",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-20",
      "2026-12-21",
      "2026-12-22",
@@ -509,6 +460,192 @@
    "lng": -118.12706,
    "featured": true,
    "why": "33rd annual Lunar New Year fest"
+  },
+  {
+   "id": "lac-smorgasburg-la",
+   "name": "Smorgasburg LA",
+   "category": "Food",
+   "place": "ROW DTLA, 777 S Alameda St, Los Angeles, CA 90021",
+   "time": "10:00 AM – 4:00 PM",
+   "free": true,
+   "source": "https://la.smorgasburg.com/",
+   "rule": {
+    "dow": [
+     0
+    ],
+    "from": "2026-12-27",
+    "until": "2027-04-25"
+   },
+   "description": "Weekly open-air Sunday food market at ROW DTLA featuring nearly 100 local food vendors, pop-up chefs, vintage shopping, and a family-friendly beer garden.",
+   "note": "Free entry; no pets allowed.",
+   "lat": 34.03363,
+   "lng": -118.24139
+  },
+  {
+   "id": "lac-pomona-swap-meet-2027-01-17",
+   "name": "Pomona Swap Meet & Classic Car Show",
+   "category": "Market",
+   "place": "Fairplex Gate 17, 1801 W McKinley Ave, Pomona, CA 91768",
+   "time": "5:00 AM – 2:00 PM",
+   "free": false,
+   "source": "https://www.pomonaswapmeet.com/",
+   "date": "2027-01-17",
+   "description": "The West Coast's largest automotive swap meet and classic car show, spanning 15 miles of vintage auto parts, automobilia, and thousands of classic cars.",
+   "note": "Rain or shine; arrive early for the best finds.",
+   "lat": 34.08214,
+   "lng": -117.77055
+  },
+  {
+   "id": "lac-long-beach-antique-market-2027",
+   "name": "Long Beach Antique Market",
+   "category": "Market",
+   "place": "Long Beach Veterans Stadium, 4901 E Conant St, Long Beach, CA 90808",
+   "time": "6:30 AM – 2:00 PM (early bird 5:30 AM)",
+   "free": false,
+   "price": "$10 general ($15 early bird); kids under 12 free",
+   "source": "https://www.longbeachantiquemarket.com/",
+   "rule": {
+    "dates": [
+     "2027-01-17",
+     "2027-02-21",
+     "2027-03-21"
+    ]
+   },
+   "description": "Monthly third-Sunday outdoor flea market at Veterans Stadium with hundreds of sellers offering antiques, vintage furniture, collectibles, and retro decor.",
+   "note": "Free parking; rain or shine; tickets sold at the gate; no pets.",
+   "lat": 33.82515,
+   "lng": -118.13605
+  },
+  {
+   "id": "lac-pasadena-comic-con-2027",
+   "name": "Pasadena Comic Convention & Toy Show",
+   "category": "Shows & Expos",
+   "place": "Pasadena Convention Center, 300 E Green St, Pasadena, CA 91101",
+   "time": "10:00 AM – 5:00 PM (early bird 9:00 AM)",
+   "free": false,
+   "price": "$25 general ($35 early bird)",
+   "source": "https://pasadenacomiccon.com/",
+   "date": "2027-01-24",
+   "description": "One-day comic book, toy, and pop-culture show at the Pasadena Convention Center featuring an expanded Artist Alley, celebrity guests, and collectible vendors.",
+   "convention": true,
+   "lat": 34.14348,
+   "lng": -118.14342
+  },
+  {
+   "id": "lac-grand-national-roadster-show-2027",
+   "name": "77th Annual Grand National Roadster Show",
+   "category": "Shows & Expos",
+   "place": "Fairplex, 1101 W McKinley Ave, Pomona, CA 91768",
+   "time": "Fri 12:00 PM – 8:00 PM, Sat 10:00 AM – 8:00 PM, Sun 10:00 AM – 6:00 PM",
+   "free": false,
+   "source": "https://fairplex.com/upcoming-events/grand-national-roadster-show/",
+   "date": "2027-02-05",
+   "end": "2027-02-07",
+   "description": "The world's longest-running indoor car show returns to Fairplex with over 500 show vehicles competing inside plus hundreds more at the outdoor Grand Daddy Drive-In.",
+   "convention": true,
+   "lat": 34.08031,
+   "lng": -117.7641
+  },
+  {
+   "id": "lac-santa-ana-tet-festival-2027",
+   "name": "Santa Ana 2027 Tết (Lunar New Year) Festival",
+   "category": "Festival",
+   "place": "Centennial Park, 3000 W Edinger Ave, Santa Ana, CA 92704",
+   "time": "3:00 PM – 6:30 PM",
+   "free": true,
+   "source": "https://santa-ana.gov/city-of-santa-ana-now-accepting-food-vendor-and-exhibitor-applications-for-2027-tet-lunar-new-year-festival/",
+   "date": "2027-02-13",
+   "description": "City of Santa Ana's annual Lunar New Year celebration welcoming the Year of the Goat with cultural performances, local Asian and Vietnamese food vendors, and community exhibitors.",
+   "lat": 34.05767,
+   "lng": -117.74764
+  },
+  {
+   "id": "lac-san-gabriel-lantern-festival-2027",
+   "name": "2027 San Gabriel Lantern Festival",
+   "category": "Festival",
+   "place": "San Gabriel Mission District, 320 S Mission Dr, San Gabriel, CA 91776",
+   "time": "10:00 AM – 7:00 PM",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/2027-san-gabriel-lantern-festival-celebrate-the-magic-of-lights-tickets-2004617116759",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "description": "Two-day Lunar New Year lantern celebration in the historic San Gabriel Mission District featuring glowing traditional lantern displays, street food, shopping, and live cultural performances.",
+   "note": "Free parking and family-friendly admission.",
+   "lat": 34.09843,
+   "lng": -118.10823
+  },
+  {
+   "id": "lac-chinatown-firecracker-2027",
+   "name": "49th Annual L.A. Chinatown Firecracker",
+   "category": "Festival",
+   "place": "Chinatown Central Plaza, 943 N Broadway, Los Angeles, CA 90012",
+   "time": "Sat 8:00 AM – 4:00 PM, Sun 8:00 AM – 12:00 PM",
+   "free": false,
+   "price": "Paid race registration; festival plaza open to spectators",
+   "source": "https://firecracker10k.org/",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "description": "The nation's largest Lunar New Year fitness celebration featuring 5K/10K runs, bike rides, PAW'er dog walk, kiddie run, and a lively Chinatown festival plaza for the Year of the Ram.",
+   "lat": 34.06527,
+   "lng": -118.2372
+  },
+  {
+   "id": "lac-socal-museums-free-for-all-2027",
+   "name": "SoCal Museums Free-for-All at the Natural History Museum",
+   "category": "Family",
+   "place": "Natural History Museum of Los Angeles County, 900 Exposition Blvd, Los Angeles, CA 90007",
+   "time": "9:30 AM – 5:00 PM",
+   "free": true,
+   "source": "https://expositionpark.ca.gov/event/socal-museums-free-for-all-at-the-natural-history-museum/",
+   "date": "2027-02-21",
+   "description": "Annual Southern California Museums Free-for-All day offering free general admission at the Natural History Museum and dozens of participating art, science, and heritage museums across SoCal.",
+   "note": "Advance reservations required at nhm.org; general admission only.",
+   "lat": 34.01708,
+   "lng": -118.28869
+  },
+  {
+   "id": "lac-la-lit-and-toy-show-2027",
+   "name": "43rd Annual L.A. Lit & Toy Show",
+   "category": "Shows & Expos",
+   "place": "Hilton Los Angeles Airport, 5711 W Century Blvd, Los Angeles, CA 90045",
+   "time": "9:00 AM – 3:00 PM (early bird 7:00 AM)",
+   "free": false,
+   "price": "$20 general at 9:00 AM ($40 early bird at 7:00 AM)",
+   "source": "https://www.lalitandtoyshow.com/",
+   "date": "2027-02-27",
+   "description": "World-famous Porsche and vintage Volkswagen swap meet with over 300 tables of rare literature, scale models, toys, tools, and memorabilia.",
+   "convention": true,
+   "lat": 33.94619,
+   "lng": -118.38165
+  },
+  {
+   "id": "lac-california-bridal-wedding-expo-2027",
+   "name": "California Bridal & Wedding Expo",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St, Los Angeles, CA 90015",
+   "time": "12:00 PM – 5:00 PM",
+   "free": false,
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-02-28",
+   "description": "Large public bridal and wedding planning expo at the Los Angeles Convention Center featuring wedding pros, tastings, and fashion inspiration.",
+   "convention": true,
+   "lat": 34.04147,
+   "lng": -118.26898
+  },
+  {
+   "id": "lac-star-wars-celebration-2027",
+   "name": "Star Wars Celebration 2027",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St, Los Angeles, CA 90015",
+   "time": "All day",
+   "free": false,
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-04-01",
+   "end": "2027-04-04",
+   "description": "Lucasfilm's massive global fan convention returning to Los Angeles for four days of panels, celebrity guests, exhibits, cosplay, and exclusives.",
+   "convention": true,
+   "lat": 34.04147,
+   "lng": -118.26898
   }
  ],
  "center": [

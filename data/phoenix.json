@@ -54,25 +54,6 @@
    "lng": -112.12709
   },
   {
-   "name": "Lost Dutchman Wildlife Guided Hike",
-   "category": "Outdoors & Nature",
-   "place": "Lost Dutchman State Park, 6109 N. Apache Trail, Apache Junction",
-   "time": "10am",
-   "free": false,
-   "source": "https://azstateparks.com/lost-dutchman/events",
-   "price": "$10–$20/vehicle",
-   "rule": {
-    "dates": [
-     "2026-12-18"
-    ]
-   },
-   "note": "Outdoors250 event with park volunteers.",
-   "description": "Learn about the diverse wildlife of the Sonoran Desert on a guided hike with Arizona State Park volunteers at Lost Dutchman, beneath the Superstition Mountains.",
-   "id": "ph-lost-dutchman-wildlife-guided-hike",
-   "lat": 33.45621,
-   "lng": -111.48122
-  },
-  {
    "name": "2nd Sundays on Mill",
    "category": "Market",
    "place": "Mill Ave, Tempe",
@@ -134,24 +115,6 @@
    "lng": -112.04888
   },
   {
-   "name": "Phoestivus Holiday Market",
-   "category": "Market",
-   "place": "Arizona Center, 455 N 3rd St, Phoenix",
-   "time": "4pm–10pm",
-   "free": true,
-   "source": "https://www.phoestivus.com/",
-   "rule": {
-    "dates": [
-     "2026-12-18"
-    ]
-   },
-   "note": "Suggested $5 donation supports Downtown Phoenix Farmers Market. Dogs welcome.",
-   "description": "Phoestivus is downtown Phoenix's outdoor holiday market with 170+ local vendors, food, live entertainment and festive activities. A fundraiser for the Downtown Phoenix Farmers Market.",
-   "id": "ph-phoestivus-holiday-market",
-   "lat": 33.4525,
-   "lng": -112.06897
-  },
-  {
    "name": "Highline Autos Cars & Coffee",
    "category": "Festival",
    "rule": {
@@ -196,7 +159,6 @@
    "source": "https://phoenixfoodfestivals.com/event/peoria-night-market-6/",
    "rule": {
     "dates": [
-     "2026-12-18",
      "2027-01-08"
     ]
    },
@@ -354,10 +316,6 @@
    "source": "https://dbg.org/events/seasonal-events/",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-20",
      "2026-12-21",
      "2026-12-22",
@@ -381,24 +339,6 @@
    "lng": -111.945,
    "featured": true,
    "why": "Signature holiday tradition"
-  },
-  {
-   "name": "Winter at the Waterfront",
-   "category": "Holiday",
-   "place": "Scottsdale Waterfront, Old Town Scottsdale",
-   "time": "6pm–9pm",
-   "free": true,
-   "source": "https://www.experiencescottsdale.com/event/winter-at-the-waterfront/374951/",
-   "rule": {
-    "dates": [
-     "2026-12-19"
-    ]
-   },
-   "note": "Saturdays Dec 5, 12 and 19.",
-   "description": "Saturday nights along the lit-up Scottsdale Waterfront canal with local musicians, the 36-foot Scottsdazzle tree, hot cocoa and pop-up holiday boutiques in Stetson Plaza.",
-   "id": "ph-winter-at-the-waterfront",
-   "lat": 33.49974,
-   "lng": -111.92866
   },
   {
    "name": "Noon Year's Eve at the Heard Museum",
@@ -772,35 +712,6 @@
    "lng": -111.87568
   },
   {
-   "name": "Chrome for Christmas Car Show & Toy Drive",
-   "category": "Holiday",
-   "place": "West Wind Glendale 9 Drive-In, 5650 N 55th Ave, Glendale",
-   "time": "4pm–8pm",
-   "free": false,
-   "price": "About $29–$45 per car (Eventbrite)",
-   "source": "https://www.eventbrite.com/e/glendale-majestics-chrome-for-christmas-tickets-2000319656941",
-   "date": "2026-12-19",
-   "note": "Bring a toy for the toy drive.",
-   "description": "Glendale Majestics host a holiday lowrider car show and toy drive at the West Wind Glendale drive-in, bringing car culture, community and giving together.",
-   "id": "ph-chrome-for-christmas-car-show-toy-drive",
-   "lat": 33.52069,
-   "lng": -112.17987
-  },
-  {
-   "name": "Downtown Phoenix Holiday Market & Roller Skating",
-   "category": "Holiday",
-   "place": "Holiday at the Acre, 840 N Central Ave",
-   "time": "5pm–10pm",
-   "free": false,
-   "price": "$10 adults, $5 kids",
-   "source": "https://www.eventbrite.com/e/downtown-phoenix-holiday-market-roller-skating-holiday-at-the-acre-tickets-2005095874737",
-   "date": "2026-12-17",
-   "description": "A holiday market with roller skating and live music in downtown Phoenix.",
-   "id": "ph-downtown-phoenix-holiday-market-roller-s",
-   "lat": 33.45805,
-   "lng": -112.07424
-  },
-  {
    "name": "PV Holiday in the Park Movie Night",
    "category": "Holiday",
    "place": "The Park at PV, 12750 N Tatum Blvd",
@@ -859,6 +770,222 @@
    "id": "ph-lost-dutchman-days-rodeo-carnival",
    "lat": 33.43903,
    "lng": -111.53071
+  },
+  {
+   "id": "ph-maricopa-county-home-garden-show-jan-2027",
+   "name": "Maricopa County Home & Garden Show",
+   "category": "Shows & Expos",
+   "place": "Arizona State Fairgrounds, 1826 W McDowell Rd, Phoenix, AZ 85007",
+   "time": "10:00 AM – 5:00 PM",
+   "free": false,
+   "price": "$10 adults; $3 kids 6–12; kids 5 and under free",
+   "source": "https://maricopacountyhomeshows.com/attend/",
+   "date": "2027-01-15",
+   "end": "2027-01-17",
+   "description": "Massive three-day home and garden expo with 1,100+ booths, tiny homes, plant pavilion, free DIY workshops, and local food vendors.",
+   "note": "Senior morning Friday 10 AM – 12 PM is $5 for ages 55+ with ID.",
+   "convention": true,
+   "lat": 33.46962,
+   "lng": -112.09668
+  },
+  {
+   "id": "ph-arizona-fine-art-expo-2027",
+   "name": "Arizona Fine Art Expo",
+   "category": "Art & Craft",
+   "place": "26540 N Scottsdale Rd, Scottsdale, AZ 85255",
+   "time": "10:00 AM – 6:00 PM",
+   "free": false,
+   "source": "https://arizonafineartexpo.com/",
+   "rule": {
+    "dow": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "from": "2027-01-15",
+    "until": "2027-03-28"
+   },
+   "description": "Ten-week juried fine art show where visitors watch more than 100 nationally acclaimed and emerging artists create original works in open studios.",
+   "lat": 33.59881,
+   "lng": -111.92612
+  },
+  {
+   "id": "ph-rock-n-roll-arizona-marathon-2027",
+   "name": "Rock 'n' Roll Arizona Marathon & 5K",
+   "category": "Outdoors & Nature",
+   "place": "Tempe Beach Park, 80 W Rio Salado Pkwy, Tempe, AZ 85281",
+   "time": "Morning races & finish festival",
+   "free": true,
+   "source": "https://www.phoenixmag.com/2026/12/10/festivals-events-in-2027/",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "description": "The Valley's signature running weekend winding through Phoenix, Scottsdale, and Tempe with live bands along the course, kids' races, a 5K, 10K, half marathon, and finish festival at Tempe Beach Park.",
+   "note": "Free to cheer along the route and visit the finish festival; race entry is paid.",
+   "lat": 33.43092,
+   "lng": -111.94181
+  },
+  {
+   "id": "ph-san-tan-full-moon-hike-2027-01-23",
+   "name": "Full Moon Hike at San Tan Mountain Regional Park",
+   "category": "Outdoors & Nature",
+   "place": "San Tan Mountain Regional Park, 6533 W Phillips Rd, Queen Creek, AZ 85144",
+   "time": "6:00 PM – 8:00 PM",
+   "free": false,
+   "price": "Free with park entry ($7 per vehicle); registration required",
+   "source": "https://www.maricopacountyparks.net/events/full-moon-hike123/?print=y",
+   "date": "2027-01-23",
+   "description": "Guided evening ranger hike along Stargazer, Moonlight, and San Tan trails to experience the Sonoran Desert under the full moon.",
+   "note": "Limited to 20 participants; bring flashlights, water, closed-toe shoes, and a jacket.",
+   "lat": 33.15,
+   "lng": -111.64167
+  },
+  {
+   "id": "ph-chandler-lunar-new-year-festival-2027",
+   "name": "Chandler Lunar New Year Festival",
+   "category": "Festival",
+   "place": "Tarwater Elementary School, 2300 S Gardner Dr, Chandler, AZ 85286",
+   "time": "5:30 PM – 8:00 PM",
+   "free": true,
+   "source": "https://www.chandleraz.gov/connection-and-impact/lunar-new-year-festival",
+   "date": "2027-01-29",
+   "description": "Community Lunar New Year celebration featuring student cultural performances, art lessons, interactive booths, and youth vendors celebrating Chinese language and culture.",
+   "lat": 33.27128,
+   "lng": -111.86718
+  },
+  {
+   "id": "ph-mcdowell-mountain-desert-wildflowers-hike-2027",
+   "name": "Desert Wildflowers Guided Hike",
+   "category": "Outdoors & Nature",
+   "place": "McDowell Mountain Regional Park, 16300 McDowell Mountain Park Dr, Fountain Hills, AZ 85268",
+   "time": "11:00 AM – 2:30 PM",
+   "free": false,
+   "price": "Free with park entry ($7 per vehicle)",
+   "source": "https://www.maricopacountyparks.net/events/desert-wildflowers-hike-/0130271/",
+   "date": "2027-01-30",
+   "description": "Four-mile ranger-guided loop hike exploring Sonoran Desert plants, wildlife, and early spring wildflowers.",
+   "lat": 33.6842,
+   "lng": -111.73983
+  },
+  {
+   "id": "ph-arizona-strong-beer-festival-2027",
+   "name": "2027 Arizona Strong Beer Festival",
+   "category": "Food",
+   "place": "Salt River Fields at Talking Stick, 7555 N Pima Rd, Scottsdale, AZ 85258",
+   "time": "11:30 AM – 5:00 PM",
+   "free": false,
+   "source": "https://www.eventeny.com/events/2027-arizona-strong-beer-festival-35925/",
+   "date": "2027-02-06",
+   "description": "Annual craft beer celebration pouring 500+ stouts, Imperial IPAs, barleywines, lagers, and ciders from Arizona and regional breweries at Salt River Fields.",
+   "lat": 33.54538,
+   "lng": -111.88526
+  },
+  {
+   "id": "ph-37th-world-championship-hoop-dance-contest",
+   "name": "37th Annual World Championship Hoop Dance Contest",
+   "category": "Festival",
+   "place": "Heard Museum, 2301 N Central Ave, Phoenix, AZ 85004",
+   "time": "9:00 AM – 5:00 PM",
+   "free": false,
+   "price": "$26 adults; $22 seniors (includes museum access)",
+   "source": "https://heard.org/event/hoop/",
+   "date": "2027-02-06",
+   "end": "2027-02-07",
+   "description": "Top Indigenous hoop dancers from across the U.S. and Canada compete for cash prizes and world titles at the Heard Museum's signature two-day cultural celebration.",
+   "lat": 33.4716,
+   "lng": -112.0722
+  },
+  {
+   "id": "ph-glendale-chocolate-affaire-2027",
+   "name": "The Chocolate Affaire",
+   "category": "Food",
+   "place": "Glendale Civic Center, 5750 W Glenn Dr, Glendale, AZ 85301",
+   "time": "10:00 AM – 5:00 PM",
+   "free": true,
+   "source": "https://phoenix.kidsoutandabout.com/content/chocolate-affaire-glendale-civic-center",
+   "date": "2027-02-13",
+   "end": "2027-02-14",
+   "description": "Valentine's weekend chocolate festival in Downtown Glendale featuring artisan chocolatiers, dessert tastings, chocolate-inspired dishes, and family fun.",
+   "lat": 33.54067,
+   "lng": -112.09013
+  },
+  {
+   "id": "ph-taiyou-con-2027",
+   "name": "Taiyou Con 2027 (18th Annual)",
+   "category": "Shows & Expos",
+   "place": "Mesa Convention Center, 263 N Center St, Mesa, AZ 85201",
+   "time": "Fri 11:30 AM – 12:30 AM; Sat 10:00 AM – 12:30 AM; Sun 10:00 AM – 4:30 PM",
+   "free": false,
+   "source": "https://taiyoucon.com/",
+   "date": "2027-02-19",
+   "end": "2027-02-21",
+   "description": "Family-friendly three-day anime convention and Japanese festival at the Mesa Convention Center with a vendor hall, Solar Japanese Festival, Luna Night Market, and cosplay.",
+   "note": "Free parking at the Mesa Convention Center.",
+   "convention": true,
+   "lat": 33.41968,
+   "lng": -111.82975
+  },
+  {
+   "id": "ph-concours-in-the-hills-2027",
+   "name": "Concours in the Hills",
+   "category": "Shows & Expos",
+   "place": "Fountain Park, 12925 N Saguaro Blvd, Fountain Hills, AZ 85268",
+   "time": "10:00 AM – 3:00 PM",
+   "free": true,
+   "source": "https://concoursinthehills.org/",
+   "date": "2027-02-20",
+   "description": "More than 1,000 collector, exotic, and high-performance cars fill the grassy slopes around Fountain Park's lake and fountain to benefit Phoenix Children's.",
+   "lat": 33.53467,
+   "lng": -112.26133
+  },
+  {
+   "id": "ph-fountain-festival-of-fine-arts-crafts-spring-2027",
+   "name": "Fountain Festival of Fine Arts & Crafts (Spring)",
+   "category": "Art & Craft",
+   "place": "Avenue of the Fountains & Saguaro Blvd, Fountain Hills, AZ 85268",
+   "time": "Fri–Sat 10:00 AM – 5:00 PM; Sun 10:00 AM – 4:00 PM",
+   "free": true,
+   "source": "https://fhchamber.com/artfairs-faqs-copy/",
+   "date": "2027-02-26",
+   "end": "2027-02-28",
+   "description": "Juried fine arts and crafts street festival with nearly 500 artisans, live music, food booths, and beer gardens along the Avenue of the Fountains.",
+   "lat": 33.60458,
+   "lng": -111.71999
+  },
+  {
+   "id": "ph-arizona-boat-rv-off-road-outdoor-expo-2027",
+   "name": "Arizona Boat, RV, Off-Road & Outdoor Expo",
+   "category": "Shows & Expos",
+   "place": "Phoenix Convention Center, 100 N 3rd St, Phoenix, AZ 85004",
+   "time": "Fri 2:00 PM – 8:00 PM; Sat 10:00 AM – 8:00 PM; Sun 10:00 AM – 5:00 PM",
+   "free": false,
+   "price": "$10 adults; kids 15 and under free with paid adult",
+   "source": "https://www.azoutdoorexpo.com/",
+   "date": "2027-02-26",
+   "end": "2027-02-28",
+   "description": "Indoor outdoor-recreation expo at the Phoenix Convention Center showcasing boats, watercraft, RVs, toy haulers, off-road vehicles, and outdoor gear.",
+   "note": "No pets allowed at the show.",
+   "convention": true,
+   "lat": 33.44932,
+   "lng": -112.07005
+  },
+  {
+   "id": "ph-devour-culinary-classic-2027",
+   "name": "Devour Culinary Classic",
+   "category": "Food",
+   "place": "Desert Botanical Garden, 1201 N Galvin Pkwy, Phoenix, AZ 85008",
+   "time": "11:30 AM – 3:00 PM (Early Entry 10:00 AM)",
+   "free": false,
+   "price": "$150 general admission; $225 early entry",
+   "source": "https://devourphoenix.com/",
+   "date": "2027-02-27",
+   "end": "2027-02-28",
+   "description": "Arizona's premier culinary festival bringing top Valley chefs, winemakers, brewers, and artisan food makers together at Desert Botanical Garden.",
+   "lat": 33.46206,
+   "lng": -111.945
   }
  ],
  "center": [

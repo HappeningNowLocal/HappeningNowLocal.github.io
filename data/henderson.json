@@ -141,41 +141,6 @@
    "lng": -115.12532
   },
   {
-   "name": "Water Street Holiday Artisan Fair",
-   "category": "Holiday",
-   "place": "Water Street Plaza",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://www.linkedin.com/posts/discoverhenderson_waterstreetplaza-shopsmallhenderson-hendersonartisans-activity-7506020185619709952-Z-Gh",
-   "date": "2026-12-19",
-   "note": "Local makers, hot cocoa, live acoustic holiday music. Free admission.",
-   "description": "A free holiday artisan fair at Water Street Plaza with dozens of local makers: candles, leather goods, knitted textiles, ceramics and holiday treats. There will be hot cocoa stations and live acoustic holiday music.",
-   "id": "he-water-street-holiday-artisan-fair",
-   "lat": 36.03031,
-   "lng": -114.98094,
-   "featured": true,
-   "why": "Free Water Street holiday fair"
-  },
-  {
-   "name": "Whitney Mesa Solstice Sunset Hike",
-   "category": "Outdoors & Nature",
-   "place": "Whitney Mesa Nature Preserve, 1661 Galleria Dr",
-   "date": "2026-12-19",
-   "time": "4pm–5:30pm",
-   "free": false,
-   "price": "See registration",
-   "source": "https://www.linkedin.com/posts/discoverhenderson_whitneymesa-hendersonhikes-sunsetstroll-activity-7505657169229484034-bvcG",
-   "note": "Guided 1.5-mile sunset walk by Henderson Parks & Rec.",
-   "description": "A naturalist-led, moderate 1.5-mile walk on the Whitney Mesa Active Trail at sunset, covering local geology, desert plants and indigenous history.",
-   "know": [
-    "Wear sturdy shoes and layers.",
-    "Bring a flashlight for the walk back."
-   ],
-   "id": "he-whitney-mesa-solstice-sunset-hike",
-   "lat": 36.08017,
-   "lng": -115.05873
-  },
-  {
    "name": "Ethel M Holiday Cactus Garden Lights",
    "category": "Holiday",
    "place": "Ethel M Chocolates, 2 Cactus Garden Dr, Henderson",
@@ -202,7 +167,6 @@
    "source": "https://themakershivemarket.com/upcoming-markets",
    "rule": {
     "dates": [
-     "2026-12-19",
      "2027-02-20",
      "2027-03-20"
     ]
@@ -346,20 +310,6 @@
    "id": "he-holiday-storytime-at-galleria-at-sunset"
   },
   {
-   "name": "Line It Up: Line Dancing for Adults",
-   "category": "Movies & Music",
-   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
-   "time": "3pm–4:30pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17191921",
-   "date": "2026-12-18",
-   "note": "Adults 18+. No partner or experience needed. Refreshments provided.",
-   "description": "A beginner-friendly line dancing session at the library, with classic and modern line dances to country and pop music broken down step by step.",
-   "id": "he-line-it-up-line-dancing-2026-12-18",
-   "lat": 36.01729,
-   "lng": -115.08007
-  },
-  {
    "name": "Light the World Giving Machines",
    "category": "Holiday",
    "place": "The District at Green Valley Ranch (near Pottery Barn), 2240 Village Walk Dr",
@@ -373,90 +323,6 @@
    "id": "he-light-the-world-giving-machines-2026",
    "lat": 36.02178,
    "lng": -115.08659
-  },
-  {
-   "name": "Christmas Baking with Bluey",
-   "category": "Family",
-   "place": "Henderson Multigenerational Center, 250 S Green Valley Pkwy",
-   "time": "10:10am–11:10am or 11:20am–12:20pm",
-   "free": false,
-   "price": "$35 supply fee (3-week session)",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "rule": {
-    "dates": [
-     "2026-12-16"
-    ]
-   },
-   "note": "NEW · ages 2–7 with a parent; registration required.",
-   "description": "A new City of Henderson kids' kitchen class pairing a Christmas recipe with a Bluey story or coloring page. Runs Wednesdays Dec 2–16.",
-   "know": [
-    "One parent or guardian must take part.",
-    "Strollers aren't allowed in the kitchen.",
-    "Supply fee is paid to the instructor on day one."
-   ],
-   "id": "he-christmas-baking-with-bluey",
-   "lat": 36.01778,
-   "lng": -115.08305
-  },
-  {
-   "name": "Winter Bird House Holiday Workshop",
-   "category": "Art & Craft",
-   "place": "Henderson Multigenerational Center, 250 S Green Valley Pkwy",
-   "time": "4pm–7pm",
-   "free": false,
-   "price": "$25 supply fee",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-16",
-   "note": "NEW · $25 supply fee due at the start.",
-   "description": "Build a snowy winter birdhouse from cardboard paper, glue and a wooden dowel to take home as a holiday decoration.",
-   "id": "he-winter-bird-house-holiday-workshop-2026-12-16",
-   "lat": 36.01778,
-   "lng": -115.08305
-  },
-  {
-   "name": "Parents Night Out: S'MORE Santa Fun",
-   "category": "Family",
-   "place": "Whitney Mesa Recreation Area and Nature Preserve, 1661 Galleria Dr",
-   "time": "See site",
-   "free": false,
-   "price": "$25",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-18",
-   "note": "Kids' drop-off program. Registration $25.",
-   "description": "Kids hike, play Reindeer Games, make s'mores and hear campfire stories with Santa while parents get a night out for holiday shopping.",
-   "id": "he-parents-night-out-smore-santa-fun-2026-12-18",
-   "lat": 36.08017,
-   "lng": -115.05873
-  },
-  {
-   "name": "Cosmic Swim Winter Wonderland",
-   "category": "Family",
-   "place": "Henderson Multigenerational Center Indoor Pool, 250 S Green Valley Pkwy",
-   "time": "See site",
-   "free": false,
-   "price": "$5",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-18",
-   "note": "All ages. Registration $5.",
-   "description": "A festive cosmic-themed night swim with music, lights, glow gear and winter activities at the indoor pool.",
-   "id": "he-cosmic-swim-winter-wonderland-2026-12-18",
-   "lat": 36.01778,
-   "lng": -115.08305
-  },
-  {
-   "name": "Merry Grinchmas at Heritage Bark Park",
-   "category": "Holiday",
-   "place": "Heritage Bark Park, Heritage Park, 350 E Racetrack Rd",
-   "time": "10am–12pm",
-   "free": false,
-   "price": "$7 per dog ($10 day of event)",
-   "source": "https://pubt.io/view/047BCB434083E9CA8C40D1F742B0E858D2939934",
-   "date": "2026-12-19",
-   "note": "Dog event. $7 per pup, $10 day of.",
-   "description": "Bring your dog to meet and take photos with the Grinch, with holiday treats and pop-up agility courses.",
-   "id": "he-merry-grinchmas-at-heritage-bark-park-2026-12-19",
-   "lat": 36.01412,
-   "lng": -114.95333
   },
   {
    "name": "Escape Room: Nightmare Before Christmas",
@@ -519,20 +385,6 @@
    "why": "Free and family-friendly"
   },
   {
-   "name": "Winter Solstice Festival at the Bird Preserve",
-   "category": "Outdoors & Nature",
-   "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr",
-   "time": "2pm–4pm",
-   "free": false,
-   "source": "https://lasvegassun.com/news/2026/nov/18/las-vegas-henderson-fill-holiday-calendars-with-fr/",
-   "date": "2026-12-20",
-   "price": "$15; registration required (ages 8+)",
-   "description": "A self-guided, after-hours visit to the bird preserve with seasonal crafts and refreshments.",
-   "id": "he-winter-solstice-festival-at-the-bird-pre",
-   "lat": 36.07102,
-   "lng": -115.01013
-  },
-  {
    "id": "he-las-vegas-home-show-m-pavilion-2027-01-23",
    "name": "Las Vegas Home Show at M Pavilion",
    "category": "Shows & Expos",
@@ -551,25 +403,6 @@
    ],
    "lat": 35.96522,
    "lng": -115.16922
-  },
-  {
-   "id": "he-santa-at-the-district-gvr-2026",
-   "name": "Free Santa Photos at The District",
-   "category": "Holiday",
-   "place": "The District at Green Valley Ranch (near Sephora, Suite 181), 2240 Village Walk Dr",
-   "time": "Thu 10am–1pm; Sat Dec 19 1pm–4pm",
-   "free": true,
-   "source": "https://www.vegas24seven.com/the-district-at-green-valley-ranch-brings-holiday-markets-community-events-and-seasonal-offers-to-henderson-this-december/",
-   "rule": {
-    "dates": [
-     "2026-12-17",
-     "2026-12-19"
-    ]
-   },
-   "note": "Free; one printed 4x6 photo per family plus a digital copy.",
-   "description": "Santa visits The District on Thursdays during the farmers market and on Dec 19 during the Makers Hive Market. The visit is free, and each family gets one printed 4x6 photo plus a digital copy by email.",
-   "lat": 36.02178,
-   "lng": -115.08659
   },
   {
    "name": "Free Saturday Night Concerts at The Village",
@@ -701,8 +534,8 @@
    "place": "Heritage Park Senior Facility, 300 S Racetrack Rd",
    "time": "9am–12pm",
    "free": true,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/search.html?module=AR&type=CMEVT",
-   "date": "2027-01-09",
+   "source": "https://www.cityofhenderson.com/?navid=1786",
+   "date": "2027-01-02",
    "note": "Free admission for all ages to shop. Handmade items only; no commercial vendors.",
    "description": "A City of Henderson craft sale where local makers sell hand-crafted items, art, jewelry and collectibles from tables at the Heritage Park Senior Facility.",
    "id": "he-upscale-craft-sale-at-heritage-senior-fa",
@@ -751,6 +584,135 @@
    "id": "he-handmade-crafts-gift-market-at-paseo-ver",
    "lat": 36.01729,
    "lng": -115.08007
+  },
+  {
+   "id": "he-nevadas-cultural-landscapes-exhibit-2026",
+   "name": "Art Exhibit: Nevada's Cultural Landscapes",
+   "category": "Art & Craft",
+   "place": "Henderson City Hall, 240 S Water St, Henderson, NV",
+   "time": "7:30 AM – 5:30 PM (Mon–Thu)",
+   "free": true,
+   "source": "https://www.cityofhenderson.com/?navid=1794",
+   "date": "2026-11-17",
+   "end": "2027-03-16",
+   "description": "A free public art exhibition at Henderson City Hall on Water Street exploring the diverse landscapes and communities of Nevada.",
+   "note": "Open during regular City Hall hours, Monday through Thursday.",
+   "lat": 36.02975,
+   "lng": -114.98255
+  },
+  {
+   "id": "he-wallflowers-cone-wall-vases-2027-01-13",
+   "name": "Wallflowers: Cone Wall Vases Pottery Workshop",
+   "category": "Art & Craft",
+   "place": "Mojave Brewing Company, 107 S Water St, Henderson, NV",
+   "time": "6:00 PM – 8:00 PM",
+   "free": false,
+   "source": "https://www.eventbrite.com/e/wallflowers-cone-wall-vases-tickets-2006547530679",
+   "date": "2027-01-13",
+   "description": "Hands-on clay slab pottery workshop on Water Street where guests shape and decorate cone wall vases with botanical impressions and textures. All materials, instruction, and firing are included.",
+   "note": "No pottery experience necessary; advance registration required.",
+   "lat": 36.03405,
+   "lng": -114.98415
+  },
+  {
+   "id": "he-birding-after-hours-2027-01-15",
+   "name": "Birding After Hours at the Bird Viewing Preserve",
+   "category": "Outdoors & Nature",
+   "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr, Henderson, NV",
+   "time": "4:00 PM – 6:00 PM",
+   "free": false,
+   "source": "https://www.cityofhenderson.com/?navid=1786",
+   "date": "2027-01-15",
+   "description": "Take a dusk walk through the 140-acre Henderson Bird Viewing Preserve to spot resident and migratory birds as evening settles over the ponds.",
+   "note": "City of Henderson Parks & Recreation program; pre-registration recommended.",
+   "lat": 36.07102,
+   "lng": -115.01013
+  },
+  {
+   "id": "he-cosmic-swim-2027-01-15",
+   "name": "Cosmic Swim at Henderson Multigenerational Pool",
+   "category": "Family",
+   "place": "Henderson Multigenerational Indoor Pool, 250 S Green Valley Pkwy, Henderson, NV",
+   "time": "7:00 PM – 9:00 PM",
+   "free": false,
+   "source": "https://www.cityofhenderson.com/?navid=1786",
+   "date": "2027-01-15",
+   "description": "Family-friendly evening indoor swim night with glowing lights and music hosted by City of Henderson Parks & Recreation.",
+   "lat": 36.01778,
+   "lng": -115.08305
+  },
+  {
+   "id": "he-used-book-sale-paseo-verde-2027-02",
+   "name": "Friends of Henderson Libraries Used Book Sale",
+   "category": "Market",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy, Henderson, NV",
+   "time": "9:00 AM – 5:00 PM Fri; 9:00 AM – 3:00 PM Sat",
+   "free": true,
+   "source": "https://hendersonlibraries.com/event/16715803",
+   "date": "2027-02-05",
+   "end": "2027-02-06",
+   "description": "Browse bargain books, media, and more at the Friends of Henderson Libraries used book sale at Paseo Verde Library. Fill a provided bag of books for $5.",
+   "note": "Pre-sale is Thursday, Feb. 4 from 5:00 PM to 6:30 PM.",
+   "lat": 36.01729,
+   "lng": -115.08007
+  },
+  {
+   "id": "he-kids-clothing-swap-gibson-2027-02-06",
+   "name": "Kids Clothing Swap at Gibson Library",
+   "category": "Family",
+   "place": "James I. Gibson Library, 100 W Lake Mead Pkwy, Henderson, NV",
+   "time": "9:00 AM – 12:00 PM",
+   "free": true,
+   "source": "https://hendersonlibraries.com/event/18118590",
+   "date": "2027-02-06",
+   "description": "Community kids clothing swap hosted by Henderson Libraries where families can trade gently used children's clothing at no cost.",
+   "lat": 36.03513,
+   "lng": -115.00087
+  },
+  {
+   "id": "he-origins-of-black-history-month-gv-2027-02-06",
+   "name": "More Than a Month: The Origins of Black History Month",
+   "category": "Family",
+   "place": "Green Valley Library, 2797 N Green Valley Pkwy, Henderson, NV",
+   "time": "1:00 PM – 2:00 PM",
+   "free": true,
+   "source": "https://hendersonlibraries.com/event/17881170",
+   "date": "2027-02-06",
+   "description": "UNLV historian Dr. Tyler Parry explores the origins and history of Black History Month and its significance in American history.",
+   "note": "Also presented Thursday, Feb. 11 at 6:00 PM at James I. Gibson Library.",
+   "lat": 36.07073,
+   "lng": -115.08248
+  },
+  {
+   "id": "he-jackpot-ultras-2027-02-19",
+   "name": "Jackpot Ultras 2027",
+   "category": "Outdoors & Nature",
+   "place": "Cornerstone Park, 1600 Wigwam Pkwy, Henderson, NV",
+   "time": "8:00 AM Fri – 8:00 AM Sun",
+   "free": false,
+   "source": "https://allevents.in/henderson/jackpot-ultras-2027/200030008647150",
+   "date": "2027-02-19",
+   "end": "2027-02-21",
+   "description": "Aravaipa Running's annual endurance running festival around Cornerstone Park featuring 6-, 12-, 24-, and 48-hour timed races alongside 50-mile and 100-mile distances.",
+   "note": "Free for spectators to cheer along the park loop; runner registration required.",
+   "lat": 36.03341,
+   "lng": -115.05015
+  },
+  {
+   "id": "he-obmc-pig-roast-2027-02-27",
+   "name": "OBMC 2027 Pig Roast",
+   "category": "Food",
+   "place": "Eagles Aerie Hall, 310 W Pacific Ave, Henderson, NV",
+   "time": "12:00 PM",
+   "free": false,
+   "price": "$30 per person",
+   "source": "https://allevents.in/henderson/obmc-2027-pig-roast/200030202925322",
+   "date": "2027-02-27",
+   "description": "Community pig roast near the Water Street District with barbecued pork and side dishes, a live band, bike games, prize drawings, and a 50/50 raffle.",
+   "lat": 36.02899,
+   "lng": -114.9875,
+   "featured": true,
+   "why": "Annual BBQ pig roast"
   }
  ],
  "center": [

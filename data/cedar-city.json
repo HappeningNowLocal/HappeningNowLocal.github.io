@@ -3,30 +3,6 @@
  "checked": "2026-12-16",
  "events": [
   {
-   "name": "Festival City Christmas Market",
-   "category": "Holiday",
-   "place": "100 W Center St",
-   "time": "12pm–8pm",
-   "free": true,
-   "source": "https://www.duckcreekvillageinn.com/events/festival-city-christmas-market-cedar-city-2026-11-28",
-   "rule": {
-    "dow": [
-     4,
-     5,
-     6
-    ],
-    "from": "2026-11-28",
-    "until": "2026-12-19"
-   },
-   "note": "Thursdays–Saturdays: produce, baked goods, handmade gifts.",
-   "description": "A free holiday market at the Festival City Farmers Market site, held Thursdays to Saturdays through Dec 19. Local vendors sell produce, baked goods and handmade items.",
-   "id": "ce-festival-city-christmas-market",
-   "lat": 37.67701,
-   "lng": -113.07993,
-   "featured": true,
-   "why": "Big holiday market"
-  },
-  {
    "name": "SUMA Exhibition: Tooveep (The Land)",
    "category": "Art & Craft",
    "place": "Southern Utah Museum of Art, 13 S 300 W",
@@ -57,7 +33,7 @@
      2
     ],
     "from": "2026-11-04",
-    "until": "2027-01-26"
+    "until": "2027-03-09"
    },
    "note": "Every Tuesday.",
    "description": "A children's story time every Tuesday at Frontier Homestead State Park Museum.",
@@ -127,37 +103,6 @@
    "id": "ce-cedar-breaks-guided-snowshoe-tours-2027-0",
    "lat": 37.65656,
    "lng": -112.834
-  },
-  {
-   "name": "Parowan Winter Wonderland Chamber Nights",
-   "category": "Holiday",
-   "place": "Parowan Main Street Park",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://www.duckcreekvillageinn.com/cedar-city-events",
-   "rule": {
-    "dates": [
-     "2026-12-19"
-    ]
-   },
-   "description": "Free Winter Wonderland evenings hosted by the Parowan chamber at Main Street Park on three December Saturdays.",
-   "id": "ce-parowan-winter-wonderland-chamber-nights",
-   "lat": 37.8422,
-   "lng": -112.828
-  },
-  {
-   "name": "Bryce Canyon Christmas Bird Count",
-   "category": "Outdoors & Nature",
-   "place": "Bryce Canyon Visitor Center (meet first)",
-   "time": "8am–12pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=97D093D9-BFA1-C0AE-48A1C725DD1DBABD",
-   "date": "2026-12-19",
-   "note": "Free; register by emailing the park contact listed on the NPS page. Park entrance fee applies.",
-   "description": "Join park staff and volunteers counting birds across Bryce Canyon for Audubon's long-running Christmas Bird Count. Meet first at the visitor center.",
-   "id": "ce-bryce-canyon-christmas-bird-count",
-   "lat": 37.6403,
-   "lng": -112.1696
   },
   {
    "name": "Bryce Canyon Geology Ranger Talk",
@@ -242,20 +187,6 @@
    "id": "ce-bryce-canyon-full-moon-hike-january-2027-01-22",
    "lat": 37.57079,
    "lng": -112.18559
-  },
-  {
-   "name": "Wreaths Across America – Cedar City Cemetery",
-   "category": "Holiday",
-   "place": "Cedar City Municipal Cemetery, 685 N Main St",
-   "time": "2pm",
-   "free": true,
-   "source": "https://www.wreathsacrossamerica.org/pages/163478/Overview/?relatedId=0",
-   "date": "2026-12-19",
-   "note": "Free. Wreath placement right after the ceremony.",
-   "description": "A ceremony to remember and honor veterans, followed by placing wreaths on veterans' graves. Anyone can attend or volunteer.",
-   "id": "ce-wreaths-across-america-cedar-city-cem-2026-12-19",
-   "lat": 37.69115,
-   "lng": -113.06442
   },
   {
    "name": "Brian Head New Year's Eve Torchlight Parade & Fireworks",
@@ -361,8 +292,6 @@
    "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
    "rule": {
     "dates": [
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-21",
      "2026-12-22"
     ]
@@ -438,6 +367,182 @@
    "date": "2026-12-25",
    "description": "Christmas Day at Brian Head: kids can get a photo with Santa at Navajo late morning, then try to find him riding the chairs in the afternoon. The first guests to catch him on Chairs 1 and 2 win a prize coupon.",
    "id": "ce-ski-with-santa-at-brian-head",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-brian-head-ice-skating-2026-2027",
+   "name": "Brian Head Outdoor Ice Skating",
+   "category": "Family",
+   "place": "Brian Head Ice Rink, Brian Head, UT 84719",
+   "time": "Daily from 3:00 PM",
+   "free": false,
+   "price": "$19 adults, $14.50 children, $5 skate rental; under 2 free",
+   "source": "https://nowplayingutah.com/event/brian-head-ice-skating/",
+   "date": "2026-12-20",
+   "end": "2027-02-13",
+   "description": "Southern Utah's mountain recreational ice rink nestled among the pines in Brian Head, offering winter skating sessions and hot chocolate.",
+   "lat": 37.70015,
+   "lng": -112.84577
+  },
+  {
+   "id": "ce-brian-head-christmas-buffet-2026-12-25",
+   "name": "Christmas Buffet at the Brian Head Lodge",
+   "category": "Holiday",
+   "place": "Brian Head Lodge, Brian Head, UT 84719",
+   "time": "4:00 PM – 7:00 PM",
+   "free": false,
+   "price": "$39–$69",
+   "source": "https://www.brianhead.com/event/christmas-buffet-at-the-brian-head-lodge/",
+   "date": "2026-12-25",
+   "description": "Holiday Christmas Day dinner buffet at the Lift Bar & Patio in the Brian Head Lodge featuring tri-tip roast, orange-glazed ham, and festive sides.",
+   "lat": 37.70553,
+   "lng": -112.8524
+  },
+  {
+   "id": "ce-brian-head-ski-with-a-ranger-2027-01-08",
+   "name": "Ski with a Ranger at Brian Head (January)",
+   "category": "Outdoors & Nature",
+   "place": "Brian Head Resort, Navajo Base Area, Brian Head, UT 84719",
+   "time": "11:00 AM – 1:00 PM",
+   "free": true,
+   "source": "https://www.brianhead.com/event/ski-with-a-ranger-january/",
+   "date": "2027-01-08",
+   "description": "Family-friendly winter program with Dixie National Forest rangers offering hands-on activity stations at the Navajo base area to explore mountain ecology.",
+   "note": "Base-area ranger activities are free; lift ticket required if skiing.",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-brian-head-neon-night-skiing-2027-01-15",
+   "name": "Themed Night Skiing: Neon Night at Brian Head",
+   "category": "Outdoors & Nature",
+   "place": "Brian Head Resort, Brian Head, UT 84719",
+   "time": "Evening night skiing",
+   "free": false,
+   "price": "Lift ticket required",
+   "source": "https://www.brianhead.com/event/themed-night-skiing-january/",
+   "date": "2027-01-15",
+   "description": "Glow-in-the-dark neon-themed night skiing on Blackfoot and the Giant Steps Conveyor at Brian Head Resort.",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-suu-romeo-and-juliet-2027",
+   "name": "Shakespeare's Romeo and Juliet (SUU Theatre)",
+   "category": "Art & Craft",
+   "place": "Randall L. Jones Theatre, Shakespeare Ln, Cedar City, UT 84720",
+   "time": "7:30 PM – 9:30 PM (2:00 PM matinees Feb 6 & 13)",
+   "free": false,
+   "price": "$12 adults, $10 alumni, $6 youth/non-SUU students; SUU ID free",
+   "source": "https://events.suu.edu/event/romeo-and-juliet",
+   "rule": {
+    "dates": [
+     "2027-02-05",
+     "2027-02-06",
+     "2027-02-08",
+     "2027-02-12",
+     "2027-02-13"
+    ]
+   },
+   "description": "Southern Utah University's Department of Theatre, Dance, & Arts Administration presents Shakespeare's Romeo and Juliet in the Randall L. Jones Theatre.",
+   "lat": 37.67649,
+   "lng": -113.06636
+  },
+  {
+   "id": "ce-brian-head-ski-with-a-ranger-2027-02-12",
+   "name": "Ski with a Ranger at Brian Head (February)",
+   "category": "Outdoors & Nature",
+   "place": "Brian Head Resort, Navajo Base Area, Brian Head, UT 84719",
+   "time": "11:00 AM – 2:00 PM",
+   "free": true,
+   "source": "https://www.brianhead.com/event/ski-with-a-ranger-february/",
+   "date": "2027-02-12",
+   "description": "Free, kid-centered morning with Dixie National Forest rangers featuring educational booths at Navajo and a guided tour on Navajo Express.",
+   "note": "Educational booths are free; lift ticket required for the chairlift tour.",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-brian-head-pajama-party-night-skiing-2027-02-12",
+   "name": "Themed Night Skiing: Pajama Party at Brian Head",
+   "category": "Outdoors & Nature",
+   "place": "Brian Head Resort, Brian Head, UT 84719",
+   "time": "4:00 PM – 8:00 PM",
+   "free": false,
+   "price": "Lift ticket required",
+   "source": "https://www.brianhead.com/event/themed-night-skiing-february/",
+   "date": "2027-02-12",
+   "description": "Wear your coziest pajamas, onesie, or flannel over your ski gear and hit the lit slopes on Blackfoot at Brian Head Resort.",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-brian-head-love-lift-speed-dating-2027-02-14",
+   "name": "The Love Lift Speed Dating at Brian Head",
+   "category": "Holiday",
+   "place": "Brian Head Resort, Blackfoot Chairlift, Brian Head, UT 84719",
+   "time": "11:00 AM – 1:00 PM",
+   "free": true,
+   "source": "https://www.brianhead.com/event/love-lift-speed-dating/",
+   "date": "2027-02-14",
+   "description": "Low-pressure Valentine's Day speed dating on the Blackfoot Chairlift — grab a lanyard, hop in the singles line, and get paired for each ride up the mountain.",
+   "note": "Participation is free; lift ticket or season pass required to ride the chairlift.",
+   "lat": 37.7019,
+   "lng": -112.8504
+  },
+  {
+   "id": "ce-bryce-canyon-presidents-day-fee-free-2027-02-15",
+   "name": "Bryce Canyon National Park Presidents' Day Fee-Free Day",
+   "category": "Outdoors & Nature",
+   "place": "Bryce Canyon National Park, Hwy 63, Bryce, UT 84764",
+   "time": "All day",
+   "free": true,
+   "source": "https://www.doi.gov/pressreleases/interior-department-announces-2027-fee-free-days-national-parks-us-residents",
+   "date": "2027-02-15",
+   "description": "National Park Service entrance fees are waived for U.S. residents on Presidents' Day — the first of five 2027 fee-free days, coinciding with the Bryce Canyon Winter Festival.",
+   "note": "Fee waiver applies to U.S. residents; winter traction and warm layers recommended.",
+   "lat": 37.57079,
+   "lng": -112.18559
+  },
+  {
+   "id": "ce-suu-choirs-concert-2027-02-18",
+   "name": "SUU Choirs Masterworks Series Concert",
+   "category": "Movies & Music",
+   "place": "SUU Eccles Music Center, 351 W University Blvd, Cedar City, UT 84720",
+   "time": "7:30 PM",
+   "free": false,
+   "price": "$10 adults, $8 alumni, $5 youth/students; SUU ID free",
+   "source": "https://nowplayingutah.com/event/suu-choirs-concert/",
+   "date": "2027-02-18",
+   "description": "Southern Utah University's combined choirs present their winter Music Masterworks Series concert at the Eccles Music Center.",
+   "lat": 37.67797,
+   "lng": -113.0676
+  },
+  {
+   "id": "ce-suu-chamber-orchestra-concert-2027-02-26",
+   "name": "SUU Chamber Orchestra Masterworks Concert",
+   "category": "Movies & Music",
+   "place": "SUU Eccles Music Center, 351 W University Blvd, Cedar City, UT 84720",
+   "time": "7:30 PM",
+   "free": false,
+   "price": "$10 adults, $8 alumni, $5 youth/students; SUU ID free",
+   "source": "https://nowplayingutah.com/event/suu-chamber-orchestra-concert/",
+   "date": "2027-02-26",
+   "description": "The SUU Chamber Orchestra performs its winter Music Masterworks Series concert under the direction of Dr. Xun Sun.",
+   "lat": 37.67797,
+   "lng": -113.0676
+  },
+  {
+   "id": "ce-brian-head-every-kid-outdoors-snow-day-2027-03-06",
+   "name": "Every Kid Outdoors Snow Day at Brian Head",
+   "category": "Family",
+   "place": "Brian Head Resort, Brian Head, UT 84719",
+   "time": "9:00 AM – 12:00 PM",
+   "free": true,
+   "source": "https://www.brianhead.com/event/every-kid-outdoors-snow-day/",
+   "date": "2027-03-06",
+   "description": "Utah's Every Kid Outdoors Adventure Challenge kicks off 2027 with a free family snow day featuring outdoor winter activities at Brian Head Resort.",
    "lat": 37.7019,
    "lng": -112.8504
   }

@@ -3,30 +3,6 @@
  "checked": "2026-12-16",
  "events": [
   {
-   "name": "Downtown Farmers Market",
-   "category": "Market",
-   "place": "Vernon Worthen Park, 300 S 400 E",
-   "time": "10am–2pm",
-   "free": true,
-   "source": "https://www.upr.org/community-calendar/event/st-george-downtown-farmers-market-21-10-2026-14-36-23",
-   "rule": {
-    "dow": [
-     6
-    ],
-    "from": "2026-11-07",
-    "until": "2026-12-19"
-   },
-   "note": "Every Saturday, 50+ regional vendors and live music. No market Nov 14.",
-   "description": "The largest farmers market in Washington County, at Vernon Worthen Park every Saturday. Vendors from Washington and Iron counties bring produce, pasture-raised meats, cheeses and artisan goods, and live music starts about 30 minutes after opening.",
-   "know": [
-    "No market Nov 14.",
-    "Free street parking and nearby public lots."
-   ],
-   "id": "st-downtown-farmers-market",
-   "lat": 37.10296,
-   "lng": -113.57491
-  },
-  {
    "name": "North Pole Express",
    "category": "Holiday",
    "place": "Thunder Junction All Abilities Park",
@@ -35,8 +11,6 @@
    "source": "https://www.sgcityutah.gov/activity/special_events/special_events/north_pole_express.php",
    "rule": {
     "dates": [
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-21"
     ]
    },
@@ -132,21 +106,6 @@
    "lng": -113.58186
   },
   {
-   "category": "Outdoors & Nature",
-   "place": "Upper Galoot Picnic Area, Snow Canyon State Park",
-   "free": false,
-   "price": "Park entry",
-   "lat": 37.1957,
-   "lng": -113.64952,
-   "name": "Lunch and Learn at Snow Canyon",
-   "time": "12pm–1pm",
-   "source": "https://stateparks.utah.gov/event/lunch-and-learn/2026-12-18/",
-   "date": "2026-12-18",
-   "note": "Bring your lunch; topic changes each month.",
-   "description": "Pack a lunch and join a Snow Canyon naturalist at Upper Galoot Picnic Area to learn what makes the park unique. Topics change monthly.",
-   "id": "st-lunch-and-learn-at-snow-canyon-2026-12-18"
-  },
-  {
    "name": "Roam Wild Night Market",
    "category": "Market",
    "place": "Historic Downtown St. George",
@@ -206,10 +165,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-21",
      "2026-12-22",
      "2026-12-23"
@@ -268,7 +223,6 @@
    "category": "Movies & Music",
    "rule": {
     "dates": [
-     "2026-12-19",
      "2026-12-26"
     ]
    },
@@ -315,21 +269,6 @@
    "why": "Big annual festival"
   },
   {
-   "name": "Run Run Reindeer 5K Family Fun Run",
-   "category": "Outdoors & Nature",
-   "place": "Ivins City Park, 100 N 100 W, Ivins",
-   "time": "9am",
-   "free": false,
-   "price": "$49",
-   "source": "https://runsignup.com/Race/UT/Ivins/RunRunReindeer5KFunRun",
-   "date": "2026-12-19",
-   "note": "Untimed; pets welcome.",
-   "description": "The 15th annual untimed holiday fun run with Christmas music on the course, reindeer selfie stations, sponsor booths and post-race treats.",
-   "id": "st-run-run-reindeer-5k-family-fun-run-2026-12-19",
-   "lat": 37.11493,
-   "lng": -113.58538
-  },
-  {
    "name": "Dragon's Tail Stair Climb Challenge",
    "category": "Outdoors & Nature",
    "place": "Tech Ridge Staircase, S Tech Ridge Pkwy, St. George",
@@ -337,12 +276,13 @@
    "free": false,
    "price": "Registration fee; see site",
    "source": "https://sgcityutah.gov/activity/special_events/st._george_races/index.php",
-   "date": "2027-01-16",
+   "date": "2027-01-15",
    "note": "City of St. George race. Sprint, endurance, 5K and 1K options.",
-   "description": "The city's toughest race: down and up the 333-step Tech Ridge staircase as many times as you can, plus a 5K/1K course that finishes with the full climb. The last runner standing is crowned Dragon King or Queen.",
+   "description": "Two-day staircase race centered on the 333-step Tech Ridge Staircase, featuring the new Knight's Quest 6-hour endurance challenge on Jan 15 plus 5K, 1K, Sprint, and Endurance events on Jan 16.",
    "id": "st-dragons-tail-stair-climb-challenge-2027-01-16",
    "lat": 37.09799,
-   "lng": -113.59526
+   "lng": -113.59526,
+   "end": "2027-01-16"
   },
   {
    "name": "Lunch and Learn at Snow Canyon (January)",
@@ -523,20 +463,6 @@
    "lng": -113.50436
   },
   {
-   "name": "Jolly Jr. Rangers at Snow Canyon",
-   "category": "Family",
-   "place": "Campground Picnic Area, Snow Canyon State Park, Ivins",
-   "time": "12pm–2pm",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/jolly-jr-rangers-eko/",
-   "date": "2026-12-19",
-   "note": "Free entry for participants.",
-   "description": "Education rangers lead winter-themed nature journaling and hands-on crafts for families and outdoor-loving kids.",
-   "id": "st-jolly-jr-rangers-at-snow-canyon-2026-12-19",
-   "lat": 37.1957,
-   "lng": -113.64952
-  },
-  {
    "name": "Utah Travel Expo (St. George Show)",
    "category": "Shows & Expos",
    "place": "Hilton Garden Inn, 1731 S Convention Center Dr",
@@ -643,6 +569,210 @@
    "id": "st-st-george-area-parade-of-homes",
    "featured": true,
    "why": "Draws tens of thousands"
+  },
+  {
+   "id": "st-explosion-of-color-exhibit-2027",
+   "name": "Explosion of Color Exhibit at Red Cliff Gallery",
+   "category": "Art & Craft",
+   "place": "Red Cliff Gallery, 220 N 200 E, St. George, UT 84770",
+   "time": "Mon–Fri 10:00 AM – 5:00 PM; Sat 12:00 PM – 4:00 PM",
+   "free": true,
+   "source": "https://nowplayingutah.com/event/explosion-of-color-exhibit/",
+   "date": "2027-01-08",
+   "end": "2027-02-18",
+   "description": "All-guild winter art exhibition by the Southern Utah Art Guild featuring vibrant works across multiple mediums by local artists.",
+   "note": "Closed Sundays.",
+   "lat": 37.11087,
+   "lng": -113.57881
+  },
+  {
+   "id": "st-sun-marathon-2027-01-23",
+   "name": "2027 Sun Marathon, Half Marathon, 10K & 5K",
+   "category": "Outdoors & Nature",
+   "place": "Gubler Park, 2375 Rachel Dr, Santa Clara, UT 84765",
+   "time": "7:00 AM",
+   "free": false,
+   "price": "Registration fee varies by distance",
+   "source": "https://nowplayingutah.com/event/2027-sun-marathon/",
+   "date": "2027-01-23",
+   "description": "Winter road race featuring full marathon, half marathon, 10K, and 5K distances along scenic downhill red-rock routes in the Santa Clara and St. George area.",
+   "lat": 37.15017,
+   "lng": -113.66438
+  },
+  {
+   "id": "st-kings-crown-collectables-card-show-2027-01-30",
+   "name": "Kings Crown Collectables Card Show",
+   "category": "Shows & Expos",
+   "place": "Red Lion Hotel, 850 S Bluff St, St. George, UT 84770",
+   "time": "10:00 AM – 5:00 PM (VIP early access 9:00 AM)",
+   "free": true,
+   "source": "https://nowplayingutah.com/event/kings-crown-collectables-card-show/",
+   "date": "2027-01-30",
+   "description": "All-ages collectibles show featuring Pokémon, sports cards, trading card games, comics, and vendors from across Southern Utah.",
+   "note": "General admission is free from 10:00 AM to 5:00 PM; optional VIP early access at 9:00 AM is $10.",
+   "lat": 37.09285,
+   "lng": -113.58601
+  },
+  {
+   "id": "st-rock-n-roll-round-robin-pickleball-2027",
+   "name": "Rock n Roll Round Robin Pickleball Tournament",
+   "category": "Outdoors & Nature",
+   "place": "Little Valley Pickleball Complex, St. George, UT 84790",
+   "time": "All day",
+   "free": false,
+   "price": "Registration fee required (free for spectators)",
+   "source": "https://cms3.revize.com/revize/stgeorge/Spring%20Guide%202027.pdf",
+   "date": "2027-02-04",
+   "end": "2027-02-06",
+   "description": "Three-day City of St. George pickleball tournament with a three-match guarantee across ages 12+, 35+, and 50+ divisions.",
+   "lat": 37.05371,
+   "lng": -113.53895
+  },
+  {
+   "id": "st-snow-canyon-under-the-milky-way-2027-02-05",
+   "name": "Under the Milky Way at Snow Canyon (February)",
+   "category": "Outdoors & Nature",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins, UT 84738",
+   "time": "6:00 PM – 7:30 PM",
+   "free": false,
+   "price": "$15–$20 standard park entry fee",
+   "source": "https://stateparks.utah.gov/event/under-the-milky-way-7/",
+   "date": "2027-02-05",
+   "description": "Ranger-led evening stargazing program at the Snow Canyon Scenic Overlook with telescopes, a constellation tour, and hands-on astronomy activities.",
+   "note": "Bring a chair, blanket, warm layers, and a red flashlight.",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "id": "st-soup-n-bowl-fundraiser-2027-02-06",
+   "name": "Soup 'n Bowl Fundraiser",
+   "category": "Food",
+   "place": "St. George Museum of Art, 47 E 200 N, St. George, UT 84770",
+   "time": "11:00 AM – 1:00 PM",
+   "free": false,
+   "price": "$25 (includes handcrafted ceramic bowl and lunch)",
+   "source": "https://cms3.revize.com/revize/stgeorge/Spring%20Guide%202027.pdf",
+   "date": "2027-02-06",
+   "description": "Annual community fundraiser featuring soup, bread, and dessert served in a handcrafted ceramic bowl of your choice, plus live music, local goods, and museum admission.",
+   "lat": 37.11166,
+   "lng": -113.58186
+  },
+  {
+   "id": "st-snow-canyon-eko-love-your-parks-2027-02-06",
+   "name": "EKO: Love Your Parks at Snow Canyon",
+   "category": "Family",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins, UT 84738",
+   "time": "12:00 PM – 2:00 PM",
+   "free": true,
+   "source": "https://stateparks.utah.gov/event/eko-love-your-parks/",
+   "date": "2027-02-06",
+   "description": "Free Every Kid Outdoors family event at the Campground Picnic Area with Valentine's-themed nature journals, hands-on crafts, and a chance to earn a Utah Forever badge.",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "id": "st-daci-utah-day-of-dance-2027-02-06",
+   "name": "daCi Utah Day of Dance Southern Utah",
+   "category": "Festival",
+   "place": "Eccles Concert Hall, Dolores Doré Eccles Fine Arts Center, 149 S 700 E, St. George, UT 84770",
+   "time": "1:30 PM – 6:00 PM",
+   "free": false,
+   "price": "Paid registration; ages 3 and under free",
+   "source": "https://www.eventbrite.com/e/daci-utah-day-of-dance-southern-utah-2027-tickets-2005999192585",
+   "date": "2027-02-06",
+   "description": "Multi-generational community dance festival welcoming families and all ages for cultural and creative dance workshops and collaborative performances.",
+   "note": "Free parking; no prior dance experience required.",
+   "lat": 37.10758,
+   "lng": -113.5685
+  },
+  {
+   "id": "st-roam-wild-food-fest-2027-02-12",
+   "name": "Roam Wild Food Fest",
+   "category": "Food",
+   "place": "Historic Downtown St. George, Main St, St. George, UT 84770",
+   "time": "Check website for hours",
+   "free": true,
+   "source": "https://roamwildmarket.com/",
+   "date": "2027-02-12",
+   "end": "2027-02-13",
+   "description": "Monthly seasonal downtown market edition spotlighting local food vendors, artisan makers, live music, and Valentine's weekend experiences.",
+   "lat": 37.10682,
+   "lng": -113.58385
+  },
+  {
+   "id": "st-snow-canyon-campfire-confections-2027-02-13",
+   "name": "Campfire Confections at Snow Canyon",
+   "category": "Food",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins, UT 84738",
+   "time": "4:30 PM – 6:00 PM",
+   "free": false,
+   "price": "$4 per person plus park entry fee",
+   "source": "https://stateparks.utah.gov/event/campfire-confections/",
+   "date": "2027-02-13",
+   "description": "Valentine's weekend ranger-led campfire cooking program teaching families how to make creative campfire sweets and treats beyond s'mores.",
+   "note": "Advance registration required; tickets open Feb 2 on the Utah State Parks website.",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "id": "st-snow-canyon-lunch-and-learn-2027-02-19",
+   "name": "Lunch and Learn at Snow Canyon (February)",
+   "category": "Outdoors & Nature",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins, UT 84738",
+   "time": "12:00 PM – 1:00 PM",
+   "free": false,
+   "price": "Program free; standard park entry fee applies",
+   "source": "https://stateparks.utah.gov/event/lunch-and-learn/2027-02-19/",
+   "date": "2027-02-19",
+   "description": "Pack a lunch and join a Snow Canyon naturalist at the Upper Galoot Picnic Area for a monthly talk on what makes the park's desert landscape unique.",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "id": "st-snow-canyon-full-moon-hike-2027-02-20",
+   "name": "Full Moon Hike at Snow Canyon (February)",
+   "category": "Outdoors & Nature",
+   "place": "Snow Canyon State Park, 1002 Snow Canyon Dr, Ivins, UT 84738",
+   "time": "6:30 PM – 8:00 PM",
+   "free": false,
+   "price": "$15–$20 standard park entry fee",
+   "source": "https://stateparks.utah.gov/event/full-moon-hike-13/",
+   "date": "2027-02-20",
+   "description": "Guided moderate ranger hike exploring Snow Canyon's red sandstone and lava flows under the February full moon.",
+   "note": "Advance registration with Snow Canyon park staff required.",
+   "lat": 37.1957,
+   "lng": -113.64952
+  },
+  {
+   "id": "st-st-george-home-expo-2027-03-12",
+   "name": "St. George Home Expo",
+   "category": "Shows & Expos",
+   "place": "Dixie Convention Center, 1835 S Convention Center Dr, St. George, UT 84790",
+   "time": "Fri–Sun (check website for daily hours)",
+   "free": true,
+   "convention": true,
+   "source": "https://stgeorgehomeexpo.com/",
+   "date": "2027-03-12",
+   "end": "2027-03-14",
+   "description": "St. George's largest free home improvement expo bringing together local remodeling, kitchen, bath, solar, roofing, and landscaping pros under one roof.",
+   "lat": 37.07713,
+   "lng": -113.5822
+  },
+  {
+   "id": "st-pinners-conference-st-george-2027-03-19",
+   "name": "Pinners Conference & Expo St. George",
+   "category": "Shows & Expos",
+   "place": "Dixie Convention Center, 1835 S Convention Center Dr, St. George, UT 84790",
+   "time": "Fri 9:00 AM – 8:00 PM; Sat 9:00 AM – 7:00 PM",
+   "free": false,
+   "price": "$12 general admission; $22–$39 class passes; kids 8 & under free",
+   "convention": true,
+   "source": "https://pinnersconference.com/pages/st_george",
+   "date": "2027-03-19",
+   "end": "2027-03-20",
+   "description": "Two-day DIY, crafts, cooking, and lifestyle conference and shopping expo featuring 100 creative classes and local boutique vendors.",
+   "lat": 37.07713,
+   "lng": -113.5822
   }
  ],
  "center": [

@@ -15,10 +15,6 @@
    "source": "https://www.golakehavasu.com/events/12-days-of-christmas/",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-23"
     ]
    },
@@ -214,21 +210,6 @@
    "lng": -114.34461
   },
   {
-   "name": "Sledding with Santa",
-   "category": "Holiday",
-   "place": "Rotary Community Skatepark, 1400 S Smoketree Ave, Lake Havasu City",
-   "time": "5pm–7pm",
-   "free": true,
-   "source": "https://riverscenemagazine.com/events/sledding-with-santa-6/",
-   "date": "2026-12-18",
-   "description": "Lake Havasu City Parks and Recreation's annual evening of sledding, hot cocoa, crafts and pictures with Santa.",
-   "id": "lh-sledding-with-santa",
-   "lat": 34.46767,
-   "lng": -114.33992,
-   "featured": true,
-   "why": "Real sledding in the desert"
-  },
-  {
    "id": "lh-cattail-cove-star-party-2027-01-02",
    "name": "Star Party at Cattail Cove State Park",
    "category": "Outdoors & Nature",
@@ -269,8 +250,6 @@
    "source": "https://www.golakehavasu.com/events/holiday-craft-classes-at-the-aquatic-center/",
    "rule": {
     "dates": [
-     "2026-12-15",
-     "2026-12-16",
      "2026-12-29",
      "2026-12-30"
     ]
@@ -503,6 +482,228 @@
    "lng": -114.3257,
    "featured": true,
    "why": "BBQ festival"
+  },
+  {
+   "id": "lh-holiday-festival-of-lights-english-village",
+   "name": "Holiday Festival of Lights at English Village",
+   "category": "Holiday",
+   "place": "English Village, 422 English Village, Lake Havasu City, AZ 86403",
+   "time": "Nightly (light shows every 30 minutes)",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2026-12-20",
+   "end": "2026-12-31",
+   "description": "Free holiday light displays along the Bridgewater Channel at English Village, with synchronized light shows every 30 minutes through New Year's Eve.",
+   "lat": 34.47285,
+   "lng": -114.34696,
+   "featured": true,
+   "why": "Annual holiday light display"
+  },
+  {
+   "id": "lh-cattail-cove-ranger-led-hike",
+   "name": "Ranger-Led Hike at Cattail Cove State Park",
+   "category": "Outdoors & Nature",
+   "place": "Cattail Cove State Park, Hwy 95 (15 miles south of Lake Havasu City), Lake Havasu City, AZ 86406",
+   "time": "9:00 AM",
+   "free": false,
+   "price": "Free with park entry ($10–$20 per vehicle)",
+   "source": "https://havasuhappens.com/coming-up/",
+   "rule": {
+    "dates": [
+     "2026-12-26",
+     "2027-02-27"
+    ]
+   },
+   "description": "Guided ranger-led desert hike exploring one of Cattail Cove State Park's scenic trails, rotating to a different trail each month.",
+   "lat": 34.36115,
+   "lng": -114.16832
+  },
+  {
+   "id": "lh-library-lego-league-2027",
+   "name": "Library LEGO League",
+   "category": "Family",
+   "place": "Lake Havasu City Library, 1770 McCulloch Blvd N, Lake Havasu City, AZ 86403",
+   "time": "9:00 AM – 11:00 AM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/lake-havasu-city/mohave/county/library/events/havasu",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-02-06"
+    ]
+   },
+   "description": "Free monthly family LEGO building morning at the Lake Havasu City Library for kids ages 5 to 12.",
+   "note": "Children under 10 must be accompanied by an adult.",
+   "lat": 34.47681,
+   "lng": -114.33987
+  },
+  {
+   "id": "lh-fol-book-nook-sale-2027",
+   "name": "Friends of the Library Book Nook Sale",
+   "category": "Market",
+   "place": "Lake Havasu City Library, 1770 McCulloch Blvd N, Lake Havasu City, AZ 86403",
+   "time": "10:00 AM – 2:00 PM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/lake-havasu-city/mohave/county/library/events/havasu",
+   "rule": {
+    "dates": [
+     "2027-01-05",
+     "2027-02-02"
+    ]
+   },
+   "description": "Monthly Friends of the Library lobby book sale held the first Tuesday of each month, with books, DVDs, and CDs at 3 items for $1.",
+   "lat": 34.47681,
+   "lng": -114.33987
+  },
+  {
+   "id": "lh-artisan-main-street-market",
+   "name": "Artisan Main Street Market",
+   "category": "Market",
+   "place": "The KAWS, 2144 McCulloch Blvd N, Lake Havasu City, AZ 86403",
+   "time": "9:00 AM – 1:00 PM",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "rule": {
+    "dow": [
+     3
+    ],
+    "from": "2027-01-06",
+    "until": "2027-02-24"
+   },
+   "description": "Midweek open-air market featuring local makers and bakers selling baked goods, jams, honey, candles, jewelry, and handmade crafts.",
+   "lat": 34.47474,
+   "lng": -114.32647
+  },
+  {
+   "id": "lh-winter-jet-fun-fly-2027",
+   "name": "Winter Jet Fun Fly (RC Jets)",
+   "category": "Shows & Expos",
+   "place": "Jim Sterling Memorial RC Complex, SARA Park, 7200 Dub Campbell Pkwy, Lake Havasu City, AZ 86406",
+   "time": "Daytime (main flying days Fri–Sat)",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-01-14",
+   "end": "2027-01-17",
+   "description": "Four-day radio-controlled turbine jet gathering at SARA Park's RC airfield, drawing pilots and spectators from across the Southwest.",
+   "lat": 34.44207,
+   "lng": -114.25241
+  },
+  {
+   "id": "lh-sxs-on-the-boulevard-2027",
+   "name": "SXS's on the Boulevard",
+   "category": "Shows & Expos",
+   "place": "Downtown Havasu, McCulloch Blvd, Lake Havasu City, AZ 86403",
+   "time": "3:30 PM – 6:00 PM",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "rule": {
+    "dates": [
+     "2027-01-19",
+     "2027-02-16"
+    ]
+   },
+   "description": "Monthly downtown roll-in for side-by-side and UTV enthusiasts along McCulloch Boulevard with prize drawings and dining specials.",
+   "lat": 34.47555,
+   "lng": -114.32859
+  },
+  {
+   "id": "lh-balloon-fest-5k-10k-fun-run-2027",
+   "name": "Balloon Fest 5K/10K Fun Run",
+   "category": "Outdoors & Nature",
+   "place": "Lake Havasu State Park, Windsor 3, 699 London Bridge Rd, Lake Havasu City, AZ 86403",
+   "time": "8:45 AM (10K); 9:00 AM (5K)",
+   "free": false,
+   "price": "$40 advance; $45 day of event",
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-01-23",
+   "description": "Scenic lakeside 5K and 10K fun run held during Havasu Balloon Festival weekend at Lake Havasu State Park.",
+   "lat": 34.49326,
+   "lng": -114.35881
+  },
+  {
+   "id": "lh-13th-annual-vintage-trailer-rally-open-house",
+   "name": "13th Annual Lake Havasu Vintage Trailer Rally: Public Open House",
+   "category": "Shows & Expos",
+   "place": "Lake Havasu State Park, Windsor Beach Overflow Lot, 699 London Bridge Rd, Lake Havasu City, AZ 86403",
+   "time": "10:00 AM – 2:00 PM",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-02-06",
+   "description": "Public open house strolling through restored vintage travel trailers, campers, and classic Airstreams parked by the lake.",
+   "note": "State park vehicle entry fee may apply if parking inside the park.",
+   "lat": 34.49326,
+   "lng": -114.35881
+  },
+  {
+   "id": "lh-horsepower-by-the-lake-2027",
+   "name": "Horsepower By The Lake (5th Annual)",
+   "category": "Shows & Expos",
+   "place": "Havasu Riviera Marina, 2067 Havasu Riviera Pkwy, Lake Havasu City, AZ 86406",
+   "time": "9:00 AM – 2:00 PM",
+   "free": true,
+   "source": "https://www.lake.com/events/horsepower-by-the-lake/",
+   "date": "2027-02-06",
+   "description": "Marina-side car and motorcycle show featuring drag cars, hot rods, classics, custom trucks, and motorcycles along the water.",
+   "lat": 34.44509,
+   "lng": -114.31543
+  },
+  {
+   "id": "lh-desert-hills-fire-spaghetti-dinner-2027",
+   "name": "Desert Hills Fire Auxiliary Spaghetti Dinner",
+   "category": "Food",
+   "place": "Desert Hills Fire Station, 3983 London Bridge Rd, Lake Havasu City, AZ 86404",
+   "time": "4:00 PM – 7:00 PM",
+   "free": false,
+   "price": "$9 (cash only)",
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-02-20",
+   "description": "Community spaghetti dinner fundraiser supporting the Desert Hills Fire Auxiliary.",
+   "lat": 34.54612,
+   "lng": -114.36716
+  },
+  {
+   "id": "lh-havasu-hot-rodz-car-show-2027",
+   "name": "Havasu Hot Rodz Car Show (2nd Annual)",
+   "category": "Shows & Expos",
+   "place": "Rotary Community Park, 1400 S Smoketree Ave, Lake Havasu City, AZ 86403",
+   "time": "Thu 12:00 PM on McCulloch Blvd; Fri 9:00 AM – 4:00 PM; Sat 6:30 AM Show & Shine",
+   "free": true,
+   "source": "https://www.havasuhotrodz.com/",
+   "date": "2027-02-25",
+   "end": "2027-02-27",
+   "description": "Three-day classic car and hot rod show for 1972 and older vehicles across 60+ classes, featuring Rodz on the Blvd, garage tours, a racetrack cruise-in, and Saturday's Show & Shine at Rotary Park.",
+   "note": "Free for spectators; vehicle registration is $65 before Feb 5 ($75 after).",
+   "lat": 34.46767,
+   "lng": -114.33992
+  },
+  {
+   "id": "lh-picklefest-2027",
+   "name": "Picklefest",
+   "category": "Outdoors & Nature",
+   "place": "Dick Samp Memorial Park, 1636 Avalon Ave, Lake Havasu City, AZ 86403",
+   "time": "Daytime",
+   "free": true,
+   "source": "https://havasuhappens.com/coming-up/",
+   "date": "2027-02-26",
+   "end": "2027-02-28",
+   "description": "Three-day pickleball tournament and community festival at Dick Samp Memorial Park.",
+   "lat": 34.52209,
+   "lng": -114.33821
+  },
+  {
+   "id": "lh-parade-of-homes-havasu-living-expo-2027",
+   "name": "Parade of Homes & Havasu Living Expo",
+   "category": "Shows & Expos",
+   "place": "Lake Havasu City (self-guided tour across featured homes), Lake Havasu City, AZ 86403",
+   "time": "10:00 AM – 3:00 PM",
+   "free": false,
+   "price": "$25 early bird; $35 at the door",
+   "source": "https://business.havasuchamber.com/main-calendar",
+   "date": "2027-02-27",
+   "end": "2027-03-07",
+   "description": "Self-guided tour of newly built showcase homes across Lake Havasu City paired with the Havasu Living Expo.",
+   "lat": 34.47555,
+   "lng": -114.32859
   }
  ]
 }

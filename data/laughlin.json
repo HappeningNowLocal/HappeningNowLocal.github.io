@@ -3,34 +3,6 @@
  "checked": "2026-12-16",
  "events": [
   {
-   "name": "Graham Cracker Cottages",
-   "category": "Family",
-   "place": "Laughlin Library, 2840 S Needles Hwy",
-   "time": "4pm–5:30pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/",
-   "date": "2026-12-18",
-   "description": "Kids build holiday houses out of graham crackers, candy and frosting. Ages 0–17 welcome; free while supplies last.",
-   "id": "lau-graham-cracker-cottages-2026-12-18",
-   "lat": 35.14551,
-   "lng": -114.62487
-  },
-  {
-   "name": "Christmas on the Colorado Lighted Boat Parade",
-   "category": "Holiday",
-   "place": "Colorado River (watch from the Laughlin Riverwalk or Bullhead City Community Park)",
-   "time": "5pm Laughlin time (6pm Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/19/596164/christmas-on-the-colorado-lighted-boat-parade/",
-   "date": "2026-12-19",
-   "description": "Decorated boats light up the Colorado River at sunset. Watch from anywhere along the river, or from the Bullhead Belle.",
-   "id": "lau-christmas-on-the-colorado-lighted-boat-parade-2026-12-19",
-   "lat": 35.16193,
-   "lng": -114.57119,
-   "featured": true,
-   "why": "Big annual boat parade"
-  },
-  {
    "name": "New Year, Fresh Start Farmers Market",
    "category": "Market",
    "place": "Optimum Community Center, Bullhead City",
@@ -42,7 +14,9 @@
    "description": "New Year, Fresh Start Farmers Market at Optimum Community Center, Bullhead City. Free.",
    "id": "lau-new-year-fresh-start-farmers-market",
    "lat": 35.14479,
-   "lng": -114.56535
+   "lng": -114.56535,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "12th Annual Slab-O-Rama BBQ Challenge",
@@ -61,26 +35,6 @@
    "lng": -114.61849,
    "featured": true,
    "why": "BBQ festival"
-  },
-  {
-   "name": "Oatman Christmas Bush Decorating",
-   "category": "Holiday",
-   "place": "Oatman Hwy / Main Street, Oatman, AZ",
-   "time": "Any time; bush numbers at Jackass Junction Nov 20",
-   "free": false,
-   "price": "$20 bush fee ($10 back after cleanup)",
-   "source": "https://www.bullheadcity.com/2026/11/20/656585/oatman-christmas-bush-decorating-contest/",
-   "date": "2026-11-20",
-   "end": "2026-12-19",
-   "note": "Decorate through Dec 19; judging Dec 20.",
-   "description": "Oatman's holiday tradition: decorate a desert bush along the road to Oatman. Pick up a bush number at Jackass Junction on Nov 20; judging is Dec 20 and cleanup is Jan 10.",
-   "know": [
-    "No glass ornaments, batteries or edible decorations.",
-    "The decorated bushes are free to drive by and view."
-   ],
-   "id": "lau-oatman-christmas-bush-decorating-2026-11-20",
-   "lat": 35.02639,
-   "lng": -114.38357
   },
   {
    "name": "New Year's Eve Storytime Celebration",
@@ -135,31 +89,6 @@
    "lng": -114.59116
   },
   {
-   "name": "Santa's Coming to Bullhead City (Sleigh Visits)",
-   "category": "Holiday",
-   "place": "Various Bullhead City stops; first stop Boys & Girls Club, 2250 Highland Rd, Bullhead City",
-   "time": "5:30pm & ~6:30pm stops (Arizona time)",
-   "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/10/682354/santas-coming-to-bullhead-city/",
-   "rule": {
-    "dates": [
-     "2026-12-16"
-    ]
-   },
-   "note": "Free. Times are Arizona time (1 hour ahead of Laughlin in winter).",
-   "description": "Santa and his helpers arrive by sleigh with a police escort at two neighborhood stops each night. Kids share Christmas wishes, get a blue Santa hat and a candy cane, and take a photo with Santa. Sponsored by FOP Lodge #50 and BHC Shop with a Cop.",
-   "know": [
-    "Dec 10: Boys & Girls Club (5:30), Bella Vita Apts (6:35).",
-    "Dec 11: Bullhead Belle (5:30), 600 Highway 95 (6:30).",
-    "Dec 14: Chaparral Golf Course (5:30), Bug Emergency (6:15).",
-    "Dec 15: Joshua Springs Senior Living (5:30), PetSmart Mohave Crossroads (6:30).",
-    "Dec 16: Corwin Rd & Lariat Dr (5:30), Scooter's Family Fun Center (6:15)."
-   ],
-   "id": "lau-santa-s-coming-to-bullhead-city-sleigh-vis-2026-12-10",
-   "lat": 35.1042106,
-   "lng": -114.6083433
-  },
-  {
    "name": "XOXO Bullhead City Farmers Market",
    "category": "Market",
    "place": "Community Park, 1251 Highway 95, Bullhead City",
@@ -204,26 +133,121 @@
    "time": "Starts 9am",
    "free": false,
    "price": "TBD",
-   "source": "https://motorevents.net/event/e714219d-3fdd-4a0f-8eed-c09813c6b102-the-showdown-super-show-2027-mt9w0azv",
+   "source": "https://iasca.com/event/3x-laughlin-nv-the-showdown-super-show-presented-by-kicker/",
    "date": "2027-02-27",
    "note": "Billed as a two-day show; only Feb 27 is listed so far. Open to the public.",
    "description": "A mobile audio, car, truck and bike show at Avi Resort with SPL and sound quality lanes, an audio demo area and a full show with Top 25 and Best Of awards.",
    "id": "lau-the-showdown-super-show-2027",
    "lat": 35.0158,
-   "lng": -114.64132
+   "lng": -114.64132,
+   "end": "2027-02-28",
+   "featured": true,
+   "why": "Big annual car & truck show"
   },
   {
-   "name": "Santa's Last Stops in Bullhead City",
-   "category": "Holiday",
-   "place": "Corwin Rd & Lariat Dr (5:30pm); Scooter's Family Fun Center, 2750 Miracle Mile (6:15pm)",
-   "time": "5:30pm and 6:15pm",
+   "id": "lau-sunday-live-music-on-the-river-bullhead-belle",
+   "name": "Sunday Live Music on the River (Bullhead Belle)",
+   "category": "Movies & Music",
+   "place": "Community Park, 1251 Highway 95, Bullhead City, AZ 86429",
+   "time": "1:00 PM",
    "free": true,
-   "source": "https://www.bullheadcity.com/2026/12/16/682360/santas-last-stops-in-bullhead-city/",
-   "date": "2026-12-16",
-   "description": "Santa arrives by sleigh with a police escort for his final neighborhood visits in south Bullhead City. Kids get a blue Santa hat and a candy cane. Sponsored by FOP Lodge #50 and BHC Shop with a Cop.",
-   "id": "lau-santa-s-last-stops-in-bullhead-city",
-   "lat": 35.08544,
-   "lng": -114.59534
+   "source": "https://www.bullheadcity.com/events/",
+   "rule": {
+    "dates": [
+     "2026-12-20",
+     "2026-12-27"
+    ]
+   },
+   "description": "Sunday afternoon live music along the Colorado River waterfront at Bullhead Community Park.",
+   "lat": 35.17944,
+   "lng": -114.85017
+  },
+  {
+   "id": "lau-international-gifts-crafts-show-aquarius",
+   "name": "International Gifts & Crafts Show at Aquarius",
+   "category": "Art & Craft",
+   "place": "Aquarius Casino Resort, 1900 S Casino Dr, Laughlin, NV 89029",
+   "time": "Check venue for hours",
+   "free": true,
+   "source": "https://craftshows.net/Laughlin-NV",
+   "date": "2026-12-31",
+   "end": "2027-01-02",
+   "description": "Three-day New Year's weekend gifts and crafts show featuring handmade crafts, fine art, antiques, collectibles, and flea market exhibitors.",
+   "lat": 35.16275,
+   "lng": -114.57128,
+   "featured": true,
+   "why": "Free New Year's craft show"
+  },
+  {
+   "id": "lau-2027-vision-board-workshop-bhc-library",
+   "name": "2027 Vision Board Workshop",
+   "category": "Art & Craft",
+   "place": "Bullhead City Library, 1170 E Hancock Rd, Bullhead City, AZ 86442",
+   "time": "12:00 PM – 2:00 PM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/bullhead-city/mohave/county/library/events/bullheadcity",
+   "date": "2027-01-09",
+   "description": "Free community workshop at the Bullhead City Library to create a 2027 vision board and set goals for the new year.",
+   "lat": 35.10784,
+   "lng": -114.60634
+  },
+  {
+   "id": "lau-laughlin-resource-fair-2027",
+   "name": "Laughlin Resource Fair",
+   "category": "Family",
+   "place": "Laughlin Library, 2840 S Needles Hwy, Laughlin, NV 89029",
+   "time": "11:00 AM – 1:00 PM",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/widget?id=21414&style=642",
+   "date": "2027-01-27",
+   "description": "Community fair in the Laughlin Library multipurpose room connecting residents with local social services, education, recreation, and community resources.",
+   "lat": 35.14551,
+   "lng": -114.62487
+  },
+  {
+   "id": "lau-2x-monster-trucks-mohave-valley-2027",
+   "name": "2X Monster Trucks Live",
+   "category": "Shows & Expos",
+   "place": "Mohave Valley Raceway, 2750 Laguna Rd, Mohave Valley, AZ 86440",
+   "time": "10:00 AM – 2:15 PM (Show 12:00 PM – 2:00 PM)",
+   "free": false,
+   "source": "https://www.2xmonstertrucks.com/upcoming-events/mohave-valley-az-2027",
+   "date": "2027-02-06",
+   "description": "Family-friendly monster truck show featuring Bounty Hunter, Scarlet Bandit, and freestyle motocross stunts, plus a pre-show pit party, ride truck, and kids' Power Wheels racing.",
+   "note": "Doors and pre-show pit party open at 10:00 AM; ride truck tickets are $15 on site.",
+   "lat": 34.89514,
+   "lng": -114.54985
+  },
+  {
+   "id": "lau-won-bass-mohave-open-2027",
+   "name": "WON BASS Mohave Open",
+   "category": "Outdoors & Nature",
+   "place": "Katherine Landing Marina, 2690 E Katherine Spur Rd, Bullhead City, AZ 86429",
+   "time": "7:00 AM launch; 3:00 PM – 5:30 PM daily live weigh-in",
+   "free": true,
+   "source": "https://wonbassevents.com/pages/winter-open-at-clear-lake-details",
+   "date": "2027-02-18",
+   "end": "2027-02-20",
+   "description": "Three-day Lake Mohave bass fishing tournament at Katherine Landing Marina with morning boat launches and daily live weigh-ins open to spectators.",
+   "note": "Free to watch the launch and weigh-ins at the marina; angler tournament entry is paid.",
+   "lat": 35.2256,
+   "lng": -114.5456
+  },
+  {
+   "id": "lau-bullhead-gun-show-feb-2027",
+   "name": "Bullhead Gun Show",
+   "category": "Shows & Expos",
+   "place": "Bullhead City Chamber of Commerce, 1251 Highway 95, Bullhead City, AZ 86429",
+   "time": "Sat 9:00 AM – 5:00 PM; Sun 9:00 AM – 3:00 PM",
+   "free": false,
+   "price": "$10 general admission; kids 16 and under free with adult",
+   "source": "https://gunshowtrader.com/gun-shows/bullhead-firearms-show/",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "description": "Two-day firearms, knives, ammo, and collectibles show hosted by Arizona Collectibles & Firearms at the Bullhead City Chamber of Commerce.",
+   "note": "Free parking and concessions available on site.",
+   "lat": 35.17944,
+   "lng": -114.85017
   }
  ],
  "center": [

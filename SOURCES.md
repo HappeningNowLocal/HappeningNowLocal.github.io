@@ -608,3 +608,75 @@ Notes from 2026-12-13 (scheduled refresh): No dead sources removed. Southern Uta
 | Salt Lake City | https://www.utahrvshow.com/tickets-2/ | Utah Sportsman's, Vacation & RV Show |
 
 Notes from 2026-12-16 (scheduled refresh): No dead sources removed. Real 404s this run: neonmuseum.org/whats-on/ (use neonmuseum.org), foreverandcompany.ticketspice.com root, vegaslatest.com/calendar/, sandiego.gov/event/, summerlin.com/event, and the eventbrite.com/o/little-saigon-san-diego organizer page; the events using them stay listed until their dates pass. Most other failures are known bot blocks (403/520/timeouts). kingmanarena.com is Kingman, KANSAS (again showed up in search results with a youth rodeo); don't use it. Boulder City chamber feed (bouldercitysbest.com) lists the Dam Short Film Festival on Feb 14 at the Elaine K. Smith Building, but the festival society and Boulder City Review say Feb 17–21 at the Historic Boulder Theatre (used those). Legacy Park's page still shows the Southern Utah Home Show on Jan 22–24; the organizer site says Feb 19–20 (kept). Kingman Treasure Market hours are 10am–4pm per the fairgrounds calendar (fixed from 9am) and it is monthly. Brian Head NYE source switched to brianhead.com (official, 6–7pm). Utah State Parks API is flooded with daily light-show entries; use per-park searches. Parade of Homes (St. George) has no single address, so it has no map pin.
+
+## Added 2026-12-20 (Dec 20, 2026 scheduled refresh)
+
+| City | Source | Notes |
+|---|---|---|
+| Henderson | https://www.cityofhenderson.com/?navid=1786 | City of Henderson official Special Events hub listing Water Street, park, pool, and senior facility events. |
+| Henderson | https://www.cityofhenderson.com/?navid=1794 | City of Henderson Public Art and Galleries page listing free exhibitions at Henderson City Hall on Water Street. |
+| Henderson | https://familyfun.vegas/ | Local family and community events calendar covering Henderson and Las Vegas parks, markets, and seasonal events. |
+| Las Vegas | https://exhibitorly.com/blog/las-vegas-convention-calendar | Month-by-month 2027 Las Vegas trade show and convention calendar across LVCC, Venetian Expo, and Mandalay Bay. |
+| Las Vegas | https://www.nabshow.com/ | Official NAB Show site (LVCC, April 2027). |
+| Las Vegas | https://pizzaexpo.pizzatoday.com/about-the-show/ | Official International Pizza Expo site (LVCC, April 2027). |
+| Las Vegas | https://www.discoverisc.com/west/en-us.html | Official ISC West site (Venetian Expo, April 2027). |
+| Las Vegas | https://signexpo.org/ | Official ISA International Sign Expo site (Mandalay Bay, March–April 2027). |
+| Las Vegas | https://iwceexpo.com/ | Official International Wireless Communications Expo site (LVCC North Hall, March 2027). |
+| Las Vegas | https://www.aaos.org/annual/ | Official AAOS Annual Meeting site (Venetian Expo, March 2027). |
+| Las Vegas | https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html | Official Bellagio Conservatory & Botanical Gardens page with exact 2027 seasonal and Lunar New Year display dates. |
+| Las Vegas | https://tickets.thefoat.com/ | The FOAT ticketing portal listing Las Vegas car, bike, truck, and lowrider shows. |
+| Boulder City | https://www.boulderrailroadmuseum.org/events/ | Nevada State Railroad Museum Boulder City events calendar (Santa Train, North Pole Express, Story Time Trains). |
+| Boulder City | https://sunrisemtb.com/ | Sunrise MTB / Bootleg Canyon Winter Gravity Series official home for Jan/Feb/Mar 2027 mountain bike races at Bootleg Canyon. |
+| Boulder City | https://www.bouldercityartguild.com/ | Boulder City Art Guild gallery, workshops, and fine art exhibitions. |
+| Boulder City | https://www.halfmarathons.net/races/lake-mead-marathon-half-marathon-10k-5k/ | Half Marathon Guide listing for Lake Mead Marathon, Half Marathon, 10K & 5K in Boulder City. |
+| St. George | https://cms3.revize.com/revize/stgeorge/Spring%20Guide%202027.pdf | City of St. George Parks & Community Services official Spring 2027 program & special events guide PDF |
+| St. George | https://roamwildmarket.com/ | Roam Wild Market monthly seasonal market & food fest series in Historic Downtown St. George (Oct–Mar) |
+| St. George | https://stgeorgehomeexpo.com/ | St. George Home Expo at Dixie Convention Center (free admission) |
+| St. George | https://pinnersconference.com/pages/st_george | Pinners Conference & Expo St. George at Dixie Convention Center |
+| St. George | https://southernutahartguild.com/red-cliff-gallery/ | Red Cliff Gallery (Southern Utah Art Guild) rotating free art exhibitions |
+| Cedar City | https://www.brianhead.com/wp-json/tribe/events/v1/events | Brian Head Resort Tribe Events JSON API — Ski with a Ranger, themed night skiing, holiday events, Every Kid Outdoors Snow Day |
+| Cedar City | https://www.duckcreekvillageinn.com/cedar-city-events | Curated Cedar City & Iron County regional events calendar |
+| Zion / Springdale | https://www.zionlodge.com/activities-amenities/events/ | Zion National Park Lodge seasonal holiday and special events |
+| Zion / Springdale | https://www.vacationraces.com/zion-half | Vacation Races Zion Half Marathon & Springdale Town Park Pre-Race Expo |
+| Zion / Springdale | https://www.visitsouthernutah.com/balloons-and-tunes-roundup/ | Visit Southern Utah / Kane County tourism events (East Zion corridor, Balloons and Tunes Roundup) |
+| Zion / Springdale | https://www.doi.gov/pressreleases/interior-department-announces-2027-fee-free-days-national-parks-us-residents | U.S. Dept. of the Interior 2027 National Park Service Fee-Free Days official announcement |
+| Hurricane | https://rockymountaingunshow.com/ | Rocky Mountain Gun Show official schedule (includes Legacy Park, Hurricane) |
+| Hurricane | https://washco.libcal.com/rss.php?cid=9128&m=month | Washington County Library System (Utah) LibCal RSS feed for Hurricane Branch (also cid=9133 Springdale, cid=9127 St. George) |
+| Laughlin | https://www.trumba.com/events-calendar/az/bullhead-city/mohave/county/library/events/bullheadcity | Mohave County Library Bullhead City Branch official Trumba calendar (free workshops, youth STEAM, community events) |
+| Laughlin | https://www.2xmonstertrucks.com/upcoming-events/mohave-valley-az-2027 | 2X Monster Trucks Live at Mohave Valley Raceway (family motorsports events near Bullhead City/Laughlin) |
+| Laughlin | https://gunshowtrader.com/gun-shows/bullhead-firearms-show/ | Bullhead Gun Show at Bullhead City Chamber of Commerce (Feb & Nov dates) |
+| Laughlin | https://wonbassevents.com/pages/winter-open-at-clear-lake-details | WON BASS Mohave Open at Katherine Landing Marina (Lake Mohave tournament launch & public weigh-ins) |
+| Kingman | https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman | Mohave County Library Kingman Branch official Trumba calendar (free crafts, kids clubs, community events) |
+| Kingman | https://www.kingmanchamber.com/first-fridays | Kingman Area Chamber Downtown First Fridays (Apr–Nov) and community calendar |
+| Lake Havasu City | https://business.havasuchamber.com/main-calendar | Lake Havasu Area Chamber of Commerce main calendar (Winterfest, Parade of Homes & Havasu Living Expo) |
+| Lake Havasu City | https://www.trumba.com/events-calendar/az/lake-havasu-city/mohave/county/library/events/havasu | Mohave County Library Lake Havasu City Branch official Trumba calendar (LEGO League, FOL Book Nook Sales, seminars) |
+| Lake Havasu City | https://www.havasuhotrodz.com/ | Havasu Hot Rodz annual classic car & hot rod show (Feb, Rotary Park & McCulloch Blvd) |
+| Phoenix | https://www.phoenixmag.com/2026/12/10/festivals-events-in-2027/ | PHOENIX magazine annual 2027 Valley festivals & events roundup |
+| Phoenix | https://maricopacountyhomeshows.com/attend/ | Maricopa County Home & Garden Show at Arizona State Fairgrounds |
+| Phoenix | https://heard.org/event/hoop/ | Heard Museum World Championship Hoop Dance Contest (Feb) |
+| Phoenix | https://concoursinthehills.org/ | Concours in the Hills charity collector car show at Fountain Park (Feb) |
+| Phoenix | https://fhchamber.com/artfairs-faqs-copy/ | Fountain Hills Chamber Fountain Festival of Fine Arts & Crafts (Feb & Nov) |
+| Phoenix | https://taiyoucon.com/ | Taiyou Con anime convention & Japanese festival at Mesa Convention Center (Feb) |
+| Phoenix | https://www.azoutdoorexpo.com/ | Arizona Boat, RV, Off-Road & Outdoor Expo at Phoenix Convention Center (Feb) |
+| Phoenix | https://devourphoenix.com/ | Devour Culinary Classic at Desert Botanical Garden (Feb) |
+| Phoenix | https://arizonafineartexpo.com/ | Arizona Fine Art Expo in Scottsdale (Jan–Mar) |
+| Phoenix | https://www.chandleraz.gov/connection-and-impact/lunar-new-year-festival | City of Chandler Lunar New Year Festival |
+| Salt Lake City | https://www.visitsaltlake.com/salt-palace-convention-center/attend/facility-events-calendar/ | Official Salt Palace Convention Center facility events calendar (StoryCon, Western Hunting Expo, RootsTech, FanX) |
+| Salt Lake City | https://www.fleamarketslc.com/ | Urban Flea Market at The Gateway (monthly indoor/outdoor vintage and craft market) |
+| Salt Lake City | https://autorama.com/attend/salt-lake-city/ | Salt Lake City Autorama at Mountain America Expo Center (annual Feb custom car show) |
+| Salt Lake City | https://huntexpo.com/daily-schedule/ | Western Hunting & Conservation Expo at Salt Palace Convention Center |
+| Salt Lake City | https://hawkwatch.org/events/ | HawkWatch International raptor meet-and-greets and nature programs in Salt Lake City |
+| San Diego | https://www.delmarfairgrounds.com/location/exhibit-hall | Del Mar Fairgrounds Exhibit Hall official event schedule (motorcycle, tattoo, cat/dog shows, Gem Faire, Bridal Bazaar) |
+| San Diego | https://sandiegomuseumcouncil.org/specials/museum-month/ | San Diego Museum Month (annual February half-price museum pass across 70+ venues) |
+| San Diego | https://www.sandiegobirdfestival.org/ | San Diego Bird Festival (annual February birding festival with free weekend community days) |
+| San Diego | https://www.cnmf.org/events | Cabrillo National Monument Foundation events (Whale Watch Festival, bird walks) |
+| San Diego | https://www.littleitalysd.com/events/mercato | Little Italy Mercato Farmers' Market (San Diego County's largest Saturday & Wednesday farmers market) |
+| Los Angeles | https://www.laconventioncenter.com/events/all | Official Los Angeles Convention Center upcoming events calendar |
+| Los Angeles | https://fairplex.com/upcoming-events/ | Pomona Fairplex official upcoming events (Grand National Roadster Show, expos, fairs) |
+| Los Angeles | https://www.pomonaswapmeet.com/ | Pomona Swap Meet & Classic Car Show at Fairplex |
+| Los Angeles | https://www.longbeachantiquemarket.com/ | Long Beach Antique Market (monthly 3rd-Sunday flea market at Veterans Stadium) |
+| Los Angeles | https://la.smorgasburg.com/ | Smorgasburg LA weekly Sunday open-air food market at ROW DTLA |
+| Los Angeles | https://expositionpark.ca.gov/events/ | Exposition Park official events calendar (SoCal Museums Free-for-All, NHM & park events) |
+| Los Angeles | https://firecracker10k.org/ | Annual L.A. Chinatown Firecracker Lunar New Year run & festival |
+
+Notes from 2026-12-20 (scheduled refresh): No dead sources removed. Added 2027 NPS Fee-Free Days (Presidents' Day Feb 15 free at Zion and Bryce Canyon). Fixed 2 exact duplicates (Henderson Winter Solstice at Bird Viewing Preserve; Las Vegas Rock Rink at Downtown Summerlin), Henderson Upscale Craft Sale date (Jan 2), St. George Dragon's Tail Stair Climb (Jan 15–16), Cedar City Frontier Homestead Storytime Tuesday (extended through Mar 9), Zion daily Ranger Program (extended through Feb 12), Hurricane Sand Hollow Trivia URL, Laughlin Showdown Super Show (2 days, Feb 27–28), and Kingman 75th Anniversary venue/time (Beale St, 5–8 PM).

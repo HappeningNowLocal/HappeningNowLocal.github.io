@@ -20,19 +20,6 @@
    "why": "Community New Year's party"
   },
   {
-   "name": "Wreaths Across America – Springdale",
-   "category": "Holiday",
-   "place": "Jolley-Gifford Cemetery, 221 Paradise Ln, Springdale",
-   "time": "10am",
-   "free": true,
-   "source": "https://www.springdale.utah.gov/calendar.aspx?view=list",
-   "date": "2026-12-19",
-   "description": "A short ceremony followed by wreath placement on veterans' headstones, part of the national Wreaths Across America day.",
-   "id": "zi-wreaths-across-america-springdale",
-   "lat": 37.1907,
-   "lng": -113.001
-  },
-  {
    "name": "Winter Solstice Celebration at Nama-Stay",
    "category": "Holiday",
    "date": "2026-12-21",
@@ -51,26 +38,6 @@
    "id": "zi-winter-solstice-celebration-at-nama-stay"
   },
   {
-   "name": "Free Christmas Movie Nights at Bumbleberry Theater",
-   "category": "Movies & Music",
-   "place": "Bumbleberry Theater, 897 Zion Park Blvd",
-   "time": "6pm",
-   "free": true,
-   "source": "https://suindependent.com/holidays-at-the-bumbleberry-features-movies-karaoke-and-a-joshua-creek-christmas/",
-   "rule": {
-    "dates": [
-     "2026-12-19"
-    ]
-   },
-   "note": "Free. Dec 4: The Star · Dec 11: The Year Without a Santa Claus + Frosty's Winter Wonderland · Dec 19: Christmas with the Kranks. Free Christmas karaoke Dec 3, 6–9pm.",
-   "description": "The Bumbleberry Inn's theater in Springdale screens free holiday movies on three December evenings, plus a free Christmas karaoke night.",
-   "id": "zi-bumbleberry-free-christmas-movies",
-   "lat": 37.18861,
-   "lng": -112.99911,
-   "featured": true,
-   "why": "Free and family-friendly"
-  },
-  {
    "name": "Zion Canyon Visitor Center Ranger Talk",
    "category": "Outdoors & Nature",
    "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
@@ -79,10 +46,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=65F7188C-ECEC-F9B9-5BA9F29D6C48E50E",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-20",
      "2026-12-21",
      "2026-12-22",
@@ -125,7 +88,19 @@
      "2027-01-28",
      "2027-01-29",
      "2027-01-30",
-     "2027-01-31"
+     "2027-01-31",
+     "2027-02-01",
+     "2027-02-02",
+     "2027-02-03",
+     "2027-02-04",
+     "2027-02-05",
+     "2027-02-06",
+     "2027-02-07",
+     "2027-02-08",
+     "2027-02-09",
+     "2027-02-10",
+     "2027-02-11",
+     "2027-02-12"
     ]
    },
    "note": "Free; park entrance fee applies.",
@@ -180,20 +155,6 @@
    "lng": -112.99831
   },
   {
-   "name": "Springdale Library Paint Night",
-   "category": "Art & Craft",
-   "place": "Springdale Library, 126 Lion Blvd, Springdale",
-   "time": "5pm",
-   "free": true,
-   "source": "https://springdalesun.com/events",
-   "date": "2026-12-17",
-   "note": "Adults 18+. All materials provided; space is limited, register at (435) 772-3676.",
-   "description": "A free adult paint night at the Springdale Library with all materials provided.",
-   "id": "zi-springdale-library-paint-night",
-   "lat": 37.19539,
-   "lng": -112.99831
-  },
-  {
    "name": "Super Reader Party at Springdale Library",
    "category": "Family",
    "place": "Springdale Library, 126 Lion Blvd, Springdale",
@@ -206,6 +167,100 @@
    "id": "zi-super-reader-party-at-springdale-library",
    "lat": 37.18784,
    "lng": -112.99849
+  },
+  {
+   "id": "zi-zion-lodge-holiday-celebration-2026",
+   "name": "Celebrate the Holidays at Zion National Park Lodge",
+   "category": "Holiday",
+   "place": "Zion National Park Lodge, Zion Canyon Scenic Dr, Springdale, UT 84767",
+   "time": "Daily (varies by activity)",
+   "free": true,
+   "source": "https://www.zionlodge.com/activities-amenities/events/",
+   "date": "2026-12-20",
+   "end": "2027-01-01",
+   "description": "Festive holiday programming inside Zion Canyon featuring movie nights, hot cocoa, holiday crafts, and visits with Santa and The Grinch through New Year's Day.",
+   "note": "Most lodge activities are free and open to all; Zion National Park entrance fee applies.",
+   "lat": 37.18947,
+   "lng": -112.99693,
+   "featured": true,
+   "why": "Zion Lodge holiday celebration"
+  },
+  {
+   "id": "zi-kanab-train-show-2027-01-15",
+   "name": "2027 Kanab Train Show",
+   "category": "Shows & Expos",
+   "place": "Kanab Center, 20 N 100 E, Kanab, UT 84741",
+   "time": "Fri 4:00 PM – 8:00 PM; Sat 9:00 AM – 4:00 PM",
+   "free": false,
+   "price": "$5 adults; kids free",
+   "source": "https://nowplayingutah.com/event/2027-kanab-train-show/",
+   "date": "2027-01-15",
+   "end": "2027-01-16",
+   "description": "Family-friendly model railroad show packing 12,000 square feet of operating train layouts, displays, and vendors at the Kanab Center.",
+   "note": "Located in Kanab near Zion's East Entrance (about 1 hour from Springdale).",
+   "lat": 37.04841,
+   "lng": -112.52557
+  },
+  {
+   "id": "zi-zion-presidents-day-fee-free-day-2027-02-15",
+   "name": "Zion National Park Presidents' Day Fee-Free Day",
+   "category": "Outdoors & Nature",
+   "place": "Zion National Park, 1 Zion Park Blvd, Springdale, UT 84767",
+   "time": "All day",
+   "free": true,
+   "source": "https://www.doi.gov/pressreleases/interior-department-announces-2027-fee-free-days-national-parks-us-residents",
+   "date": "2027-02-15",
+   "description": "National Park Service entrance fees are waived at Zion National Park for U.S. residents on Presidents' Day, the first of five 2027 fee-free days.",
+   "note": "Fee waiver applies to U.S. residents; arrive early as Presidents' Day weekend brings heavy parking demand.",
+   "lat": 37.19952,
+   "lng": -112.99047,
+   "featured": true,
+   "why": "Free national park entry day"
+  },
+  {
+   "id": "zi-kanab-balloons-and-tunes-roundup-2027-02-19",
+   "name": "Kanab Balloons and Tunes Roundup",
+   "category": "Festival",
+   "place": "755 Fairway Dr & W 100 N Main St, Kanab, UT 84741",
+   "time": "7:30 AM balloon launches; 11:00 AM – 7:00 PM vendor fair & music; 7:00 PM glow/lanterns",
+   "free": true,
+   "source": "https://www.visitsouthernutah.com/balloons-and-tunes-roundup/",
+   "date": "2027-02-19",
+   "end": "2027-02-21",
+   "description": "Annual winter festival near Zion's East Entrance featuring around 40 hot air balloons launching each morning, a downtown vendor fair, live music, Friday lantern launch, and Saturday evening balloon glow.",
+   "note": "All balloon launches and glows are weather permitting.",
+   "lat": 37.04307,
+   "lng": -112.51175,
+   "featured": true,
+   "why": "Big annual balloon festival"
+  },
+  {
+   "id": "zi-zion-half-marathon-expo-2027-02-26",
+   "name": "Zion Half Marathon Pre-Race Expo",
+   "category": "Outdoors & Nature",
+   "place": "Springdale Town Park, 126 Lion Blvd, Springdale, UT 84767",
+   "time": "12:00 PM – 5:00 PM",
+   "free": true,
+   "source": "https://www.vacationraces.com/zion-half",
+   "date": "2027-02-26",
+   "description": "Pre-race expo and runner bib pickup at Springdale Town Park ahead of Saturday's Zion Half Marathon, featuring running gear vendors and community festivities.",
+   "lat": 37.19591,
+   "lng": -112.99844
+  },
+  {
+   "id": "zi-zion-half-marathon-2027-02-27",
+   "name": "Zion Half Marathon",
+   "category": "Outdoors & Nature",
+   "place": "Cable Mountain Lodge, 147 Zion Park Blvd, Springdale, UT 84767",
+   "time": "7:00 AM – 11:00 AM",
+   "free": false,
+   "price": "Paid registration (2027 race sold out; spectators welcome)",
+   "source": "https://www.vacationraces.com/zion-half",
+   "date": "2027-02-27",
+   "description": "Scenic 13.1-mile point-to-point road race starting on Kolob Terrace Road in Virgin and climbing along the Virgin River to finish at Cable Mountain Lodge outside Zion National Park.",
+   "note": "Expect morning traffic delays along SR-9 between Virgin and Springdale.",
+   "lat": 37.19877,
+   "lng": -112.99001
   }
  ],
  "center": [

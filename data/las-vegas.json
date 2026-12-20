@@ -24,45 +24,6 @@
    "lng": -115.15128
   },
   {
-   "name": "The Corner Open Mic: CommUNITY",
-   "category": "Movies & Music",
-   "place": "West Las Vegas Arts Center, 947 W. Lake Mead Blvd",
-   "time": "7pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-12-18",
-   "description": "A free open mic night in The Corner series at the West Las Vegas Arts Center.",
-   "id": "la-the-corner-open-mic-community",
-   "lat": 36.19561,
-   "lng": -115.1547
-  },
-  {
-   "name": "Film Screening: Sankofa",
-   "category": "Movies & Music",
-   "place": "West Las Vegas Arts Center, 947 W. Lake Mead Blvd",
-   "time": "2pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-12-19",
-   "description": "The West Las Vegas Arts Center presents a free screening of the film Sankofa.",
-   "id": "la-film-screening-sankofa",
-   "lat": 36.19561,
-   "lng": -115.1547
-  },
-  {
-   "name": "Young Artists Orchestra Holiday Symphony",
-   "category": "Holiday",
-   "place": "Centennial Hills Park Amphitheatre, 7101 N. Buffalo Dr",
-   "time": "2pm",
-   "free": true,
-   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Season-at-a-Glance.pdf",
-   "date": "2026-12-19",
-   "description": "A free holiday concert by the Young Artists Orchestra at the Centennial Hills Park Amphitheatre.",
-   "id": "la-young-artists-orchestra-holiday-symphony",
-   "lat": 36.28901,
-   "lng": -115.26037
-  },
-  {
    "name": "Downtown Summerlin Farmers Market",
    "category": "Market",
    "place": "1980 Festival Plaza Dr",
@@ -263,27 +224,6 @@
    "lng": -115.15018
   },
   {
-   "name": "Nutcracker Night Market at Tivoli Village",
-   "category": "Holiday",
-   "place": "The Piazza, Tivoli Village, 440 S Rampart Blvd, Las Vegas",
-   "time": "4pm–8pm",
-   "free": true,
-   "source": "https://tivolivillagelv.com/events/tivoli-village-nutcracker-night-market-4d150e31-b64c-4e0c-adaa-02390f9f9812",
-   "note": "Free; Thursdays Dec 3, 10 & 17.",
-   "description": "Tivoli Village's annual holiday night market on Thursdays in December, featuring LV Craft Shows. Shop handcrafted gifts from local artisans with live entertainment, holiday lights and family fun in The Piazza, plus Wish Across the Valley with Make-A-Wish Nevada.",
-   "know": [
-    "Dates listed by Tivoli Village: Dec 3, Dec 10, Dec 17 (4–8pm)."
-   ],
-   "rule": {
-    "dates": [
-     "2026-12-17"
-    ]
-   },
-   "id": "la-nutcracker-night-market-at-tivoli-village",
-   "lat": 36.16746,
-   "lng": -115.28733
-  },
-  {
    "name": "Merry Last-Minute Holiday Market",
    "category": "Market",
    "place": "Silverton, 3333 Blue Diamond Rd",
@@ -342,25 +282,6 @@
    "why": "Big annual parade"
   },
   {
-   "name": "Downtown Summerlin Holiday Parade",
-   "category": "Holiday",
-   "place": "Downtown Summerlin, 1980 Festival Plaza Dr",
-   "time": "6pm",
-   "free": true,
-   "source": "https://summerlin.com/celebrate-the-holidays-at-downtown-summerlin/",
-   "rule": {
-    "dates": [
-     "2026-12-18",
-     "2026-12-19"
-    ]
-   },
-   "note": "Every Friday and Saturday at 6pm, Nov 20–Dec 19 (no parade Nov 27). Free.",
-   "description": "Downtown Summerlin's annual Holiday Parade returns with a new Polar Express-inspired float, snow flurries and Santa, every Friday and Saturday evening through Dec 19.",
-   "id": "la-downtown-summerlin-holiday-parade",
-   "lat": 36.1517,
-   "lng": -115.333
-  },
-  {
    "name": "The Nutcracker at Rock Rink",
    "category": "Holiday",
    "place": "Rock Rink, The Lawn at Downtown Summerlin",
@@ -377,21 +298,6 @@
    "id": "la-nutcracker-at-rock-rink",
    "lat": 36.1517,
    "lng": -115.333
-  },
-  {
-   "name": "Reclaim Night Market",
-   "category": "Market",
-   "place": "Chinatown Plaza, 4205 Spring Mountain Rd",
-   "time": "5pm–10pm",
-   "free": false,
-   "source": "https://lvchinatownplaza.com/events/",
-   "price": "Price not listed",
-   "date": "2026-12-18",
-   "note": "Admission price not listed.",
-   "description": "A night market at Chinatown Plaza bringing together local curators, streetwear brands, designers and fashion-forward creators alongside Chinatown's restaurants.",
-   "id": "la-reclaim-night-market-2026-12-18",
-   "lat": 36.1263,
-   "lng": -115.1963
   },
   {
    "name": "Reclaim Night Market",
@@ -445,19 +351,6 @@
    "id": "la-wetlands-park-new-year-s-eve-sunset-sendoff-2026-12-31",
    "lat": 36.097474,
    "lng": -115.005873
-  },
-  {
-   "name": "702 Market: Pinkmas Market",
-   "category": "Holiday",
-   "place": "Fergusons Downtown, 1028 Fremont St",
-   "time": "1pm–5pm",
-   "free": true,
-   "source": "https://www.fergusonsdowntown.com/events0/702-market-pinkmas-market",
-   "date": "2026-12-19",
-   "description": "The 702 Market brings a pink-themed holiday makers market to Fergusons Downtown.",
-   "id": "la-702-market-pinkmas-market",
-   "lat": 36.16704,
-   "lng": -115.13385
   },
   {
    "name": "Cars & Coffee at LVC Diner",
@@ -567,10 +460,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-16",
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19",
      "2026-12-20",
      "2026-12-21",
      "2026-12-22",
@@ -597,23 +486,6 @@
    "lng": -115.23199,
    "featured": true,
    "why": "Big annual holiday tradition"
-  },
-  {
-   "name": "History Hike at Red Rock Canyon (December)",
-   "category": "Outdoors & Nature",
-   "place": "Red Rock Canyon NCA",
-   "time": "See registration page",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/history-hike-3/",
-   "date": "2026-12-17",
-   "know": [
-    "Free guided BLM hike; advance registration required.",
-    "No Scenic Drive timed-entry reservation needed for registered hikers."
-   ],
-   "description": "A free BLM ranger-led hike exploring the human history of Red Rock Canyon.",
-   "id": "la-history-hike-at-red-rock-canyon-december",
-   "lat": 36.13557,
-   "lng": -115.42792
   },
   {
    "name": "First Creek Hike at Red Rock Canyon",
@@ -742,49 +614,6 @@
    "lng": -115.30547
   },
   {
-   "name": "Christmas at the Creek",
-   "category": "Holiday",
-   "place": "3939 N Bradley Rd",
-   "time": "5pm–7pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/christmas-at-the-creek-tickets-1991207757003",
-   "date": "2026-12-18",
-   "note": "Free tickets on Eventbrite.",
-   "description": "The second annual Christmas at the Creek, a community holiday evening benefiting Lighthouse Charities.",
-   "id": "la-christmas-at-the-creek",
-   "lat": 36.2385,
-   "lng": -115.2515
-  },
-  {
-   "name": "Wetlands Park Birding 101",
-   "category": "Outdoors & Nature",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "9am–11am",
-   "free": false,
-   "price": "$5",
-   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
-   "date": "2026-12-19",
-   "note": "$5, ages 10+; advance registration required.",
-   "description": "A beginner-friendly introduction to identifying and watching birds at Wetlands Park and in your own neighborhood.",
-   "id": "la-wetlands-park-birding-101",
-   "lat": 36.10028,
-   "lng": -115.02224
-  },
-  {
-   "name": "Christmas at Craig Ranch Park",
-   "category": "Holiday",
-   "place": "Craig Ranch Regional Park Garden Plaza, 628 W Craig Rd, North Las Vegas",
-   "time": "11am–3pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/christmas-at-craig-ranch-park-in-the-garden-plaza-tickets-2004033306567",
-   "date": "2026-12-19",
-   "note": "Free; toys and bikes while supplies last (child must be present).",
-   "description": "A free holiday day in Craig Ranch Park's Garden Plaza with festive lights, holiday fun and a visit from Santa.",
-   "id": "la-christmas-at-craig-ranch-park",
-   "lat": 36.23972,
-   "lng": -115.23272
-  },
-  {
    "name": "Dream Big Youth Festival",
    "category": "Festival",
    "place": "MLK Statue, 1344 W Carey Ave",
@@ -876,20 +705,6 @@
    "lat": 36.11474,
    "lng": -115.13434,
    "id": "la-christmas-eve-eve-triple-feature"
-  },
-  {
-   "name": "An Unforgettable Christmas with Eddie Wakes",
-   "category": "Movies & Music",
-   "date": "2026-12-19",
-   "place": "West Charleston Library, 6301 W Charleston Blvd",
-   "time": "7pm–8pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/16289737",
-   "description": "Jazz and soul baritone Eddie Wakes sings holiday classics and original tunes in a nostalgic, Nat King Cole-inspired Christmas show.",
-   "note": "Free library concert.",
-   "id": "la-an-unforgettable-christmas-with-eddie-wakes",
-   "lat": 36.15824,
-   "lng": -115.2311
   },
   {
    "name": "ARMOR Las Vegas Gun Show",
@@ -1013,20 +828,6 @@
    "lng": -115.26983
   },
   {
-   "name": "Unidos Por Los Niños",
-   "category": "Holiday",
-   "place": "East Las Vegas Community Center, 250 N Eastern Ave",
-   "time": "12pm–3pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-19",
-   "note": "Free. Toy for kids 10 and under who attend.",
-   "description": "The second annual holiday event with live performances, family activities and Santa. Kids 10 and under can get a free toy, and families can get one free food pantry visit while supplies last.",
-   "id": "la-unidos-por-los-ni-os-2026-12-19",
-   "lat": 36.16594,
-   "lng": -115.11569
-  },
-  {
    "name": "SHOT Show 2027 (industry only)",
    "category": "Shows & Expos",
    "place": "Venetian Expo, 201 Sands Ave",
@@ -1081,35 +882,6 @@
    "lng": -115.17582
   },
   {
-   "name": "Winter Wonderland Swim Party",
-   "category": "Holiday",
-   "place": "Pavilion Center Indoor Pool, 101 S Pavilion Center Dr",
-   "time": "5pm–7:30pm",
-   "free": false,
-   "price": "$4 per person",
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-18",
-   "note": "$4; no passes accepted. Mermaid show at 6pm.",
-   "description": "A holiday pool party with photos with Santa, ornament making, Snowman Soup hot chocolate and a 6pm holiday show by the Nevada Desert Mermaids synchronized swim club.",
-   "id": "la-winter-wonderland-swim-party-2026-12-18",
-   "lat": 36.17295,
-   "lng": -115.33417
-  },
-  {
-   "name": "Friends of Huntridge Park Holiday Farmers Market",
-   "category": "Market",
-   "place": "Huntridge Circle Park, 1251 S Maryland Pkwy",
-   "time": "9am–2pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-19",
-   "note": "Free admission. One day only.",
-   "description": "A one-day holiday farmers market with produce, baked goods, artisan crafts, local vendors, entertainment and art, presented by Friends of Huntridge Park, the city and the Intuitive Forager.",
-   "id": "la-friends-of-huntridge-park-holiday-far-2026-12-19",
-   "lat": 36.15546,
-   "lng": -115.13732
-  },
-  {
    "name": "Enchant Christmas at Las Vegas Ballpark",
    "category": "Holiday",
    "place": "Las Vegas Ballpark, 1650 S Pavilion Center Dr",
@@ -1138,7 +910,6 @@
    "source": "https://familyfun.vegas/event/flick-float-at-hollywood-aquatic-center/2027-01-22/",
    "rule": {
     "dates": [
-     "2026-12-18",
      "2027-01-22"
     ]
    },
@@ -1199,47 +970,6 @@
    "lng": -115.20531
   },
   {
-   "name": "Winter Kids Night Out at Bob Price Recreation Center",
-   "category": "Family",
-   "place": "Bob Price Recreation Center, 2050 Bonnie Ln",
-   "time": "6pm–9pm",
-   "free": false,
-   "price": "$10",
-   "source": "https://familyfun.vegas/event/winter-kids-night-out-at-bob-price-recreation-center/",
-   "date": "2026-12-18",
-   "description": "A holiday-themed Kids Night Out for ages 6–12 with games, crafts, food and a movie.",
-   "id": "la-winter-kids-night-out-at-bob-price-recre",
-   "lat": 36.19688,
-   "lng": -115.0461
-  },
-  {
-   "name": "Teen Late Nights: Holiday Pajama Party",
-   "category": "Family",
-   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
-   "time": "7:30pm–10:30pm",
-   "free": false,
-   "price": "$10",
-   "source": "https://familyfun.vegas/event/teen-late-nights-holiday-pajama-party/",
-   "date": "2026-12-18",
-   "description": "A Christmas-pajama party for teens 12–16 with games, sweet treats and holiday fun.",
-   "id": "la-teen-late-nights-holiday-pajama-party",
-   "lat": 36.05532,
-   "lng": -115.16336
-  },
-  {
-   "name": "Mingle With Kris Kringle",
-   "category": "Holiday",
-   "place": "Silverado Ranch Community Center, 9855 Gilespie St",
-   "time": "Morning (see source)",
-   "free": true,
-   "source": "https://familyfun.vegas/event/mingle-with-kris-kringle/",
-   "date": "2026-12-19",
-   "description": "A Clark County Parks & Rec pajama breakfast with Santa, holiday crafts and sweet treats for families.",
-   "id": "la-mingle-with-kris-kringle",
-   "lat": 36.05532,
-   "lng": -115.16336
-  },
-  {
    "name": "Ready, Set, Glow! Kids Night Out",
    "category": "Family",
    "place": "Silverado Ranch Community Center, 9855 Gilespie St",
@@ -1279,21 +1009,6 @@
    "id": "la-postcards-from-christmas-at-bellagio-con",
    "lat": 36.11232,
    "lng": -115.17872
-  },
-  {
-   "name": "The Rock Rink at Downtown Summerlin",
-   "category": "Holiday",
-   "place": "Downtown Summerlin, 1980 Festival Plaza Dr",
-   "time": "See source",
-   "free": false,
-   "price": "See source",
-   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
-   "date": "2026-11-20",
-   "end": "2027-01-18",
-   "description": "Outdoor holiday ice skating at Downtown Summerlin with a full calendar of programming, including Heroes Nights on Tuesdays with first-responder discounts.",
-   "id": "la-the-rock-rink-at-downtown-summerlin",
-   "lat": 36.15029,
-   "lng": -115.3332
   },
   {
    "name": "Santa Chalet at Downtown Summerlin",
@@ -1426,35 +1141,6 @@
    "why": "Strip-wide New Year's fireworks"
   },
   {
-   "id": "la-nlv-toy-giveaway-liberty-park-2026-12-19",
-   "name": "North Las Vegas Annual Toy Giveaway",
-   "category": "Holiday",
-   "place": "Liberty Park at North Las Vegas City Hall, 2250 Las Vegas Blvd N",
-   "time": "8am until supplies run out",
-   "free": true,
-   "source": "https://nlvnews.com/north-las-vegas-continues-holiday-event-lineup-following-thanksgiving-giveaways/",
-   "date": "2026-12-19",
-   "note": "Free toys for kids 1–15 who are present.",
-   "description": "The city's annual holiday toy giveaway offers free toys for children ages 1 to 15 who attend, plus ornament making with the North Las Vegas Library District.",
-   "lat": 36.17433,
-   "lng": -115.13758
-  },
-  {
-   "id": "la-nlv-pool-plunge-silver-mesa-2026-12-19",
-   "name": "North Las Vegas Pool Plunge",
-   "category": "Holiday",
-   "place": "Silver Mesa Pool, 4025 Allen Ln, North Las Vegas",
-   "time": "11am–1pm",
-   "free": false,
-   "price": "$3",
-   "source": "https://nlvnews.com/north-las-vegas-continues-holiday-event-lineup-following-thanksgiving-giveaways/",
-   "date": "2026-12-19",
-   "note": "Ages 8+. $3 per person.",
-   "description": "Brave the chilly water at the city's annual Pool Plunge, then warm up with hot cocoa, doughnuts and ornament decorating. For ages 8 and older.",
-   "lat": 36.19388,
-   "lng": -115.18783
-  },
-  {
    "id": "la-nlv-resolution-run-5k-2027-01-09",
    "name": "NLV Resolution Run 5K",
    "category": "Outdoors & Nature",
@@ -1511,44 +1197,6 @@
    "lng": -114.06848
   },
   {
-   "name": "Horse-Drawn Carriage Rides at Tivoli Village",
-   "category": "Holiday",
-   "place": "Tivoli Village, 400 S. Rampart Blvd",
-   "time": "4pm–8pm",
-   "free": false,
-   "source": "https://tivolivillagelv.com/events/tivoli-village-horse-drawn-carriage-rides-2026/",
-   "rule": {
-    "dow": [
-     4,
-     5,
-     6
-    ],
-    "until": "2026-12-19",
-    "from": "2026-12-03"
-   },
-   "note": "Thu–Sat, Dec 3–19. $20 per ride for up to five people.",
-   "description": "Holiday carriage rides around Tivoli Village on Thursday, Friday and Saturday evenings. All proceeds go to Make-A-Wish Nevada.",
-   "know": [
-    "Maximum combined weight of 350 lbs per ride."
-   ],
-   "id": "la-horse-drawn-carriage-rides-at-tivoli-vil",
-   "lat": 36.16657,
-   "lng": -115.28628
-  },
-  {
-   "name": "A Very Merry Makeke at Silverton",
-   "category": "Market",
-   "place": "Silverton Casino Lodge, 3333 Blue Diamond Rd",
-   "time": "12pm–6pm",
-   "free": true,
-   "source": "https://alohaspecialties.com/pages/events",
-   "date": "2026-12-19",
-   "description": "An island-style holiday market with 70+ local vendors, Santa photos, train rides, a petting zoo, character meet-and-greets, food and music.",
-   "id": "la-a-very-merry-makeke-at-silverton",
-   "lat": 36.04172,
-   "lng": -115.18423
-  },
-  {
    "name": "Downtown PARC Car Gathering",
    "category": "Shows & Expos",
    "place": "Doberman Drawing Room, 1025 S 1st St",
@@ -1577,7 +1225,6 @@
    "source": "https://www.nvbbq.org/",
    "rule": {
     "dates": [
-     "2026-12-16",
      "2027-01-20"
     ]
    },
@@ -1600,20 +1247,6 @@
    "id": "la-gingerbread-jingle-bells",
    "lat": 36.0989,
    "lng": -115.1101
-  },
-  {
-   "name": "Polar Express Storytime",
-   "category": "Family",
-   "place": "Alexander Library, 1755 W. Alexander Rd, North Las Vegas",
-   "time": "7pm–7:30pm",
-   "free": true,
-   "source": "https://www.8newsnow.com/news/local-news/list-family-friendly-holiday-programs-from-north-las-vegas-library-district/",
-   "date": "2026-12-17",
-   "note": "Ages 5–11.",
-   "description": "An evening Polar Express storytime at the North Las Vegas Library District's Alexander Library.",
-   "id": "la-polar-express-storytime",
-   "lat": 36.21885,
-   "lng": -115.16717
   },
   {
    "name": "Taste the Dream Food Truck Festival & Community Resource Fair",
@@ -2160,34 +1793,6 @@
    "lng": -115.28971
   },
   {
-   "name": "Gold Spike Night Market",
-   "category": "Market",
-   "place": "Gold Spike, 217 Las Vegas Blvd N",
-   "time": "5pm–11pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/gold-spike-night-market-tickets-2005308313146",
-   "date": "2026-12-18",
-   "note": "Free RSVP on Eventbrite.",
-   "description": "Local makers, food bites and a lively evening crowd at the Gold Spike's night market in downtown Las Vegas.",
-   "id": "la-gold-spike-night-market",
-   "lat": 36.17097,
-   "lng": -115.14056
-  },
-  {
-   "name": "Festive Fusion: An East West Holiday Celebration",
-   "category": "Holiday",
-   "place": "Winchester Cultural Center, 3130 McLeod Dr",
-   "time": "6pm–7pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/festive-fusion-2026-an-east-west-holiday-celebration-tickets-2003801079971",
-   "date": "2026-12-19",
-   "note": "Free tickets on Eventbrite.",
-   "description": "Young musicians perform a mix of traditional Chinese music, popular favorites and holiday selections at the Winchester Cultural Center.",
-   "id": "la-festive-fusion-an-east-west-holiday-cele",
-   "lat": 36.14621,
-   "lng": -115.10991
-  },
-  {
    "name": "4-H Winter Adventure Hike",
    "category": "Outdoors & Nature",
    "place": "Clark County Lifelong Learning Center, 8050 Paradise Rd",
@@ -2264,6 +1869,316 @@
    "id": "la-riparian-remnants-art-exhibit-at-wetland",
    "lat": 36.10028,
    "lng": -115.02224
+  },
+  {
+   "id": "la-red-rock-winter-solstice-moonstruck-2026-12-21",
+   "name": "Winter Solstice Moonstruck: Full Moon Guided Hike",
+   "category": "Outdoors & Nature",
+   "place": "Red Rock Canyon National Conservation Area, 1000 Scenic Loop Dr, Las Vegas, NV",
+   "time": "4:00 PM – 6:30 PM",
+   "free": true,
+   "source": "https://www.redrockcanyonlv.org/events/",
+   "date": "2026-12-21",
+   "description": "Guided evening full-moon hike at Red Rock Canyon led by certified interpretive guides to mark the winter solstice.",
+   "note": "Program is free; park entry fee or timed-entry reservation may apply. Call (702) 515-5367 to register.",
+   "lat": 36.04103,
+   "lng": -115.51676
+  },
+  {
+   "id": "la-wetlands-raptors-birding-walk-2027-01-02",
+   "name": "Raptors: Hunters of the Sky Birding Walk",
+   "category": "Outdoors & Nature",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "8:00 AM – 10:00 AM",
+   "free": false,
+   "price": "$5 (ages 10+)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-01-02",
+   "description": "Guided two-mile birding walk with a Red Rock Audubon Society expert and Wetlands Park naturalist to spot hawks, falcons, and other birds of prey.",
+   "note": "Advance registration required; binoculars and scopes available to borrow.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-red-rock-water-cycle-hike-2027-01-03",
+   "name": "Torrent or Trickle?: A Water Cycle Hike",
+   "category": "Outdoors & Nature",
+   "place": "Red Rock Canyon National Conservation Area, 1000 Scenic Loop Dr, Las Vegas, NV",
+   "time": "9:00 AM – 11:30 AM",
+   "free": true,
+   "source": "https://www.redrockcanyonlv.org/events/",
+   "date": "2027-01-03",
+   "description": "Interpretive guided hike at Red Rock Canyon exploring how water shapes the Mojave Desert landscape.",
+   "note": "Program is free; park entry fee applies. Call (702) 515-5367 to register.",
+   "lat": 36.04103,
+   "lng": -115.51676
+  },
+  {
+   "id": "la-red-rock-junior-rangers-2027-01-03",
+   "name": "Red Rock Junior Rangers",
+   "category": "Family",
+   "place": "Red Rock Canyon National Conservation Area, 1000 Scenic Loop Dr, Las Vegas, NV",
+   "time": "10:30 AM – 12:00 PM",
+   "free": true,
+   "source": "https://www.redrockcanyonlv.org/events/",
+   "date": "2027-01-03",
+   "description": "Hands-on ranger-led youth nature program at Red Rock Canyon introducing kids to desert wildlife, geology, and conservation.",
+   "note": "Program is free; park entry fee applies. Call (702) 515-5367 to register.",
+   "lat": 36.04103,
+   "lng": -115.51676
+  },
+  {
+   "id": "la-wetlands-hands-on-cleanup-2027-01-09",
+   "name": "Wetlands: Hands On! Trailhead Stewardship",
+   "category": "Outdoors & Nature",
+   "place": "Wetlands Park Sunrise Trailhead, S Hollywood Blvd, Las Vegas, NV",
+   "time": "9:00 AM – 11:00 AM",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/wetlands-hands-on-tickets-2005488932383",
+   "date": "2027-01-09",
+   "description": "Monthly volunteer stewardship project at Clark County Wetlands Park helping clean up Sunrise Trailhead after the holidays.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-bellagio-conservatory-lunar-new-year-2027",
+   "name": "Bellagio Conservatory Lunar New Year Display",
+   "category": "Festival",
+   "place": "Bellagio Conservatory & Botanical Gardens, 3600 S Las Vegas Blvd, Las Vegas, NV",
+   "time": "Open 24 hours",
+   "free": true,
+   "source": "https://bellagio.mgmresorts.com/en/entertainment/conservatory-botanical-garden.html",
+   "date": "2027-01-09",
+   "end": "2027-03-06",
+   "description": "Bellagio's 14,000-square-foot botanical conservatory transforms into an elaborate Lunar New Year display filled with symbolic floral sculptures and seasonal plantings.",
+   "note": "Free to visit; weekdays and early mornings are less crowded.",
+   "lat": 36.11232,
+   "lng": -115.17872
+  },
+  {
+   "id": "la-wetlands-hike-and-write-2027-01-15",
+   "name": "Hike & Write at Wetlands Park",
+   "category": "Art & Craft",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "10:00 AM – 12:00 PM",
+   "free": true,
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-01-15",
+   "description": "Guided nature walk followed by refreshments and poetry sharing at the Visitor Center, presented in partnership with the Clark County Public Arts Office.",
+   "note": "Ages 12+; all skill levels welcome. Advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-red-rock-surviving-in-canyon-2027-01-16",
+   "name": "Surviving in Red Rock Canyon",
+   "category": "Outdoors & Nature",
+   "place": "Red Rock Canyon National Conservation Area, 1000 Scenic Loop Dr, Las Vegas, NV",
+   "time": "9:30 AM – 11:30 AM",
+   "free": true,
+   "source": "https://www.redrockcanyonlv.org/events/",
+   "date": "2027-01-16",
+   "description": "Guided interpretive program at Red Rock Canyon exploring desert survival skills and how plants, wildlife, and people adapt to the Mojave.",
+   "note": "Program is free; park entry fee applies. Call (702) 515-5367 to register.",
+   "lat": 36.04103,
+   "lng": -115.51676
+  },
+  {
+   "id": "la-wetlands-safari-cart-tours-2027-01-24",
+   "name": "Wetlands Park Safari Cart Tours",
+   "category": "Outdoors & Nature",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "10:00 AM, 11:00 AM, or 12:00 PM",
+   "free": false,
+   "price": "$7 (ages 8+)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-01-24",
+   "description": "Guided 45-minute six-passenger Safari Cart tour visiting scenic overlooks of the Las Vegas Wash while learning about park history and wildlife.",
+   "note": "Ideal for seniors and visitors with limited mobility; advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-wetlands-winter-womens-walk-2027-01-31",
+   "name": "Winter Women's Walk at Wetlands Park",
+   "category": "Outdoors & Nature",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "9:00 AM – 11:00 AM",
+   "free": false,
+   "price": "$5 (ages 13+)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-01-31",
+   "description": "Park naturalist-led walk exploring Mojave Desert plants, ethnobotany, and how Wetlands Park wildlife adapts to winter.",
+   "note": "Advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-wetlands-waterfowl-birding-walk-2027-02-06",
+   "name": "Waterfowl or Duck? Birding Walk",
+   "category": "Outdoors & Nature",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "8:00 AM – 10:00 AM",
+   "free": false,
+   "price": "$5 (ages 10+)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-02-06",
+   "description": "Guided birding walk meeting at Pabco Trailhead to spot wintering waterbirds and learn how to distinguish ducks from other aquatic species.",
+   "note": "Meets at Pabco Trailhead; advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-wetlands-nature-art-kids-2027-02-07",
+   "name": "Nature Art for Kids: Birds in Flight",
+   "category": "Art & Craft",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "11:00 AM – 12:00 PM",
+   "free": false,
+   "price": "$5 (ages 4–17)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-02-07",
+   "description": "Family-friendly watercolor painting workshop where kids learn basic art techniques inspired by birds of Wetlands Park. All materials provided.",
+   "note": "Parents participate; advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-super-saturday-car-bike-truck-show-2027-02-13",
+   "name": "Super Saturday Car, Bike & Truck Show",
+   "category": "Shows & Expos",
+   "place": "The Strat, 2000 S Las Vegas Blvd, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://tickets.thefoat.com/RelentlessLV/Super+Saturday+Car+Bike+and+Truck+Show/tickets/id-tAIdiMPOX-wf/",
+   "date": "2027-02-13",
+   "description": "Relentless Muscle Car Club presents a judged car, motorcycle, truck, and lowrider show with vendors at The Strat's Las Vegas Boulevard lot.",
+   "lat": 36.1477,
+   "lng": -115.1561
+  },
+  {
+   "id": "la-cny-family-feast-2027-02-19",
+   "name": "CNY in the Desert Family Feast",
+   "category": "Food",
+   "place": "Palace Station, 2411 W Sahara Ave, Las Vegas, NV",
+   "time": "6:00 PM – 8:00 PM",
+   "free": false,
+   "source": "https://www.cnyinthedesert.com/schedule",
+   "date": "2027-02-19",
+   "description": "Kick off the 16th Annual Chinese New Year in the Desert weekend with a festive Lunar New Year dinner at China Mama inside Palace Station.",
+   "lat": 36.14242,
+   "lng": -115.17492
+  },
+  {
+   "id": "la-wetlands-nature-journaling-walk-2027-02-28",
+   "name": "Nature Journaling Walk at Wetlands Park",
+   "category": "Outdoors & Nature",
+   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln, Las Vegas, NV",
+   "time": "9:00 AM – 11:00 AM",
+   "free": false,
+   "price": "$5 (ages 8+)",
+   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
+   "date": "2027-02-28",
+   "description": "Guided walk with a Wetlands Park naturalist where participants observe desert plants and wildlife through sketching, notes, and reflections. Journals and pencils are provided.",
+   "note": "Advance registration required.",
+   "lat": 36.10028,
+   "lng": -115.02224
+  },
+  {
+   "id": "la-aaos-annual-meeting-2027",
+   "name": "AAOS 2027 Annual Meeting (industry only)",
+   "category": "Shows & Expos",
+   "place": "The Venetian Expo, 201 Sands Ave, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://www.aaos.org/annual/attend/attendee-frequently-asked-questions/",
+   "date": "2027-03-03",
+   "end": "2027-03-06",
+   "description": "Major orthopaedic medical conference and exhibition hosted by the American Academy of Orthopaedic Surgeons at the Venetian Convention & Expo Center.",
+   "convention": true,
+   "industry": true,
+   "lat": 36.12157,
+   "lng": -115.16572
+  },
+  {
+   "id": "la-iwce-2027",
+   "name": "IWCE 2027 (International Wireless Communications Expo) (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://iwceexpo.com/agenda-glance/",
+   "date": "2027-03-08",
+   "end": "2027-03-11",
+   "description": "Critical communications and wireless technology trade show and conference in North Hall at the Las Vegas Convention Center, with exhibits March 10–11.",
+   "convention": true,
+   "industry": true,
+   "lat": 36.13102,
+   "lng": -115.15018
+  },
+  {
+   "id": "la-isa-sign-expo-2027",
+   "name": "ISA International Sign Expo 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Mandalay Bay Convention Center, 3950 S Las Vegas Blvd, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://signexpo.org/plan/",
+   "date": "2027-03-31",
+   "end": "2027-04-02",
+   "description": "Annual sign, graphics, print, and visual communications industry trade show at Mandalay Bay Convention Center.",
+   "convention": true,
+   "industry": true,
+   "lat": 36.09225,
+   "lng": -115.17582
+  },
+  {
+   "id": "la-nab-show-2027",
+   "name": "NAB Show 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://www.nabshow.com/article/nab-show-2027-registration-is-open/",
+   "date": "2027-04-03",
+   "end": "2027-04-07",
+   "description": "Flagship broadcast, media, streaming, and entertainment technology convention at the Las Vegas Convention Center, with exhibits open April 4–7.",
+   "convention": true,
+   "industry": true,
+   "lat": 36.13102,
+   "lng": -115.15018
+  },
+  {
+   "id": "la-isc-west-2027",
+   "name": "ISC West 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "The Venetian Expo, 201 Sands Ave, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://www.discoverisc.com/west/en-us/plan/visa-support.html",
+   "date": "2027-04-05",
+   "end": "2027-04-09",
+   "description": "Major converged security industry trade show and conference at The Venetian Expo, with exhibit halls open April 7–9.",
+   "convention": true,
+   "industry": true,
+   "lat": 36.12157,
+   "lng": -115.16572
+  },
+  {
+   "id": "la-international-pizza-expo-2027",
+   "name": "International Pizza Expo 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd, Las Vegas, NV",
+   "time": "See source",
+   "free": false,
+   "source": "https://pizzaexpo.pizzatoday.com/about-the-show/",
+   "date": "2027-04-13",
+   "end": "2027-04-15",
+   "description": "The pizza industry's largest annual trade show at the Las Vegas Convention Center featuring exhibitors, competitions, and pizzeria education (education starts April 11).",
+   "convention": true,
+   "industry": true,
+   "lat": 36.13102,
+   "lng": -115.15018
   }
  ],
  "center": [

@@ -3,24 +3,6 @@
  "checked": "2026-12-16",
  "events": [
   {
-   "name": "Kingman's Market in the Park",
-   "category": "Market",
-   "rule": {
-    "dates": [
-     "2026-12-19"
-    ]
-   },
-   "place": "Locomotive Park, 310 W Beale St",
-   "time": "9am–1pm",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-11-14-event-kingman-market-in-the-park/",
-   "description": "An open-air market at Locomotive Park with baked goods, local produce, clothing and handmade arts and crafts.",
-   "note": "Nov 14 and Dec 19.",
-   "id": "ki-kingman-s-market-in-the-park",
-   "lat": 35.19029,
-   "lng": -114.06147
-  },
-  {
    "name": "25th Annual Polar Dip",
    "category": "Holiday",
    "date": "2027-01-01",
@@ -60,10 +42,10 @@
   {
    "name": "Kingman 75th Anniversary Celebration",
    "category": "Festival",
-   "place": "Kingman (venue TBA by the city)",
-   "time": "5pm–8pm",
+   "place": "Downtown Kingman, Beale St from 1st St to Grandview Ave, Kingman, AZ 86401",
+   "time": "5:00 PM – 8:00 PM",
    "free": true,
-   "source": "https://www.cityofkingman.gov/Home/Components/News/News/3938/255",
+   "source": "https://www.explorekingman.com/2027-01-21-event-kingman-75th-anniversary/",
    "date": "2027-01-21",
    "note": "Community celebration with a drone show and ice rink. Venue not yet announced.",
    "description": "The City of Kingman marks 75 years since its 1952 incorporation with a drone show, an ice skating rink, vendors, activities and Mohave County Historical Society displays.",
@@ -75,19 +57,6 @@
    "lng": -114.0533,
    "featured": true,
    "why": "City flagship celebration"
-  },
-  {
-   "name": "Story Time with Santa at Kingman Library",
-   "category": "Holiday",
-   "place": "Kingman Library, 3269 N. Burbank St",
-   "time": "3pm–4pm",
-   "free": true,
-   "source": "https://www.trumba.com/calendars/Kingman?trumbaEmbed=view%3Devent%26eventid%3D210775640",
-   "date": "2026-12-17",
-   "description": "A special story time with Santa at the Kingman library, with a chance to get your picture taken.",
-   "id": "ki-story-time-with-santa-at-kingman-library",
-   "lat": 35.21894,
-   "lng": -114.02971
   },
   {
    "name": "Kingman Treasure Market",
@@ -136,7 +105,6 @@
    "source": "https://www.explorekingman.com/2026-event-kingman-farmers-market-at-thunder-rode",
    "rule": {
     "dates": [
-     "2026-12-19",
      "2026-12-26"
     ]
    },
@@ -159,39 +127,6 @@
    "id": "ki-santa-at-the-kingman-railroad-museum",
    "lat": 35.18825,
    "lng": -114.05251
-  },
-  {
-   "name": "Wreaths Across America – Kingman",
-   "category": "Holiday",
-   "place": "Mountain View Cemetery, 1301 Stockton Hill Rd, Kingman",
-   "time": "10am",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-12-event-wreaths-across-america",
-   "date": "2026-12-19",
-   "description": "A community ceremony placing wreaths on veterans' graves as part of National Wreaths Across America Day; volunteers welcome.",
-   "id": "ki-wreaths-across-america-kingman",
-   "lat": 35.20076,
-   "lng": -114.03312
-  },
-  {
-   "name": "Miracle on 34th Street The Musical (Beale Street Theater)",
-   "category": "Holiday",
-   "place": "Beale Street Theater, 301 E Beale St",
-   "time": "7pm; 1pm Saturday matinees",
-   "free": false,
-   "price": "Tickets via bealestreettheater.com",
-   "source": "https://www.explorekingman.com/2026-12-10-miracle-on-34th-street-the-musical",
-   "rule": {
-    "dates": [
-     "2026-12-17",
-     "2026-12-18",
-     "2026-12-19"
-    ]
-   },
-   "description": "Beale Street Theater's community production of the family holiday musical, with songs like \"It's Beginning to Look a Lot Like Christmas\".",
-   "id": "ki-miracle-on-34th-street-the-musical-beale-r",
-   "lat": 35.18982,
-   "lng": -114.05434
   },
   {
    "name": "The Great Oatman Bed Races",
@@ -241,6 +176,65 @@
    "id": "ki-central-valley-reptile-expo",
    "lat": 35.2105,
    "lng": -114.02902
+  },
+  {
+   "id": "ki-depuy-auction-mohave-fairgrounds",
+   "name": "DePuy Auction at Mohave County Fairgrounds",
+   "category": "Market",
+   "place": "Mohave County Fairgrounds (Building A), 2600 Fairgrounds Blvd, Kingman, AZ 86401",
+   "time": "8:00 AM – 5:30 PM",
+   "free": true,
+   "source": "https://parks.mohave.gov/fairgrounds/",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-01-30",
+     "2027-02-13",
+     "2027-03-13"
+    ]
+   },
+   "description": "Public estate and collectibles auction held regularly in Building A at the Mohave County Fairgrounds.",
+   "lat": 35.2105,
+   "lng": -114.02902
+  },
+  {
+   "id": "ki-1st-saturday-adult-craft-kingman-library",
+   "name": "1st Saturday Adult Craft",
+   "category": "Art & Craft",
+   "place": "Kingman Library, 3269 N Burbank St, Kingman, AZ 86409",
+   "time": "10:00 AM – 12:00 PM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
+   "date": "2027-01-02",
+   "description": "Free monthly hands-on adult crafting session at the Mohave County Library Kingman Branch, no library card required.",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "id": "ki-chess-club-for-kids-kingman-library",
+   "name": "Chess Club for Kids",
+   "category": "Family",
+   "place": "Kingman Library, 3269 N Burbank St, Kingman, AZ 86409",
+   "time": "2:00 PM – 4:00 PM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
+   "date": "2027-01-08",
+   "description": "Free drop-in youth chess club at the Kingman Library open to kids of all skill levels.",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "id": "ki-open-fiber-arts-group-kingman-library",
+   "name": "Open Fiber Arts Group",
+   "category": "Art & Craft",
+   "place": "Kingman Library, 3269 N Burbank St, Kingman, AZ 86409",
+   "time": "1:00 PM – 4:00 PM",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
+   "date": "2027-02-12",
+   "description": "Free community gathering for knitters, crocheters, and needlecraft enthusiasts at the Kingman Library.",
+   "lat": 35.21894,
+   "lng": -114.02971
   }
  ],
  "center": [
