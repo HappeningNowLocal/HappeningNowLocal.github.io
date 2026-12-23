@@ -680,3 +680,37 @@ Notes from 2026-12-16 (scheduled refresh): No dead sources removed. Real 404s th
 | Los Angeles | https://firecracker10k.org/ | Annual L.A. Chinatown Firecracker Lunar New Year run & festival |
 
 Notes from 2026-12-20 (scheduled refresh): No dead sources removed. Added 2027 NPS Fee-Free Days (Presidents' Day Feb 15 free at Zion and Bryce Canyon). Fixed 2 exact duplicates (Henderson Winter Solstice at Bird Viewing Preserve; Las Vegas Rock Rink at Downtown Summerlin), Henderson Upscale Craft Sale date (Jan 2), St. George Dragon's Tail Stair Climb (Jan 15–16), Cedar City Frontier Homestead Storytime Tuesday (extended through Mar 9), Zion daily Ranger Program (extended through Feb 12), Hurricane Sand Hollow Trivia URL, Laughlin Showdown Super Show (2 days, Feb 27–28), and Kingman 75th Anniversary venue/time (Beale St, 5–8 PM).
+
+## Added 2026-12-23 (Dec 23, 2026 scheduled refresh)
+
+| City | Source | Notes |
+| --- | --- | --- |
+| Las Vegas | https://bbqunited.com/ | BBQ United / BBQ World Cup & Expo (Apr 8–11, 2027 behind The LINQ & High Roller) |
+| Las Vegas | https://farmersmarket.vegas/ | Las Vegas, Henderson & Summerlin weekly farmers market directory |
+| Las Vegas | https://files.lasvegasnevada.gov/cultural-affairs/Cultural-Brochure.pdf | City of Las Vegas Cultural Affairs brochure (free Lunchtime Concert Series at Civic Center) |
+| Las Vegas | https://vegasconventioncalendar.com/venues/las-vegas-convention-center/ | Secondary LVCC trade-show lookup (always verify on official organizer/LVCC site) |
+| Las Vegas | https://exhibitionschedule.net/en/lasvegasconventioncenter | Secondary LVCC schedule lead (confirm on official organizer site) |
+| Boulder City | https://bcnv.org/calendar.aspx | Official City of Boulder City CivicEngage calendar |
+| Boulder City | https://rungroop.com/event/the-bootleg-boogie | Bootleg Boogie trail race listing (links to UltraSignup) |
+| Laughlin | https://www.bullheadcityaz.gov/recreation-culture/recreation-programs-and-sports/fun-fridays/ | Official City of Bullhead City Parks & Recreation Fun Fridays (free weekly family program) |
+| Lake Havasu City | https://lakehavasugms.com/blogs | Lake Havasu Gem & Mineral Society events (meetings, lapidary & cabochon classes) |
+| Kingman | https://portal.clubrunner.ca/1699/ | Kingman Route 66 Rotary Club events (annual Kingman Festival of the Arts & community events) |
+| St. George | https://sgcity.org/bookclub | St. George Museum of Art monthly free book club |
+| St. George | https://www.movingutah.com/local/southern-utah/washington/events-calendar/ | Washington / Southern Utah farmers market & monthly event guide (secondary lead) |
+| Cedar City | https://visitcedarcity.com/ | Official Visit Cedar City (Iron County Tourism) events directory |
+| Hurricane | https://www.movingutah.com/local/southern-utah/hurricane/events-calendar/ | Hurricane Utah monthly community calendar lead (confirm with organizer) |
+| Phoenix | https://fabulousarizona.com/event/a-taste-of-az-food-drink-festival/ | Fabulous Arizona local food & drink event listings |
+| Phoenix | https://azfandom.org/azcons2027.html | Arizona 2027 fan/comic/gaming convention directory |
+| Phoenix | https://www.americanfenceassociation.com/fencetech/travel | FENCETECH 2027 official convention page (Phoenix Convention Center) |
+| Phoenix | https://localfirstaz.com/upcoming-vendor-opportunities/ | Local First Arizona market & festival calendar |
+| Salt Lake City | https://services.slcpl.org/ | Salt Lake City Public Library events calendar |
+| Salt Lake City | https://www.utahgreen.org/conference-committee | Utah Nursery & Landscape Association (Utah Green Industry Conference & Trade Show) |
+| Salt Lake City | https://www.sportsexpos.com/attend/saltlakecity/ | International Sportsmen's Exposition (Salt Lake City outdoor expo at Mountain America Expo Center) |
+| San Diego | https://sandiego.librarymarket.com/ | San Diego Public Library events calendar (free family & community programs) |
+| San Diego | https://www.artwalksandiego.org/missionfed/ | ArtWalk San Diego (Mission Fed ArtWalk & fine art festivals) |
+| San Diego | https://www.westconference.org/West27/Public/Content.aspx?ID=123773 | WEST 2027 official naval/sea-services convention page (SDCC) |
+| San Diego | https://thevendorcall.com/socal/san-diego/ | San Diego maker, craft fair & night market directory (verify with organizer) |
+| Los Angeles | https://www.laac.com/hotel/los-angeles-convention-center-events/ | Secondary LACC upcoming events summary (verify on laconventioncenter.com) |
+| Los Angeles | https://www.kokoquest.com/tradeshows/venue/los-angeles-convention-center | Secondary LACC trade-show calendar (verify on official site) |
+
+Notes from 2026-12-23 (scheduled refresh): No dead sources removed from SOURCES.md (visitstgeorge.com/events/ returns 404 and is not in SOURCES.md; washcolibrary.org PDF is Washington County, Maryland, not Utah). Added 29 new verified events across Las Vegas, Henderson, Boulder City, Laughlin/Bullhead City, Lake Havasu City, St. George/Washington, Phoenix, Salt Lake City, San Diego and Los Angeles, including 75th Annual Laveen BBQ (free, Feb 20), BBQ World Cup & Expo (Apr 8–11), Westwood Village Lunar New Year (Feb 13), Henderson Water Street Army Street Farmers Market, Valley of Fire Volunteer-Led First Day Hikes, Old LV Mormon Fort year-end bird walk (Dec 31, not Jan 1), and 13 convention/expo shows. Promoted Gloria Molina Grand Park's NYELA (LA), 17th San Diego Lunar New Year Festival (SD, replacing past Bay Parade of Lights), The Bootleg Boogie (Boulder City, replacing past Santa Train), 11th Annual Utah Farm & Food Conference (Cedar City), and 75th Annual Laveen BBQ (Phoenix, temporarily rotating Matsuri Feb 27–28). Verified The Farm Zion Christmas closing date stays Dec 31 (SGWOM listed Dec 30), and Iron County Hobby Hop stays Jan 27 (Iron County Today confirms). Verified Springdale's "3rd Annual Groundhog 5K" in search results is Springdale, AR, not UT (skipped).

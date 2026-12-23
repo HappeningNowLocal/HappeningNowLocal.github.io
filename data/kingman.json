@@ -1,6 +1,6 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "25th Annual Polar Dip",
@@ -113,20 +113,6 @@
    "id": "ki-kingman-farmers-market-at-thunder-rode",
    "lat": 35.18755,
    "lng": -114.04291
-  },
-  {
-   "name": "Santa at the Kingman Railroad Museum",
-   "category": "Holiday",
-   "place": "Kingman Railroad Museum, 402 E Andy Devine Ave",
-   "time": "4pm",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-12-event-santa-at-the-kingman-railroad-museum",
-   "date": "2026-12-20",
-   "note": "Free; donations welcome.",
-   "description": "Santa visits the railroad museum in the historic Powerhouse area, with a free gift for kids while supplies last.",
-   "id": "ki-santa-at-the-kingman-railroad-museum",
-   "lat": 35.18825,
-   "lng": -114.05251
   },
   {
    "name": "The Great Oatman Bed Races",

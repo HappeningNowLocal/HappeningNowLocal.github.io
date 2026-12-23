@@ -1,31 +1,7 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
-  {
-   "name": "Santa Train",
-   "category": "Holiday",
-   "place": "Nevada State Railroad Museum, 601 Yucca St",
-   "time": "9:30am–3:30pm departures",
-   "free": false,
-   "source": "https://www.boulderrailroadmuseum.org/santatrain/",
-   "price": "$12",
-   "rule": {
-    "dow": [
-     0,
-     6
-    ],
-    "from": "2026-11-28",
-    "until": "2026-12-20"
-   },
-   "note": "Weekends Nov 28–Dec 20. $12.",
-   "description": "Santa Train at Nevada State Railroad Museum, 601 Yucca St. Weekends Nov 28–Dec 20. $12.",
-   "id": "bc-santa-train",
-   "lat": 35.97029,
-   "lng": -114.85675,
-   "featured": true,
-   "why": "Signature holiday ride"
-  },
   {
    "name": "Twelfth Night Handbell Festival Concert",
    "category": "Movies & Music",
@@ -120,20 +96,6 @@
    "lng": -114.86096
   },
   {
-   "name": "Holiday Handicrafts for Kids",
-   "category": "Family",
-   "place": "Boulder City Library, 701 Adams Blvd",
-   "time": "11:30am–12:30pm",
-   "free": true,
-   "source": "https://bclibrary.libnet.info/event/17004452",
-   "date": "2026-12-22",
-   "note": "Free library program for kids and caregivers.",
-   "description": "An hour of holiday and winter crafts for young children and their caregivers.",
-   "id": "bc-holiday-handicrafts-for-kids-2026-12-22",
-   "lat": 35.96851,
-   "lng": -114.82946
-  },
-  {
    "name": "Noon Year's Eve at Boulder City Library",
    "category": "Holiday",
    "place": "Boulder City Library, 701 Adams Blvd",
@@ -173,21 +135,6 @@
    "description": "Iron Rose Plants and Vintage hosts a free plant clipping swap at the library. Bring a clipping, take a clipping. All ages.",
    "lat": 35.96851,
    "lng": -114.82946
-  },
-  {
-   "id": "bc-rafting-with-santa-willow-beach-2026-12-20",
-   "name": "Rafting with Santa",
-   "category": "Holiday",
-   "place": "Lake Mead Mohave Adventures, Willow Beach Marina, AZ",
-   "time": "See organizer",
-   "free": false,
-   "price": "Ticketed",
-   "source": "https://press.lvcva.com/news-releases/experience-the-joy-of-the-holidays-in-boulder-city--laughlin--and-mesquite-with-lights--parades--and/s/d4ec2075-4f78-4590-8a72-02b3cb1118ce",
-   "date": "2026-12-20",
-   "note": "12-mile motor-assisted raft tour on the Colorado River.",
-   "description": "A festive 12-mile smooth-water Colorado River tour aboard motor-assisted rafts, learning about the region's history and wildlife and ending with music and photos with Santa at Willow Beach Marina. Each guest gets a boxed lunch, souvenir cooler bag and a Christmas ornament.",
-   "lat": 35.86978,
-   "lng": -114.66007
   },
   {
    "name": "DAM Ultra 50M, 50K & Half Marathon",
@@ -420,6 +367,23 @@
    "description": "All-ages community karaoke afternoon at Boulder City Library spanning country, rock, musicals, and oldies. Beginners welcome.",
    "lat": 35.96851,
    "lng": -114.82946
+  },
+  {
+   "id": "bc-the-bootleg-boogie-2027-01-30",
+   "name": "The Bootleg Boogie Trail Races",
+   "category": "Outdoors & Nature",
+   "place": "Bootleg Canyon, Boulder City",
+   "time": "Packet pickup 5:30am; 100M 6:30am, 50M 7am, Half 8am",
+   "free": false,
+   "price": "$139 Half / $229 50M / $379 100M",
+   "source": "https://rungroop.com/event/the-bootleg-boogie",
+   "date": "2027-01-30",
+   "note": "Free to spectate. Packet pickup Fri Jan 29, 4–6pm or Sat 5:30am.",
+   "description": "Desert trail running races on a 12.5-mile loop in Bootleg Canyon with ~1,875 ft of climb per lap, offering 100-mile, 50-mile and half marathon distances.",
+   "featured": true,
+   "why": "100M, 50M & half trail race",
+   "lat": 35.98387,
+   "lng": -114.8621
   }
  ],
  "center": [

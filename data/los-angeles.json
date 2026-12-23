@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "Sparkle DTLA Light Show",
@@ -16,20 +16,6 @@
    "id": "lac-sparkle-dtla-light-show-2026-11-14",
    "lat": 34.04818,
    "lng": -118.25883
-  },
-  {
-   "name": "L.A. County Holiday Celebration",
-   "category": "Movies & Music",
-   "place": "Dorothy Chandler Pavilion, The Music Center",
-   "time": "11am & 3pm",
-   "free": true,
-   "source": "https://pressroom.musiccenter.org/news-releases/the-67th-annual-l-a-county-holiday-celebration-returns-to-the-music-centers-dorothy-chandler-pavilion-on-a-new-date-and-time-plus-a-christmas-eve-broadcast-on-pbs-socal",
-   "date": "2026-12-20",
-   "note": "Free tickets available starting Dec 8.",
-   "description": "Southern California's largest free holiday show features folklórico, gospel, mariachi, klezmer, Filipino and Indian dance ensembles. For the first time there are two 90-minute shows.",
-   "id": "lac-l-a-county-holiday-celebration-2026-12-20",
-   "lat": 34.05661,
-   "lng": -118.24892
   },
   {
    "name": "Rose Bowl Flea Market",
@@ -52,20 +38,6 @@
     ]
    },
    "note": "Second Sunday of every month, rain or shine. Free parking."
-  },
-  {
-   "name": "East Los Christmas Festival",
-   "category": "Holiday",
-   "place": "Don Quixote, 2811 E Olympic Blvd",
-   "time": "5pm–8:30pm",
-   "free": false,
-   "price": "From $33.85",
-   "source": "https://www.eventbrite.com/e/east-los-christmas-festival-with-toy-giveaway-and-lucha-libre-tickets-1979371813377",
-   "date": "2026-12-20",
-   "description": "East Los Christmas 3, with a toy giveaway and lucha libre.",
-   "id": "lac-east-los-christmas-festival",
-   "lat": 34.0207,
-   "lng": -118.2127
   },
   {
    "name": "AACCLB Kwanzaa Celebration",
@@ -100,23 +72,6 @@
    "lng": -118.16026,
    "featured": true,
    "why": "World-famous annual parade"
-  },
-  {
-   "name": "Collect-A-Con Los Angeles",
-   "category": "Shows & Expos",
-   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
-   "time": "See site",
-   "free": false,
-   "price": "Tickets required (see site)",
-   "source": "https://www.laconventioncenter.com/events/index/3",
-   "date": "2026-12-19",
-   "end": "2026-12-20",
-   "note": "Open to the public.",
-   "description": "A trading card, anime and collectibles convention at the LA Convention Center.",
-   "convention": true,
-   "id": "lac-collect-a-con-los-angeles-2026-12-19",
-   "lat": 34.04147,
-   "lng": -118.26898
   },
   {
    "name": "LA Art Show 2027",
@@ -210,7 +165,6 @@
    "source": "https://www.eventbrite.com/e/vegan-street-fair-los-angeles-monthly-the-free-vegan-event-for-everyone-tickets-1988593567893",
    "rule": {
     "dates": [
-     "2026-12-20",
      "2027-01-31"
     ]
    },
@@ -260,9 +214,6 @@
    "source": "https://www.olveraevents.com/olvera-street-las-posadas",
    "rule": {
     "dates": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
      "2026-12-23",
      "2026-12-24"
     ]
@@ -342,7 +293,9 @@
    ],
    "id": "lac-gloria-molina-grand-park-s-nyela-2026-12-31",
    "lat": 34.0555,
-   "lng": -118.2457
+   "lng": -118.2457,
+   "featured": true,
+   "why": "Biggest free West Coast NYE party"
   },
   {
    "name": "Family Community Day at the Skirball",
@@ -644,6 +597,85 @@
    "end": "2027-04-04",
    "description": "Lucasfilm's massive global fan convention returning to Los Angeles for four days of panels, celebrity guests, exhibits, cosplay, and exclusives.",
    "convention": true,
+   "lat": 34.04147,
+   "lng": -118.26898
+  },
+  {
+   "id": "lac-westwood-village-lunar-new-year-2027-02-13",
+   "name": "Westwood Village Lunar New Year Celebration",
+   "category": "Festival",
+   "place": "Broxton Plaza, 1036 Broxton Ave, Westwood",
+   "time": "1pm–3pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/westwood-village-lunar-new-year-celebration-tickets-2005094698218",
+   "date": "2027-02-13",
+   "note": "Free, family- and pet-friendly.",
+   "description": "Westwood Village Improvement Association's afternoon Year of the Goat celebration at Broxton Plaza with cultural performances, festive activities and community fun.",
+   "lat": 34.06189,
+   "lng": -118.44647
+  },
+  {
+   "id": "lac-makeup-luxe-pack-2027",
+   "name": "MakeUp + LUXE PACK Los Angeles 2027",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
+   "time": "Feb 23–24, 2027",
+   "free": false,
+   "price": "Trade registration required",
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-02-23",
+   "end": "2027-02-24",
+   "convention": true,
+   "industry": true,
+   "description": "Beauty formulation, skincare and luxury packaging B2B trade show at the LA Convention Center.",
+   "lat": 34.04147,
+   "lng": -118.26898
+  },
+  {
+   "id": "lac-el-sembrador-metanoia-de-mujeres-2027",
+   "name": "El Sembrador: Metanoia de Mujeres",
+   "category": "Festival",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
+   "time": "Feb 27–28, 2027",
+   "free": false,
+   "price": "Tickets required",
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-02-27",
+   "end": "2027-02-28",
+   "convention": true,
+   "description": "Public two-day conference and community gathering hosted by El Sembrador at the Los Angeles Convention Center.",
+   "lat": 34.04147,
+   "lng": -118.26898
+  },
+  {
+   "id": "lac-ofc-conference-exhibition-2027",
+   "name": "OFC Conference & Exhibition 2027",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
+   "time": "Mar 7–11, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-03-07",
+   "end": "2027-03-11",
+   "convention": true,
+   "industry": true,
+   "description": "Major optical networking and communications conference and trade show at the Los Angeles Convention Center.",
+   "lat": 34.04147,
+   "lng": -118.26898
+  },
+  {
+   "id": "lac-aoa-million-dollar-trade-show-2027",
+   "name": "AOA California Million Dollar Trade Show",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
+   "time": "Mar 24, 2027",
+   "free": false,
+   "price": "Open to public (registration)",
+   "source": "https://www.laconventioncenter.com/events/all",
+   "date": "2027-03-24",
+   "convention": true,
+   "description": "Apartment Owners Association of California trade show and landlord/property-management expo, open to the public.",
    "lat": 34.04147,
    "lng": -118.26898
   }

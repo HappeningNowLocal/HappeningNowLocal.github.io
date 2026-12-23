@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -224,20 +224,6 @@
    "lng": -115.15018
   },
   {
-   "name": "Merry Last-Minute Holiday Market",
-   "category": "Market",
-   "place": "Silverton, 3333 Blue Diamond Rd",
-   "time": "10am–5pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/the-merry-last-minute-holiday-market-tickets-1995382507795",
-   "date": "2026-12-20",
-   "note": "Free RSVP.",
-   "description": "Merry Last-Minute Holiday Market at Silverton, 3333 Blue Diamond Rd. Free RSVP.",
-   "id": "la-merry-last-minute-holiday-market",
-   "lat": 36.04172,
-   "lng": -115.18423
-  },
-  {
    "name": "Kwanzaa Celebration Umoja",
    "category": "Holiday",
    "place": "West Las Vegas Theatre, 951 W Lake Mead Blvd",
@@ -280,24 +266,6 @@
    "lng": -115.150041,
    "featured": true,
    "why": "Big annual parade"
-  },
-  {
-   "name": "The Nutcracker at Rock Rink",
-   "category": "Holiday",
-   "place": "Rock Rink, The Lawn at Downtown Summerlin",
-   "time": "See note",
-   "free": true,
-   "source": "https://summerlin.com/event/the-nutcracker-at-rock-rink/",
-   "rule": {
-    "dates": [
-     "2026-12-20"
-    ]
-   },
-   "note": "Nov 22 at 6pm; Dec 6 and Dec 20 at 10:45am. No ticket price listed for watching; skate rentals are separately $22.",
-   "description": "Las Vegas Ice Theatre skaters bring The Nutcracker to life on the outdoor ice at Downtown Summerlin's Rock Rink.",
-   "id": "la-nutcracker-at-rock-rink",
-   "lat": 36.1517,
-   "lng": -115.333
   },
   {
    "name": "Reclaim Night Market",
@@ -460,9 +428,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
      "2026-12-23",
      "2026-12-24",
      "2026-12-26",
@@ -486,23 +451,6 @@
    "lng": -115.23199,
    "featured": true,
    "why": "Big annual holiday tradition"
-  },
-  {
-   "name": "First Creek Hike at Red Rock Canyon",
-   "category": "Outdoors & Nature",
-   "place": "First Creek Trailhead, Red Rock Canyon NCA",
-   "time": "8:30am–10:30am",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/first-creek-hike-12-21-26-830am-1030am/",
-   "date": "2026-12-21",
-   "know": [
-    "Free guided BLM hike; advance registration required.",
-    "No Scenic Drive timed-entry reservation needed for registered hikers."
-   ],
-   "description": "A free BLM ranger-guided hike on the First Creek trail at Red Rock Canyon.",
-   "id": "la-first-creek-hike-at-red-rock-canyon",
-   "lat": 36.08118,
-   "lng": -115.4479
   },
   {
    "name": "Kaibab Sea Guided Hike at Red Rock Canyon",
@@ -679,20 +627,6 @@
    "lng": -115.15018
   },
   {
-   "name": "The Spirit of Kwanzaa",
-   "category": "Holiday",
-   "date": "2026-12-20",
-   "place": "Summerlin Library, 1771 Inner Circle Dr",
-   "time": "4pm–6pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/17912762",
-   "description": "Performing artist and storyteller Ellis Rice leads an interactive Kwanzaa celebration covering its origins, symbols and the seven principles, with songs woven throughout.",
-   "note": "Free; first-come seating.",
-   "lat": 36.19132,
-   "lng": -115.30179,
-   "id": "la-the-spirit-of-kwanzaa"
-  },
-  {
    "name": "Christmas Eve Eve Triple Feature",
    "category": "Movies & Music",
    "date": "2026-12-23",
@@ -812,20 +746,6 @@
    "id": "la-the-first-find-2027-01-24",
    "lat": 36.16219,
    "lng": -115.20604
-  },
-  {
-   "name": "Reindeer Winterfest",
-   "category": "Holiday",
-   "place": "Cimarron Rose Community Center, 5591 N Cimarron Rd",
-   "time": "4:30pm–6pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/News/Blog/Detail/2026-holiday-happenings",
-   "date": "2026-12-21",
-   "note": "Free. For families with kids under 11; register in advance.",
-   "description": "A free City of Las Vegas winter festival for families with young children.",
-   "id": "la-reindeer-winterfest-2026-12-21",
-   "lat": 36.25801,
-   "lng": -115.26983
   },
   {
    "name": "SHOT Show 2027 (industry only)",
@@ -1233,20 +1153,6 @@
    "id": "la-nevada-bbq-association-monthly-meeting",
    "lat": 36.09838,
    "lng": -115.18126
-  },
-  {
-   "name": "Gingerbread & Jingle Bells",
-   "category": "Holiday",
-   "place": "Paradise Recreation Center, 4775 McLeod Dr",
-   "time": "5pm–6:30pm",
-   "free": false,
-   "source": "https://vegaslatest.com/calendar/2026/december",
-   "date": "2026-12-22",
-   "note": "$2 per person. Registration required.",
-   "description": "Decorate a gingerbread house with guided instruction and take photos with Santa at this Clark County holiday evening.",
-   "id": "la-gingerbread-jingle-bells",
-   "lat": 36.0989,
-   "lng": -115.1101
   },
   {
    "name": "Taste the Dream Food Truck Festival & Community Resource Fair",
@@ -1871,20 +1777,6 @@
    "lng": -115.02224
   },
   {
-   "id": "la-red-rock-winter-solstice-moonstruck-2026-12-21",
-   "name": "Winter Solstice Moonstruck: Full Moon Guided Hike",
-   "category": "Outdoors & Nature",
-   "place": "Red Rock Canyon National Conservation Area, 1000 Scenic Loop Dr, Las Vegas, NV",
-   "time": "4:00 PM – 6:30 PM",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/",
-   "date": "2026-12-21",
-   "description": "Guided evening full-moon hike at Red Rock Canyon led by certified interpretive guides to mark the winter solstice.",
-   "note": "Program is free; park entry fee or timed-entry reservation may apply. Call (702) 515-5367 to register.",
-   "lat": 36.04103,
-   "lng": -115.51676
-  },
-  {
    "id": "la-wetlands-raptors-birding-walk-2027-01-02",
    "name": "Raptors: Hunters of the Sky Birding Walk",
    "category": "Outdoors & Nature",
@@ -2179,6 +2071,104 @@
    "industry": true,
    "lat": 36.13102,
    "lng": -115.15018
+  },
+  {
+   "id": "la-old-lv-mormon-fort-cool-birds-hot-drinks-2026-12-31",
+   "name": "Cool Birds and Hot Drinks at Old Las Vegas Mormon Fort",
+   "category": "Outdoors & Nature",
+   "place": "Old Las Vegas Mormon Fort State Historic Park, 500 E Washington Ave",
+   "time": "7am",
+   "free": true,
+   "source": "https://parks.nv.gov/events/first-day-hikes-2027-old-las-vegas-mormon-fort-cool-birds-and-hot-drinks",
+   "date": "2026-12-31",
+   "note": "Pets are not allowed. No registration required.",
+   "description": "Nevada State Parks' relaxed year-end bird-watching morning with park staff and hot drinks to say goodbye to 2026. Minors under 18 must be accompanied by an adult.",
+   "lat": 36.18056,
+   "lng": -115.13344
+  },
+  {
+   "id": "la-valley-of-fire-volunteer-first-day-hikes-2027-01-01",
+   "name": "First Day Hikes – Valley of Fire Volunteer-Led Hikes",
+   "category": "Outdoors & Nature",
+   "place": "Valley of Fire State Park (multiple trailheads)",
+   "time": "8am–2pm (6 guided hikes)",
+   "free": false,
+   "price": "$10/NV vehicle ($15 non-NV); hikes free",
+   "source": "https://parks.nv.gov/events/first-day-hikes-2027-valley-of-fire-volunteer-led-hikes",
+   "date": "2027-01-01",
+   "note": "No registration required; pets allowed. Weather dependent.",
+   "description": "Vegas Hikers leads six New Year's Day guided hikes across Valley of Fire: White Domes Loop (8am), Scout's Arch (9am), Rainbow Vista (10am), Pinnacles Loop (10am), Duck Rock & Petroglyphs (10:30am), and Mouse's Tank (1pm).",
+   "lat": 36.49885,
+   "lng": -114.53412
+  },
+  {
+   "id": "la-springs-preserve-free-child-admission-2026-12",
+   "name": "Free Child Admission with Paid Adult at Springs Preserve",
+   "category": "Family",
+   "place": "Springs Preserve, 333 S Valley View Blvd",
+   "time": "Thu–Mon, 9am–4pm",
+   "free": false,
+   "price": "Free for ages 3–17 w/ paid adult",
+   "source": "https://www.springspreserve.org/events/?id=2467",
+   "rule": {
+    "dow": [
+     0,
+     1,
+     4,
+     5,
+     6
+    ],
+    "from": "2026-12-23",
+    "until": "2027-01-31"
+   },
+   "note": "No reservations required.",
+   "description": "Winter family offer at Springs Preserve: one free child admission (ages 3–17) per paid accompanying adult. Includes museums, botanical garden, Boomtown 1905, hiking trails and drop-in desert activities.",
+   "lat": 36.17127,
+   "lng": -115.18986
+  },
+  {
+   "id": "la-holidays-at-fashion-show-lv-2026",
+   "name": "Holidays at Fashion Show Las Vegas",
+   "category": "Holiday",
+   "place": "Fashion Show Las Vegas, 3200 S Las Vegas Blvd",
+   "time": "Mall hours",
+   "free": true,
+   "source": "https://www.vegas4locals.com/events/",
+   "date": "2026-12-23",
+   "end": "2027-01-03",
+   "description": "Seasonal holiday celebration featuring festive photo opportunities, holiday décor, visits with Santa, themed gifts and family-friendly experiences through Jan 3.",
+   "lat": 36.12723,
+   "lng": -115.1718
+  },
+  {
+   "id": "la-lunchtime-concert-jamuary-2027-01-07",
+   "name": "Free Lunchtime Concert Series: JAMuary",
+   "category": "Movies & Music",
+   "place": "Las Vegas Civic Center, 525 S Main St",
+   "time": "12pm–1pm",
+   "free": true,
+   "source": "https://files.lasvegasnevada.gov/cultural-affairs/Cultural-Brochure.pdf",
+   "date": "2027-01-07",
+   "note": "First Thursday of the month, Jan–May.",
+   "description": "City of Las Vegas free downtown lunchtime showcase featuring music on the Civic Center plaza. Bring lunch or grab a bite nearby.",
+   "lat": 36.16666,
+   "lng": -115.14952
+  },
+  {
+   "id": "la-bbq-world-cup-expo-2027-04-08",
+   "name": "BBQ World Cup & Expo 2027",
+   "category": "Food",
+   "place": "Behind The LINQ & High Roller, 3535 S Las Vegas Blvd",
+   "time": "Apr 8–11, 2027",
+   "free": false,
+   "price": "From $40 (kids 10 & under free)",
+   "source": "https://bbqunited.com/",
+   "date": "2027-04-08",
+   "end": "2027-04-11",
+   "convention": true,
+   "description": "Four-day global BBQ championship and expo where pitmasters from around the world compete for a $1 million prize, with a Restaurant Village, International Village, tastings, live demos, brands district and music.",
+   "lat": 36.11846,
+   "lng": -115.17236
   }
  ],
  "center": [

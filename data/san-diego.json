@@ -1,27 +1,7 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
-  {
-   "name": "San Diego Bay Parade of Lights",
-   "category": "Holiday",
-   "place": "San Diego Bay bayfront",
-   "time": "5:30pm",
-   "free": true,
-   "source": "https://sdparadeoflights.org/",
-   "rule": {
-    "dates": [
-     "2026-12-20"
-    ]
-   },
-   "note": "Free to watch; arrive early.",
-   "description": "About 80 decorated boats parade along the San Diego bayfront and turn toward Coronado on two December evenings. There is no cost to view.",
-   "id": "sd-san-diego-bay-parade-of-lights",
-   "lat": 32.71685,
-   "lng": -117.16956,
-   "featured": true,
-   "why": "Big annual boat parade"
-  },
   {
    "name": "Cabrillo Open Military Bunker",
    "category": "Outdoors & Nature",
@@ -470,7 +450,9 @@
    ],
    "id": "sd-17th-san-diego-lunar-new-year-festival",
    "lat": 32.7469,
-   "lng": -117.09898
+   "lng": -117.09898,
+   "featured": true,
+   "why": "17th annual free Lunar New Year"
   },
   {
    "name": "San Diego Tết Festival 2027",
@@ -706,6 +688,119 @@
    "convention": true,
    "lat": 32.97053,
    "lng": -117.26301
+  },
+  {
+   "id": "sd-north-park-sustainable-market-2027-01-09",
+   "name": "North Park Sustainable Market",
+   "category": "Market",
+   "place": "North Park Mini Park, 3812 29th St",
+   "time": "12pm–4pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/north-park-sustainable-market-tickets-2007042343678",
+   "date": "2027-01-09",
+   "note": "Free parking; family- and dog-friendly.",
+   "description": "Open-air community market with food, sustainable goods and local art vendors, DJs, games and adoptable animals.",
+   "lat": 32.74759,
+   "lng": -117.13108
+  },
+  {
+   "id": "sd-orchid-show-and-sale-2027-01-30",
+   "name": "San Diego Orchid Show and Sale",
+   "category": "Art & Craft",
+   "place": "Casa del Prado, Room 101 & Patio A, 1800 El Prado, Balboa Park",
+   "time": "Sat 12–6pm (sales 10am); Sun 10am–4pm",
+   "free": true,
+   "source": "https://balboapark.org/event/san-diego-orchid-show-and-sale/2027-01-30/",
+   "date": "2027-01-30",
+   "end": "2027-01-31",
+   "description": "Free winter orchid show and plant sale at Balboa Park's Casa del Prado. Plant sales open Saturday at 10am, two hours before the show opens.",
+   "lat": 32.73138,
+   "lng": -117.1485
+  },
+  {
+   "id": "sd-slas-2027-annual-conference",
+   "name": "SLAS 2027 Annual Conference (industry only)",
+   "category": "Shows & Expos",
+   "place": "San Diego Convention Center, 111 W Harbor Dr",
+   "time": "Jan 30–Feb 3, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.visitsandiego.com/calendar",
+   "date": "2027-01-30",
+   "end": "2027-02-03",
+   "convention": true,
+   "industry": true,
+   "description": "Society for Laboratory Automation & Screening annual conference and trade show (~7,500 attendees).",
+   "lat": 32.70638,
+   "lng": -117.16193
+  },
+  {
+   "id": "sd-intersolar-north-america-2027",
+   "name": "Intersolar & Energy Storage North America 2027",
+   "category": "Shows & Expos",
+   "place": "San Diego Convention Center, 111 W Harbor Dr",
+   "time": "Feb 8–11, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.visitsandiego.com/calendar",
+   "date": "2027-02-08",
+   "end": "2027-02-11",
+   "convention": true,
+   "industry": true,
+   "description": "Clean-energy, solar and energy-storage industry conference and trade show (~4,300 attendees).",
+   "lat": 32.70638,
+   "lng": -117.16193
+  },
+  {
+   "id": "sd-nreca-annual-convention-2027",
+   "name": "NRECA Annual Convention 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "San Diego Convention Center, 111 W Harbor Dr",
+   "time": "Feb 12–17, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.visitsandiego.com/calendar",
+   "date": "2027-02-12",
+   "end": "2027-02-17",
+   "convention": true,
+   "industry": true,
+   "description": "National Rural Electric Cooperative Association annual convention and trade show (~9,000 attendees).",
+   "lat": 32.70638,
+   "lng": -117.16193
+  },
+  {
+   "id": "sd-west-2027-afcea-usni",
+   "name": "WEST 2027 Sea Services Conference & Expo",
+   "category": "Shows & Expos",
+   "place": "San Diego Convention Center, 111 W Harbor Dr",
+   "time": "Feb 16–18, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.westconference.org/West27/Public/Content.aspx?ID=123773",
+   "date": "2027-02-16",
+   "end": "2027-02-18",
+   "convention": true,
+   "industry": true,
+   "description": "AFCEA International & U.S. Naval Institute premier West Coast naval, defense and maritime trade show and conference (~8,000 attendees).",
+   "lat": 32.70638,
+   "lng": -117.16193
+  },
+  {
+   "id": "sd-ted-2027-conference",
+   "name": "TED2027 Conference (industry only)",
+   "category": "Shows & Expos",
+   "place": "San Diego Convention Center, 111 W Harbor Dr",
+   "time": "Mar 1–4, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.visitsandiego.com/calendar",
+   "date": "2027-03-01",
+   "end": "2027-03-04",
+   "convention": true,
+   "industry": true,
+   "description": "Annual TED global ideas conference bringing ~3,000 attendees to the San Diego Convention Center.",
+   "lat": 32.70638,
+   "lng": -117.16193
   }
  ],
  "center": [

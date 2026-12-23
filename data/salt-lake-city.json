@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -742,6 +742,39 @@
    "convention": true,
    "lat": 40.76784,
    "lng": -111.89421
+  },
+  {
+   "id": "sl-utah-green-conference-2027",
+   "name": "Utah Green Industry Conference & Trade Show 2027",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Jan 25–27, 2027",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.utahgreen.org/conference-committee",
+   "date": "2027-01-25",
+   "end": "2027-01-27",
+   "convention": true,
+   "industry": true,
+   "description": "Utah Nursery & Landscape Association's annual green-industry conference, education sessions and trade show at Mountain America Expo Center.",
+   "lat": 40.57802,
+   "lng": -111.88793
+  },
+  {
+   "id": "sl-international-sportsmens-expo-2027",
+   "name": "Salt Lake City International Sportsmen's Expo",
+   "category": "Shows & Expos",
+   "place": "Mountain America Expo Center, 9575 S State St, Sandy",
+   "time": "Mar 18–21, 2027",
+   "free": false,
+   "price": "$16 adult",
+   "source": "https://www.sportsexpos.com/attend/saltlakecity/",
+   "date": "2027-03-18",
+   "end": "2027-03-21",
+   "convention": true,
+   "description": "Annual public outdoor expo covering fishing, hunting, boating, RVing, camping gear, guides and adventure travel.",
+   "lat": 40.57802,
+   "lng": -111.88793
   }
  ],
  "center": [

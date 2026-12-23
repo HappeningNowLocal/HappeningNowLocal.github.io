@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "SUMA Exhibition: Tooveep (The Land)",
@@ -254,7 +254,9 @@
     "State-Wide Farmers' Market open to the public Saturday."
    ],
    "lat": 37.67927,
-   "lng": -113.06059
+   "lng": -113.06059,
+   "featured": true,
+   "why": "11th annual food conference"
   },
   {
    "id": "ce-suu-honor-orchestra-concert-2027-01-30",
@@ -279,25 +281,6 @@
    "date": "2027-01-27",
    "description": "Meet local clubs, hobby groups, volunteer opportunities and community organizations in one place. Free and open to everyone.",
    "id": "ce-iron-county-hobby-hop",
-   "lat": 37.68031,
-   "lng": -113.06014
-  },
-  {
-   "name": "Yuletide! Christmas Dance Production",
-   "category": "Holiday",
-   "place": "Heritage Center Theater, 105 N 100 E",
-   "time": "7:30pm–9pm",
-   "free": false,
-   "price": "$25; seniors & students $15",
-   "source": "https://ironcountytoday.com/wp-content/uploads/2026/12/Holiday_Guide_2026-1.pdf",
-   "rule": {
-    "dates": [
-     "2026-12-21",
-     "2026-12-22"
-    ]
-   },
-   "description": "John Mead Dance Company's original, family-friendly Christmas-themed dance production, choreographed by Mr. Mead.",
-   "id": "ce-yuletide-christmas-dance-production-r",
    "lat": 37.68031,
    "lng": -113.06014
   },

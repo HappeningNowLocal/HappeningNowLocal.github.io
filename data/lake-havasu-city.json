@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "center": [
   34.4839,
   -114.3225
@@ -704,6 +704,34 @@
    "description": "Self-guided tour of newly built showcase homes across Lake Havasu City paired with the Havasu Living Expo.",
    "lat": 34.47555,
    "lng": -114.32859
+  },
+  {
+   "id": "lh-gem-mineral-meeting-2027-01-06",
+   "name": "Lake Havasu Gem & Mineral Society Meeting",
+   "category": "Family",
+   "place": "Lake Havasu Yacht Club, 631 London Bridge Rd",
+   "time": "5:30pm–8pm",
+   "free": true,
+   "source": "https://lakehavasugms.com/blogs",
+   "date": "2027-01-06",
+   "description": "Monthly general membership meeting of the Lake Havasu Gem & Mineral Society. Socializing begins at 5:30pm, meeting at 6pm. Visitors welcome.",
+   "lat": 34.4876,
+   "lng": -114.35462
+  },
+  {
+   "id": "lh-gem-mineral-cabochon-class-2027-01-17",
+   "name": "Cabochon Making Class (Gem & Mineral Society)",
+   "category": "Art & Craft",
+   "place": "Lapidary Shop, 790 Lake Havasu Ave N",
+   "time": "9am–3pm",
+   "free": false,
+   "price": "Call to register",
+   "source": "https://lakehavasugms.com/blogs",
+   "date": "2027-01-17",
+   "note": "Register in advance at (928) 733-6270 or at the shop.",
+   "description": "Hands-on lapidary class teaching how to shape and polish cut slabs into cabochons at the Lake Havasu Gem & Mineral Society shop.",
+   "lat": 34.49766,
+   "lng": -114.34782
   }
  ]
 }

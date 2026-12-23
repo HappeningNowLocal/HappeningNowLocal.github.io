@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -194,24 +194,6 @@
    "lng": -115.00119
   },
   {
-   "name": "Winter Solstice at the Bird Viewing Preserve",
-   "category": "Outdoors & Nature",
-   "place": "Henderson Bird Viewing Preserve, 350 E Galleria Dr",
-   "time": "2pm–4pm",
-   "free": false,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=361541559&Module=AR",
-   "price": "$15–$17.25",
-   "date": "2026-12-20",
-   "note": "About $15–$17.25; registration available.",
-   "description": "A family-friendly, self-guided solstice event at the Henderson Bird Viewing Preserve with seasonal crafts, refreshments and pond walks.",
-   "know": [
-    "Register ahead through Henderson Parks & Recreation."
-   ],
-   "id": "he-winter-solstice-at-the-bird-viewing-preserve-2026-12-20",
-   "lat": 36.07102,
-   "lng": -115.01013
-  },
-  {
    "name": "Ethel M Winter Wonderland Night",
    "category": "Holiday",
    "place": "Ethel M Botanical Cactus Garden, 2 Cactus Garden Dr",
@@ -259,20 +241,6 @@
    "id": "he-witches-wizards-bash",
    "lat": 36.01729,
    "lng": -115.08007
-  },
-  {
-   "name": "Holiday Concert on the Lake",
-   "category": "Holiday",
-   "place": "The Village at Lake Las Vegas, 20 Costa Di Lago",
-   "time": "7pm–8pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/lake-las-vegas-holiday-concert-on-the-lake-tickets-2003802763005",
-   "date": "2026-12-20",
-   "note": "Free; RSVP on Eventbrite.",
-   "description": "Young musicians perform a mix of traditional Chinese music, popular favorites and holiday selections at The Village at Lake Las Vegas.",
-   "id": "he-holiday-concert-on-the-lake",
-   "lat": 36.10308,
-   "lng": -114.92941
   },
   {
    "name": "New Year's Eve Fireworks Over Lake Las Vegas",
@@ -427,19 +395,6 @@
    "id": "he-free-saturday-night-concerts-at-the-vill",
    "lat": 36.10308,
    "lng": -114.92941
-  },
-  {
-   "name": "Make & Take Crafts at Green Valley Library",
-   "category": "Family",
-   "place": "Green Valley Library, 2797 N. Green Valley Pkwy",
-   "time": "2pm–2:45pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17697596",
-   "date": "2026-12-22",
-   "description": "A winter-break craft session for families with children. Make a few crafts to bring home.",
-   "id": "he-make-take-crafts-at-green-valley-library",
-   "lat": 36.07073,
-   "lng": -115.08248
   },
   {
    "name": "Family Movie Morning at Gibson Library",
@@ -713,6 +668,26 @@
    "lng": -114.9875,
    "featured": true,
    "why": "Annual BBQ pig roast"
+  },
+  {
+   "id": "he-henderson-farmers-market-army-street",
+   "name": "Henderson Farmers Market – Army Street (Water Street)",
+   "category": "Market",
+   "place": "129 S Water St (Army Street), Henderson",
+   "time": "4pm–8pm",
+   "free": true,
+   "source": "https://www.cityofhenderson.com/residents/special-interest/henderson-farmers-market",
+   "rule": {
+    "dates": [
+     "2027-02-26",
+     "2027-03-26",
+     "2027-04-30"
+    ]
+   },
+   "note": "Runs last Friday of Feb, Mar, Apr, Sep, Oct & Nov (closed Jan, May–Aug, Dec).",
+   "description": "City of Henderson's evening Water Street District farmers market featuring fresh produce, local makers, baked goods and specialty foods.",
+   "lat": 36.03318,
+   "lng": -114.98328
   }
  ],
  "center": [

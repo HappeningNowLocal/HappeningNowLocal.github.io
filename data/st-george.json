@@ -1,31 +1,7 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
-  {
-   "name": "North Pole Express",
-   "category": "Holiday",
-   "place": "Thunder Junction All Abilities Park",
-   "time": "6pm–8pm",
-   "free": false,
-   "source": "https://www.sgcityutah.gov/activity/special_events/special_events/north_pole_express.php",
-   "rule": {
-    "dates": [
-     "2026-12-21"
-    ]
-   },
-   "price": "$12",
-   "note": "Santa, cookies, crafts and a train ride. Tickets on sale Nov 16; buy ahead.",
-   "description": "A City of St. George holiday event at Thunder Junction All Abilities Park. Meet Santa, decorate cookies, enjoy cocoa and crafts, and ride the North Pole Express train under the park lights.",
-   "know": [
-    "Tickets go on sale Nov 16 at 10am and must be bought ahead; no refunds.",
-    "$12 per person; ages 2 and under free.",
-    "Limit 10 tickets per account."
-   ],
-   "id": "st-north-pole-express",
-   "lat": 37.07747,
-   "lng": -113.60022
-  },
   {
    "name": "Holiday Lights at Red Hills Desert Garden",
    "category": "Holiday",
@@ -165,8 +141,6 @@
    "source": "https://www.tuacahn.org/series/live-nativity/",
    "rule": {
     "dates": [
-     "2026-12-21",
-     "2026-12-22",
      "2026-12-23"
     ]
    },
@@ -773,6 +747,24 @@
    "description": "Two-day DIY, crafts, cooking, and lifestyle conference and shopping expo featuring 100 creative classes and local boutique vendors.",
    "lat": 37.07713,
    "lng": -113.5822
+  },
+  {
+   "id": "st-washington-farmers-market-2027",
+   "name": "Washington Farmers Market",
+   "category": "Market",
+   "place": "75 E Telegraph St, Washington, UT",
+   "time": "10am–2pm",
+   "free": true,
+   "source": "https://435locals.com/event-type/market/",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-01-09"
+    ]
+   },
+   "description": "Community Saturday farmers market in neighboring Washington City with local produce, artisan goods and food vendors. Free admission.",
+   "lat": 37.13036,
+   "lng": -113.50869
   }
  ],
  "center": [

@@ -1,43 +1,7 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
-  {
-   "name": "Pickers Playground Vintage Market",
-   "category": "Market",
-   "place": "Arizona Center, 455 N 3rd St",
-   "time": "12pm–6pm",
-   "free": true,
-   "source": "https://dtphx.org/do/pickers-playground",
-   "rule": {
-    "dates": [
-     "2026-12-20"
-    ]
-   },
-   "note": "Third Sundays. Free admission.",
-   "description": "Third-Sunday vintage shopping on a downtown plaza with 30 local vendors selling retro fashion, craft and art. Free admission.",
-   "id": "ph-pickers-playground-vintage-market",
-   "lat": 33.4525,
-   "lng": -112.06897
-  },
-  {
-   "name": "Kermés PHX",
-   "category": "Festival",
-   "place": "Arizona Center, 455 N 3rd St",
-   "time": "5pm–9pm",
-   "free": true,
-   "source": "https://dtphx.org/do/kermes-phx",
-   "rule": {
-    "dates": [
-     "2026-12-20"
-    ]
-   },
-   "note": "Free admission.",
-   "description": "Chinelos Unidos de Phoenix hosts Kermés PHX with vendors, food, drinks and dancing at Arizona Center. Free admission.",
-   "id": "ph-kerm-s-phx",
-   "lat": 33.4525,
-   "lng": -112.06897
-  },
   {
    "name": "Glendale Glitters",
    "category": "Holiday",
@@ -316,9 +280,6 @@
    "source": "https://dbg.org/events/seasonal-events/",
    "rule": {
     "dates": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
      "2026-12-23",
      "2026-12-26",
      "2026-12-27",
@@ -712,20 +673,6 @@
    "lng": -111.87568
   },
   {
-   "name": "PV Holiday in the Park Movie Night",
-   "category": "Holiday",
-   "place": "The Park at PV, 12750 N Tatum Blvd",
-   "time": "3:30pm–7:30pm",
-   "free": true,
-   "price": "Free; optional add-ons on Eventbrite",
-   "source": "https://www.eventbrite.com/e/pv-holiday-in-the-park-tickets-2006078857866",
-   "date": "2026-12-20",
-   "description": "A festive outdoor holiday movie night at The Park at PV.",
-   "id": "ph-pv-holiday-in-the-park-movie-night",
-   "lat": 33.60244,
-   "lng": -111.98222
-  },
-  {
    "name": "SipZona Wine, Spirits & Food Festival",
    "category": "Food",
    "place": "Arizona Center, 455 N 3rd St",
@@ -752,9 +699,7 @@
    "description": "Arizona's big free Japanese cultural festival, organized since 1984, with taiko, martial arts, traditional dance, food, a beer garden and a parade each morning.",
    "id": "ph-arizona-matsuri-festival-of-japan",
    "lat": 33.49488,
-   "lng": -112.06928,
-   "featured": true,
-   "why": "Big free Japanese festival"
+   "lng": -112.06928
   },
   {
    "name": "Lost Dutchman Days Rodeo & Carnival",
@@ -986,6 +931,52 @@
    "description": "Arizona's premier culinary festival bringing top Valley chefs, winemakers, brewers, and artisan food makers together at Desert Botanical Garden.",
    "lat": 33.46206,
    "lng": -111.945
+  },
+  {
+   "id": "ph-75th-annual-laveen-bbq-2027-02-20",
+   "name": "75th Annual Laveen BBQ",
+   "category": "Food",
+   "place": "Cesar Chavez Park, 7858 S 35th Ave, Phoenix",
+   "time": "11am–5pm",
+   "free": true,
+   "featured": true,
+   "why": "75th annual free BBQ festival",
+   "source": "https://www.eventbrite.com/e/75-annual-laveen-bbq-2027-registration-2006306132651",
+   "date": "2027-02-20",
+   "description": "Laveen Community Council's 75th annual community BBQ drawing 7,000+ attendees to Cesar Chavez Park for barbecue, food and drinks, live music, kids' activities and local vendors. Free public admission.",
+   "lat": 33.37423,
+   "lng": -112.14143
+  },
+  {
+   "id": "ph-a-taste-of-az-food-drink-festival-2027-01-30",
+   "name": "A Taste of AZ Food & Drink Festival",
+   "category": "Food",
+   "place": "Salt River Fields East Lawn, 7555 N Pima Rd, Scottsdale",
+   "time": "1:30pm–5pm",
+   "free": false,
+   "price": "$89 GA",
+   "source": "https://fabulousarizona.com/event/a-taste-of-az-food-drink-festival/",
+   "date": "2027-01-30",
+   "description": "Outdoor afternoon tasting festival with Arizona restaurants, breweries, wineries and distilleries. GA includes unlimited food samples (tacos, burgers, pizza and more) plus 15 drink samples and live music.",
+   "lat": 33.54538,
+   "lng": -111.88526
+  },
+  {
+   "id": "ph-fencetech-2027",
+   "name": "FENCETECH 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Phoenix Convention Center, 100 N 3rd St",
+   "time": "Mar 1–5 (exhibits Mar 3–5)",
+   "free": false,
+   "price": "Registration required",
+   "source": "https://www.americanfenceassociation.com/fencetech/travel",
+   "date": "2027-03-01",
+   "end": "2027-03-05",
+   "convention": true,
+   "industry": true,
+   "description": "American Fence Association's annual national convention and trade show featuring industry education, workshops and exhibit floor at the Phoenix Convention Center.",
+   "lat": 33.44932,
+   "lng": -112.07005
   }
  ],
  "center": [

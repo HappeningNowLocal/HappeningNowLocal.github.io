@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-16",
+ "checked": "2026-12-23",
  "events": [
   {
    "name": "Springdale New Year's Eve Celebration",
@@ -20,24 +20,6 @@
    "why": "Community New Year's party"
   },
   {
-   "name": "Winter Solstice Celebration at Nama-Stay",
-   "category": "Holiday",
-   "date": "2026-12-21",
-   "place": "Nama-Stay Retreat Village Pavilion, 111 Juniper Ln, Springdale",
-   "time": "5pm–9pm",
-   "free": true,
-   "source": "https://www.nama-stay.com/winter-solstice-celebration-zion",
-   "description": "A free community solstice evening with soups, warm tea and local art from 5 to 8pm, followed by an hour-long sound bath 'sacred soundscape' from 8 to 9pm.",
-   "note": "Free community event; RSVP on the source page. Bring a food dish to share. No parking on site.",
-   "know": [
-    "Park in town and walk or bike to the pavilion.",
-    "Arrive 15 minutes early for the 8pm soundscape; mats and blankets are provided."
-   ],
-   "lat": 37.1867,
-   "lng": -112.99914,
-   "id": "zi-winter-solstice-celebration-at-nama-stay"
-  },
-  {
    "name": "Zion Canyon Visitor Center Ranger Talk",
    "category": "Outdoors & Nature",
    "place": "Zion Canyon Visitor Center amphitheater (across the plaza from the front doors)",
@@ -46,9 +28,6 @@
    "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=65F7188C-ECEC-F9B9-5BA9F29D6C48E50E",
    "rule": {
     "dates": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
      "2026-12-23",
      "2026-12-24",
      "2026-12-25",
@@ -139,20 +118,6 @@
    "id": "zi-zion-canyon-visitor-center-ranger-talk-f",
    "lat": 37.20012,
    "lng": -112.98686
-  },
-  {
-   "name": "Story Time with Santa at Springdale Library",
-   "category": "Family",
-   "place": "Springdale Library, 126 Lion Blvd, Springdale",
-   "time": "4pm",
-   "free": true,
-   "source": "https://springdalesun.com/events",
-   "date": "2026-12-22",
-   "note": "Bring a letter for Santa; cookie decorating afterward.",
-   "description": "Kids can bring their letters to Santa at the Springdale Library's holiday story time, then stay for cookie decorating.",
-   "id": "zi-story-time-with-santa-at-springdale-libr",
-   "lat": 37.19539,
-   "lng": -112.99831
   },
   {
    "name": "Super Reader Party at Springdale Library",
