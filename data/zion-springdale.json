@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Springdale New Year's Eve Celebration",
@@ -226,6 +226,39 @@
    "note": "Expect morning traffic delays along SR-9 between Virgin and Springdale.",
    "lat": 37.19877,
    "lng": -112.99001
+  },
+  {
+   "name": "Adult Craft Night at Springdale Library",
+   "category": "Art & Craft",
+   "place": "Springdale Library, 126 Lion Blvd, Springdale",
+   "time": "5pm",
+   "free": true,
+   "source": "https://suindependent.com/from-solstice-to-slow-season-zion-canyon-still-has-plenty-going-on/",
+   "date": "2027-01-28",
+   "description": "Free craft night for adults 18 and older, making colorful flowers from pipe cleaners. Materials are provided; register because space is limited.",
+   "id": "zi-adult-craft-night-at-springdale-library-2027-01-28",
+   "lat": 37.18784,
+   "lng": -112.99849
+  },
+  {
+   "name": "Teen Time at Springdale Library",
+   "category": "Family",
+   "place": "Springdale Library, 126 Lion Blvd, Springdale",
+   "time": "4:30pm",
+   "free": true,
+   "source": "https://suindependent.com/from-solstice-to-slow-season-zion-canyon-still-has-plenty-going-on/",
+   "rule": {
+    "dates": [
+     "2027-01-06",
+     "2027-01-13",
+     "2027-01-20",
+     "2027-01-27"
+    ]
+   },
+   "description": "January library program for teens ages 13–17, with games, Dungeons & Dragons, an art project and a book discussion.",
+   "id": "zi-teen-time-at-springdale-library-2027-01-06",
+   "lat": 37.18784,
+   "lng": -112.99849
   }
  ],
  "center": [

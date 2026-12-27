@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -127,7 +127,9 @@
    ],
    "id": "sl-solitude-new-years-eve-torchlight-par-2026-12-31",
    "lat": 40.62311,
-   "lng": -111.59763
+   "lng": -111.59763,
+   "featured": true,
+   "why": "New Year's torchlight parade"
   },
   {
    "name": "Noon Year's Eve at Daybreak Library",
@@ -142,20 +144,6 @@
    "id": "sl-noon-years-eve-at-daybreak-library-2026-12-31",
    "lat": 40.54478,
    "lng": -112.0157
-  },
-  {
-   "name": "Utah's Own Holiday Shoppes",
-   "category": "Market",
-   "place": "Millcreek Common, 1354 E. Chambers Ave, Millcreek",
-   "time": "11am–9pm daily",
-   "free": true,
-   "source": "https://saltlake.citycast.fm/keep-it-local/your-2026-salt-lake-holiday-market-calendar",
-   "date": "2026-11-20",
-   "end": "2026-12-24",
-   "description": "A pop-up of food, home and apothecary products from about 50 Utah farmers, artisans and makers at Millcreek Common.",
-   "id": "sl-utah-s-own-holiday-shoppes",
-   "lat": 40.70033,
-   "lng": -111.85246
   },
   {
    "name": "Temple Square Christmas Lights",
@@ -234,8 +222,8 @@
    "convention": true,
    "note": "Free and open to the public.",
    "description": "A free public expo of K-12 student demonstrations in science, technology, engineering, art and math, with university, business and organization exhibitors.",
-   "lat": 40.76762,
-   "lng": -111.88832
+   "lat": 40.57802,
+   "lng": -111.88793
   },
   {
    "name": "Hogle Holidays: A ZooLights Experience",
@@ -246,11 +234,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-20",
-     "2026-12-21",
-     "2026-12-22",
-     "2026-12-23",
-     "2026-12-26",
      "2026-12-27",
      "2026-12-28",
      "2026-12-29",
@@ -286,10 +269,6 @@
      6
     ],
     "until": "2027-01-09",
-    "skip": [
-     "2026-12-24",
-     "2026-12-25"
-    ],
     "from": "2026-12-02"
    },
    "note": "Mon–Sat through Jan 9; closed Sundays, Dec 24 and Dec 25. Prices vary by date.",
@@ -302,37 +281,6 @@
    "lng": -111.91081,
    "featured": true,
    "why": "Big holiday light show"
-  },
-  {
-   "name": "Cold Moon Full Moon Hike on Antelope Island",
-   "category": "Outdoors & Nature",
-   "place": "Fielding Garr Ranch, Antelope Island State Park, 4528 W 1700 S, Syracuse",
-   "time": "5:30pm–7:30pm",
-   "free": false,
-   "price": "Standard park entrance fee",
-   "source": "https://stateparks.utah.gov/event/full-moon-hike-cold-moon-celebration/",
-   "date": "2026-12-23",
-   "note": "Family friendly, 1.5 miles round trip. Bring a flashlight or headlamp and warm layers.",
-   "description": "Rangers lead a 1.5-mile hike on the South Island trail under the December Cold Moon and explain how the island's wildlife survives long winter nights.",
-   "id": "sl-cold-moon-full-moon-hike-on-antelope-isl-2026-12-23",
-   "lat": 40.92508,
-   "lng": -112.16893
-  },
-  {
-   "name": "Fantasy at the Bay Light Show",
-   "category": "Holiday",
-   "place": "Willard Bay State Park, 900 W 650 N, Willard",
-   "time": "5pm–10pm nightly",
-   "free": false,
-   "price": "$20 per vehicle (up to 8 people)",
-   "source": "https://stateparks.utah.gov/event/fantasy-at-the-bay-light-show/2026-12-06/",
-   "date": "2026-12-06",
-   "end": "2026-12-24",
-   "note": "Drive-through, nightly through Dec 24. Tune to 88.3 FM. Park passes not accepted for this event.",
-   "description": "A drive-through holiday light display winding through Willard Bay's Cottonwood Campground, with displays and wrapped trees set up by park staff. 3-D glasses are sold at the entrance.",
-   "lat": 41.420829,
-   "lng": -112.057735,
-   "id": "sl-fantasy-at-the-bay-light-show-2026-12-06"
   },
   {
    "name": "Gallivan Center Ice Rink",
@@ -539,9 +487,7 @@
    "id": "sl-utah-boat-show-watersports-expo",
    "convention": true,
    "lat": 40.57802,
-   "lng": -111.88793,
-   "featured": true,
-   "why": "Big annual boat show"
+   "lng": -111.88793
   },
   {
    "name": "Utah Sportsman's, Vacation & RV Show",
@@ -651,8 +597,8 @@
    "end": "2027-02-15",
    "description": "Four-day Presidents' Day weekend dinosaur experience featuring life-size animatronic dinosaurs, fossil digs, and interactive family activities.",
    "convention": true,
-   "lat": 40.76198,
-   "lng": -111.88815
+   "lat": 40.57802,
+   "lng": -111.88793
   },
   {
    "id": "sl-umfa-third-saturday-words-landscapes-2027",
@@ -680,8 +626,8 @@
    "end": "2027-02-28",
    "description": "Long-running indoor custom car, hot rod, and classic vehicle showcase featuring hundreds of custom builds, vendors, and special guests.",
    "convention": true,
-   "lat": 40.76198,
-   "lng": -111.88815,
+   "lat": 40.57802,
+   "lng": -111.88793,
    "featured": true,
    "why": "52nd annual custom car show"
   },
@@ -775,6 +721,48 @@
    "description": "Annual public outdoor expo covering fishing, hunting, boating, RVing, camping gear, guides and adventure travel.",
    "lat": 40.57802,
    "lng": -111.88793
+  },
+  {
+   "name": "Craft Supply Swap at Sandy Library",
+   "category": "Art & Craft",
+   "place": "Sandy Library, Sandy, UT",
+   "time": "11am–1pm",
+   "free": true,
+   "source": "https://events.slcolibrary.org/event/17933184",
+   "date": "2027-01-16",
+   "description": "Pick up donated craft supplies or bring supplies you no longer need.",
+   "note": "Drop-off donations begin January 2; donors receive a token for early access at 10am.",
+   "id": "sl-craft-supply-swap-at-sandy-library-2027-01-16",
+   "lat": 40.56776,
+   "lng": -111.85221
+  },
+  {
+   "name": "Raptors at the Riverton Library",
+   "category": "Outdoors & Nature",
+   "place": "Riverton Library, 12877 S 1830 W, Riverton, UT",
+   "time": "4pm–5pm",
+   "free": true,
+   "source": "https://hawkwatch.org/event/raptors-at-the-riverton-library/",
+   "date": "2027-01-13",
+   "description": "Free HawkWatch International program about birds of prey at Riverton Library.",
+   "id": "sl-raptors-at-the-riverton-library-2027-01-13",
+   "lat": 40.51727,
+   "lng": -111.94019
+  },
+  {
+   "name": "Salt Lake City Card Show",
+   "category": "Shows & Expos",
+   "place": "Salt Lake Marriott Downtown at City Creek, 75 S West Temple, Salt Lake City, UT",
+   "time": "10am–5pm",
+   "free": false,
+   "source": "https://www.maximumcardshow.com/shows/salt-lake-city-2027-02-20",
+   "date": "2027-02-20",
+   "description": "Trading card show with more than 180 tables of Pokémon and other trading card games, singles and collectibles.",
+   "price": "$5 online; $10 at the door",
+   "note": "Kids 10 and under free with a ticketed parent or guardian.",
+   "id": "sl-salt-lake-city-card-show-2027-02-20",
+   "lat": 40.76772,
+   "lng": -111.8929
   }
  ],
  "center": [

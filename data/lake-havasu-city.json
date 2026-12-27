@@ -1,33 +1,11 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "center": [
   34.4839,
   -114.3225
  ],
  "events": [
-  {
-   "name": "12 Days of Christmas at London Bridge Resort",
-   "category": "Holiday",
-   "place": "Kokomo Backyard, London Bridge Resort, 1477 Queens Bay, Lake Havasu City, AZ",
-   "time": "4pm–7pm",
-   "free": true,
-   "source": "https://www.golakehavasu.com/events/12-days-of-christmas/",
-   "rule": {
-    "dates": [
-     "2026-12-23"
-    ]
-   },
-   "note": "Lake Havasu City, AZ, about 150 miles from Las Vegas. Times are shown in Las Vegas (Pacific) time; local Arizona time is 1 hour later. Wednesdays–Saturdays 5–8pm Arizona time, Nov 27–Dec 23. Free.",
-   "description": "Letters to Santa, s'mores and face painting in the Kokomo Backyard at London Bridge Resort.",
-   "know": [
-    "This is in Lake Havasu City, Arizona, about 150 miles south of Las Vegas.",
-    "Arizona is 1 hour ahead of Las Vegas this time of year; the time shown is Las Vegas time."
-   ],
-   "id": "lh-havasu-12-days-of-christmas",
-   "lat": 34.4703,
-   "lng": -114.349
-  },
   {
    "name": "Buses by the Bridge",
    "category": "Shows & Expos",
@@ -178,21 +156,6 @@
    "lng": -114.24874
   },
   {
-   "name": "Pickleball & Pancakes",
-   "category": "Holiday",
-   "place": "Lake Havasu Aquatic Center, 100 Park Ave",
-   "time": "9am–12pm",
-   "free": false,
-   "price": "Call 928-453-8686 for cost",
-   "source": "https://www.golakehavasu.com/events/pickleball-and-pancakes/",
-   "date": "2026-12-24",
-   "note": "Holiday outfits encouraged.",
-   "description": "A Christmas Eve morning of holiday-themed pickleball games and a pancake breakfast at the Aquatic Center.",
-   "id": "lh-pickleball-pancakes-2026-12-24",
-   "lat": 34.46348,
-   "lng": -114.33667
-  },
-  {
    "name": "Missing Gingerbread People Hunt",
    "category": "Family",
    "place": "Lake Havasu City Library, 1770 N. McCulloch Blvd",
@@ -338,7 +301,6 @@
      6
     ],
     "skip": [
-     "2026-12-26",
      "2027-01-02"
     ]
    },
@@ -361,7 +323,9 @@
    "description": "One of Lake Havasu's longest-running New Year traditions: plunge into the lake and earn the traditional Polar Bear (or Chicken) Patch. Spectators are always free.",
    "id": "lh-54th-annual-polar-bear-day-plunge-2027-01-09",
    "lat": 34.47156,
-   "lng": -114.34763
+   "lng": -114.34763,
+   "featured": true,
+   "why": "54th annual New Year tradition"
   },
   {
    "name": "First Day Hike – Lake Havasu State Park",
@@ -510,7 +474,6 @@
    "source": "https://havasuhappens.com/coming-up/",
    "rule": {
     "dates": [
-     "2026-12-26",
      "2027-02-27"
     ]
    },
@@ -732,6 +695,21 @@
    "description": "Hands-on lapidary class teaching how to shape and polish cut slabs into cabochons at the Lake Havasu Gem & Mineral Society shop.",
    "lat": 34.49766,
    "lng": -114.34782
+  },
+  {
+   "name": "DIRT EXPO: Havasu",
+   "category": "Shows & Expos",
+   "place": "Lake Havasu State Park, Windsor 4, 699 London Bridge Rd, Lake Havasu City, AZ",
+   "time": "Sat 9am–4pm; Sun 9am–2pm",
+   "free": false,
+   "source": "https://thedirtexpo.com/pages/dirt-expo-havasu",
+   "date": "2027-02-20",
+   "end": "2027-02-21",
+   "description": "Off-road show with more than 70 exhibitors and a Show-N-Shine for off-road and overland vehicles.",
+   "id": "lh-dirt-expo-havasu-2027-02-20",
+   "note": "Kids under 12 are free. Discounted tickets for veterans and active-duty service members.",
+   "lat": 34.49326,
+   "lng": -114.35881
   }
  ]
 }

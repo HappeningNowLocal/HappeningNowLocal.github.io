@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Sparkle DTLA Light Show",
@@ -153,7 +153,9 @@
    "description": "Monterey Park's Year of the Goat celebration with lion and dragon dancers, food booths, vendors, live entertainment and a carnival fun zone along Garvey Avenue.",
    "id": "lac-monterey-park-lunar-new-year-festival",
    "lat": 34.06252,
-   "lng": -118.13401
+   "lng": -118.13401,
+   "featured": true,
+   "why": "Free Lunar New Year street festival"
   },
   {
    "id": "lac-vegan-street-fair-westwood",
@@ -206,31 +208,6 @@
    "lng": -118.37291
   },
   {
-   "name": "Las Posadas on Olvera Street",
-   "category": "Holiday",
-   "place": "Olvera Street, starting at the Avila Adobe, 10 Olvera St",
-   "time": "6:30pm piñata; 7:15pm procession",
-   "free": true,
-   "source": "https://www.olveraevents.com/olvera-street-las-posadas",
-   "rule": {
-    "dates": [
-     "2026-12-23",
-     "2026-12-24"
-    ]
-   },
-   "note": "Nightly Dec 16–24.",
-   "description": "A nine-night tradition on Olvera Street since 1930: a candlelit procession reenacting Mary and Joseph's search for shelter, with traditional songs, live string music and a children's piñata. Everyone gets free champurrado and pan dulce afterward.",
-   "know": [
-    "Live Mary and Joseph on Christmas Eve.",
-    "The piñata is canceled if it rains."
-   ],
-   "id": "lac-las-posadas-on-olvera-street",
-   "lat": 34.05725,
-   "lng": -118.23785,
-   "featured": true,
-   "why": "Olvera St tradition since 1930"
-  },
-  {
    "name": "Enchanted: Forest of Light at Descanso Gardens",
    "category": "Holiday",
    "place": "Descanso Gardens, 1418 Descanso Dr, La Cañada Flintridge",
@@ -248,9 +225,6 @@
      6
     ],
     "until": "2027-01-09",
-    "skip": [
-     "2026-12-25"
-    ],
     "from": "2026-12-02"
    },
    "note": "Through Jan 9; closed Dec 25. Adults $29–$52, kids $19–$37.",
@@ -410,9 +384,7 @@
    "description": "Alhambra's annual Lunar New Year celebration on Main Street in the San Gabriel Valley, with a day of culture, food and community.",
    "id": "lac-33rd-alhambra-lunar-new-year-festival",
    "lat": 34.09304,
-   "lng": -118.12706,
-   "featured": true,
-   "why": "33rd annual Lunar New Year fest"
+   "lng": -118.12706
   },
   {
    "id": "lac-smorgasburg-la",
@@ -678,6 +650,52 @@
    "description": "Apartment Owners Association of California trade show and landlord/property-management expo, open to the public.",
    "lat": 34.04147,
    "lng": -118.26898
+  },
+  {
+   "name": "K-PLAY! FEST",
+   "category": "Festival",
+   "place": "Fairplex Expo Hall 7, 1101 W McKinley Ave, Pomona, CA",
+   "time": "10am–7pm",
+   "free": false,
+   "source": "https://fairplex.com/upcoming-events/k-play-fest/",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "description": "Fan-driven celebration of K-Pop and Korean culture with performances, interactive experiences and shopping.",
+   "lat": 34.08031,
+   "lng": -117.7641,
+   "id": "lac-k-play-fest-2027-01-16",
+   "convention": true
+  },
+  {
+   "name": "Collectors Expo Los Angeles",
+   "category": "Shows & Expos",
+   "place": "Fairplex Expo Hall 10, 1101 W McKinley Ave, Pomona, CA",
+   "time": "10am–7pm",
+   "free": false,
+   "source": "https://fairplex.com/upcoming-events/collectors-expo/",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "description": "Trading card and collectibles show with hundreds of vendors, special guests, giveaways and food vendors.",
+   "lat": 34.08031,
+   "lng": -117.7641,
+   "id": "lac-collectors-expo-los-angeles-2027-01-16",
+   "convention": true
+  },
+  {
+   "name": "Modern Language Association Annual Convention 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Los Angeles Convention Center, 1201 S Figueroa St",
+   "time": "See official schedule",
+   "free": false,
+   "source": "https://www.laconventioncenter.com/events",
+   "date": "2027-01-07",
+   "end": "2027-01-10",
+   "description": "Annual convention of the Modern Language Association.",
+   "convention": true,
+   "industry": true,
+   "lat": 34.04147,
+   "lng": -118.26898,
+   "id": "lac-modern-language-association-annual-convention-2027-indu-2027-01-07"
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -12,9 +12,6 @@
    "rule": {
     "dow": [
      6
-    ],
-    "skip": [
-     "2026-12-26"
     ]
    },
    "note": "Every Saturday. Free entry; EBT/SNAP accepted on produce.",
@@ -41,9 +38,6 @@
     "nth": [
      1,
      3
-    ],
-    "skip": [
-     "2026-12-25"
     ]
    },
    "note": "1st & 3rd Fridays.",
@@ -90,7 +84,6 @@
      4
     ],
     "skip": [
-     "2026-12-24",
      "2026-12-31"
     ]
    },
@@ -178,22 +171,6 @@
    "lng": -115.08621
   },
   {
-   "name": "Great Migratory Elf Hunt",
-   "category": "Holiday",
-   "place": "Henderson Bird Viewing Preserve",
-   "time": "7am–1:30pm",
-   "free": false,
-   "source": "https://nvhendersonweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=361508343&Module=AR",
-   "price": "$5 registration",
-   "date": "2026-11-28",
-   "end": "2026-12-23",
-   "note": "Daily. $5 registration.",
-   "description": "Great Migratory Elf Hunt at Henderson Bird Viewing Preserve. Daily. $5 registration.",
-   "id": "he-great-migratory-elf-hunt",
-   "lat": 36.07868,
-   "lng": -115.00119
-  },
-  {
    "name": "Ethel M Winter Wonderland Night",
    "category": "Holiday",
    "place": "Ethel M Botanical Cactus Garden, 2 Cactus Garden Dr",
@@ -256,26 +233,6 @@
    "lng": -114.92941,
    "featured": true,
    "why": "Free New Year's fireworks"
-  },
-  {
-   "name": "Holiday Storytime at Galleria at Sunset",
-   "category": "Family",
-   "rule": {
-    "dow": [
-     3
-    ],
-    "from": "2026-11-25",
-    "until": "2026-12-23"
-   },
-   "place": "Galleria at Sunset, 1300 W Sunset Rd (Center Court near Build-A-Bear)",
-   "time": "11am–12pm",
-   "free": true,
-   "source": "https://www.galleriaatsunset.com/events",
-   "description": "Henderson Libraries and Galleria at Sunset host a weekly holiday storytime with festive tales for little ones in the mall's Center Court.",
-   "note": "Every Wednesday, Nov 25–Dec 23. Free.",
-   "lat": 36.06735,
-   "lng": -115.04265,
-   "id": "he-holiday-storytime-at-galleria-at-sunset"
   },
   {
    "name": "Light the World Giving Machines",
@@ -556,20 +513,6 @@
    "lng": -114.98255
   },
   {
-   "id": "he-wallflowers-cone-wall-vases-2027-01-13",
-   "name": "Wallflowers: Cone Wall Vases Pottery Workshop",
-   "category": "Art & Craft",
-   "place": "Mojave Brewing Company, 107 S Water St, Henderson, NV",
-   "time": "6:00 PM – 8:00 PM",
-   "free": false,
-   "source": "https://www.eventbrite.com/e/wallflowers-cone-wall-vases-tickets-2006547530679",
-   "date": "2027-01-13",
-   "description": "Hands-on clay slab pottery workshop on Water Street where guests shape and decorate cone wall vases with botanical impressions and textures. All materials, instruction, and firing are included.",
-   "note": "No pottery experience necessary; advance registration required.",
-   "lat": 36.03405,
-   "lng": -114.98415
-  },
-  {
    "id": "he-birding-after-hours-2027-01-15",
    "name": "Birding After Hours at the Bird Viewing Preserve",
    "category": "Outdoors & Nature",
@@ -688,6 +631,103 @@
    "description": "City of Henderson's evening Water Street District farmers market featuring fresh produce, local makers, baked goods and specialty foods.",
    "lat": 36.03318,
    "lng": -114.98328
+  },
+  {
+   "name": "Women's Sourdough Workshop",
+   "category": "Food",
+   "place": "Mojave Brewing Company, 107 S Water St, Henderson, NV",
+   "time": "6pm–8pm",
+   "free": false,
+   "source": "https://www.eventbrite.com/e/womens-sourdough-workshop-tickets-2006901516460",
+   "date": "2027-01-20",
+   "description": "A sourdough bread-making workshop for women at Mojave Brewing Company in Henderson's Water Street District.",
+   "price": "$42.39",
+   "id": "he-women-s-sourdough-workshop-2027-01-20",
+   "lat": 36.03405,
+   "lng": -114.98415
+  },
+  {
+   "name": "Free Kids Event: Storybook Adventures",
+   "category": "Family",
+   "place": "Lakeshore Learning, 1243 W. Warm Springs Rd., Henderson, NV",
+   "time": "11am–3pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/free-kids-event-storybook-adventures-henderson-tickets-2006975769553",
+   "date": "2027-01-16",
+   "description": "Free story-inspired crafts and hands-on activities for children ages 3 and up.",
+   "note": "Children must be accompanied by an adult.",
+   "id": "he-free-kids-event-storybook-adventures-2027-01-16",
+   "lat": 36.05364,
+   "lng": -115.04025
+  },
+  {
+   "name": "Meet Me At The Park",
+   "category": "Outdoors & Nature",
+   "place": "Arroyo Grande Sports Complex & Pittman Wash Trail, 298 N Arroyo Grande Blvd, Henderson, NV",
+   "time": "12pm–2pm",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/meet-me-at-the-park-tickets-2003556162416",
+   "date": "2027-01-02",
+   "description": "A free, relaxed outdoor meetup for enjoying fresh air and meeting new people.",
+   "id": "he-meet-me-at-the-park-2027-01-02",
+   "lat": 36.04882,
+   "lng": -115.05521
+  },
+  {
+   "name": "Love, Sweat and Pilates",
+   "category": "Outdoors & Nature",
+   "place": "Heritage Park, 350 S Racetrack Rd, Henderson, NV",
+   "time": "10:30am–1pm",
+   "free": false,
+   "source": "https://www.eventbrite.com/e/the-pilates-hangout-llc-presents-love-sweat-and-pilates-tickets-2007907116236",
+   "date": "2027-02-07",
+   "description": "A Valentine's-inspired Pilates gathering with matcha and goodies, hosted by The Pilates Hangout.",
+   "price": "$30.91–$36.68",
+   "id": "he-love-sweat-and-pilates-2027-02-07",
+   "lat": 36.01412,
+   "lng": -114.95333
+  },
+  {
+   "name": "Family Reading Night with Carole Boston Weatherford",
+   "category": "Family",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
+   "time": "6pm–7pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/18230827",
+   "date": "2027-01-14",
+   "description": "Award-winning author and poet Carole Boston Weatherford reads from her books about Dr. Martin Luther King, Jr. and the Montgomery Bus Boycott, followed by a book signing.",
+   "note": "Space is limited.",
+   "id": "he-family-reading-night-with-carole-boston-weatherford-2027-01-14",
+   "lat": 36.01729,
+   "lng": -115.08007
+  },
+  {
+   "name": "Sensory Museum at Paseo Verde Library",
+   "category": "Family",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
+   "time": "5:30pm–6:30pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/17873304",
+   "date": "2027-01-25",
+   "description": "Interactive sight, sound, smell and touch stations for families with children.",
+   "note": "Space is limited. Pick up a pass at the Customer Service Desk up to 30 minutes before the program.",
+   "id": "he-sensory-museum-at-paseo-verde-library-2027-01-25",
+   "lat": 36.01729,
+   "lng": -115.08007
+  },
+  {
+   "name": "Civil Rights Movement in Las Vegas",
+   "category": "Art & Craft",
+   "place": "Green Valley Library, 2797 N Green Valley Pkwy, Henderson, NV",
+   "time": "2pm–3pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/17984768",
+   "date": "2027-02-20",
+   "description": "Black History Month presentation by The Mob Museum on the experiences of Black Las Vegas residents and entertainers and the local civil rights movement.",
+   "note": "Ages 14+.",
+   "id": "he-civil-rights-movement-in-las-vegas-2027-02-20",
+   "lat": 36.07073,
+   "lng": -115.08248
   }
  ],
  "center": [

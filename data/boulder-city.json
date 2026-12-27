@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Twelfth Night Handbell Festival Concert",
@@ -55,9 +55,6 @@
    "rule": {
     "dow": [
      5
-    ],
-    "skip": [
-     "2026-12-25"
     ]
    },
    "note": "Weekly Friday-night patio car meetup; all makes welcome. Confirm with the cafe on holidays.",
@@ -65,20 +62,6 @@
    "id": "bc-classic-car-meetup-at-chilly-jilly-z",
    "lat": 35.9691,
    "lng": -114.85902
-  },
-  {
-   "name": "Community Christmas Dinner",
-   "category": "Holiday",
-   "date": "2026-12-25",
-   "place": "Multi-Purpose Building, 1204 Sixth St",
-   "time": "12pm–3pm",
-   "free": true,
-   "source": "https://www.chamberorganizer.com/Calendar/moreinfo.php?eventid=436600",
-   "description": "A free Christmas Day dinner for the whole community, sponsored by the Boulder City Historical & Arts Foundation and listed by the BC Recreation Department.",
-   "note": "Free and open to everyone in the community.",
-   "id": "bc-community-christmas-dinner",
-   "lat": 35.972034,
-   "lng": -114.835435
   },
   {
    "name": "Reaper Madness Mountain Bike Races",
@@ -107,7 +90,9 @@
    "description": "New Year's activities for kids with a countdown at noon in the library's Community Room.",
    "id": "bc-noon-years-eve-at-boulder-city-librar-2026-12-31",
    "lat": 35.96851,
-   "lng": -114.82946
+   "lng": -114.82946,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "id": "bc-how-not-to-burn-toast-soup-2027-01-16",
@@ -148,9 +133,7 @@
    "description": "A new ultra and half marathon on the fully paved River Mountain Loop Trail in Boulder City, benefiting St. Jude's Ranch for Children.",
    "id": "bc-dam-ultra-50m-50k-half-marathon",
    "lat": 35.97998,
-   "lng": -114.8541,
-   "featured": true,
-   "why": "Annual races at Lake Mead"
+   "lng": -114.8541
   },
   {
    "name": "Nevada Yacht Club Winter Series Regatta",
@@ -244,7 +227,9 @@
    "date": "2027-01-09",
    "description": "Scenic winter lakefront trail race along the Nevada shoreline of Lake Mead National Recreation Area just minutes from Hoover Dam, with marathon, half marathon, 10K, and 5K distances.",
    "lat": 35.97593,
-   "lng": -114.83928
+   "lng": -114.83928,
+   "featured": true,
+   "why": "Major Lake Mead trail race"
   },
   {
    "id": "bc-uv-resin-workshop-library-2027-01-10",
@@ -380,10 +365,45 @@
    "date": "2027-01-30",
    "note": "Free to spectate. Packet pickup Fri Jan 29, 4–6pm or Sat 5:30am.",
    "description": "Desert trail running races on a 12.5-mile loop in Bootleg Canyon with ~1,875 ft of climb per lap, offering 100-mile, 50-mile and half marathon distances.",
-   "featured": true,
-   "why": "100M, 50M & half trail race",
    "lat": 35.98387,
    "lng": -114.8621
+  },
+  {
+   "name": "Story Time Trains at Nevada State Railroad Museum",
+   "category": "Family",
+   "place": "Nevada State Railroad Museum, 1000 Boulder City Pkwy, Boulder City, NV",
+   "time": "10am–1pm",
+   "free": false,
+   "source": "https://www.boulderrailroadmuseum.org/events/",
+   "rule": {
+    "dates": [
+     "2027-01-16",
+     "2027-02-20"
+    ]
+   },
+   "description": "A children's story, coloring page and craft activity aboard historic railroad equipment on a ride from Boulder City to Henderson and back.",
+   "id": "bc-story-time-trains-at-nevada-state-railroad-museum-2027-01-16",
+   "lat": 35.97882,
+   "lng": -114.84508
+  },
+  {
+   "name": "Live Steamers Run Day",
+   "category": "Family",
+   "place": "Nevada State Railroad Museum, 1000 Boulder City Pkwy, Boulder City, NV",
+   "time": "10am–2pm",
+   "free": false,
+   "source": "https://www.boulderrailroadmuseum.org/events/",
+   "rule": {
+    "dates": [
+     "2027-02-13",
+     "2027-02-27"
+    ]
+   },
+   "description": "Rides on the museum's miniature live steam railroad.",
+   "note": "Included with museum admission or an excursion train ticket.",
+   "id": "bc-live-steamers-run-day-2027-02-13",
+   "lat": 35.97882,
+   "lng": -114.84508
   }
  ],
  "center": [

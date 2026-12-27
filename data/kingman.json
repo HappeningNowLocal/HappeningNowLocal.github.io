@@ -1,6 +1,6 @@
 {
  "city": "Kingman, AZ",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "25th Annual Polar Dip",
@@ -95,24 +95,6 @@
    "id": "ki-arizona-collectibles-and-firearms-show",
    "lat": 35.2105,
    "lng": -114.02902
-  },
-  {
-   "name": "Kingman Farmers Market at Thunder-Rode",
-   "category": "Market",
-   "place": "Thunder-Rode Event Center, 102 E Beale St, Kingman",
-   "time": "9am",
-   "free": true,
-   "source": "https://www.explorekingman.com/2026-event-kingman-farmers-market-at-thunder-rode",
-   "rule": {
-    "dates": [
-     "2026-12-26"
-    ]
-   },
-   "note": "Saturdays in December.",
-   "description": "A nonprofit Saturday farmers market downtown with local produce, baked goods and handmade items.",
-   "id": "ki-kingman-farmers-market-at-thunder-rode",
-   "lat": 35.18755,
-   "lng": -114.04291
   },
   {
    "name": "The Great Oatman Bed Races",
@@ -219,6 +201,44 @@
    "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
    "date": "2027-02-12",
    "description": "Free community gathering for knitters, crocheters, and needlecraft enthusiasts at the Kingman Library.",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "name": "Adult Coloring at Kingman Library",
+   "category": "Art & Craft",
+   "place": "Kingman Library, 3269 N Burbank St, Kingman, AZ 86409",
+   "time": "10am–11am",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
+   "rule": {
+    "dates": [
+     "2026-12-31",
+     "2027-01-28",
+     "2027-02-25"
+    ]
+   },
+   "description": "A relaxed monthly coloring morning for adults and seniors, with materials provided and no registration needed.",
+   "id": "ki-adult-coloring-at-kingman-library-2026-12-31",
+   "lat": 35.21894,
+   "lng": -114.02971
+  },
+  {
+   "name": "LEGO Time at Kingman Library",
+   "category": "Family",
+   "place": "Kingman Library, 3269 N Burbank St, Kingman, AZ 86409",
+   "time": "2pm–3pm",
+   "free": true,
+   "source": "https://www.trumba.com/events-calendar/az/kingman/mohave/county/library/events/kingman",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "from": "2027-01-02",
+    "until": "2027-02-20"
+   },
+   "description": "Weekly Saturday LEGO building club for children of all ages in the library youth activity room.",
+   "id": "ki-lego-time-at-kingman-library-2027-01-02",
    "lat": 35.21894,
    "lng": -114.02971
   }

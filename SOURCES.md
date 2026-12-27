@@ -422,7 +422,6 @@ Notes from 2026-11-18: Shop & Seek's Dec 20 listing (sincityspotlight) now 404s 
 | Hurricane area | https://www.toquerville.utah.gov/ | Toquerville city news |
 | Hurricane / Kingman | https://www.wreathsacrossamerica.org/ | Location pages for Dec 19 ceremonies |
 | Lake Havasu City | https://riverscenemagazine.com/events/ | Local events calendar |
-| Bullhead City (Laughlin) / Kingman / LHC | https://www.mohavecountylibrary.us/2026-holiday-events/ | Library holiday programs |
 | Henderson | https://www.clarkcountynv.gov/newslist | County press releases (Clark County Museum); /news/ now 404s, use /newslist |
 | Henderson / Las Vegas | https://lasvegassun.com/ (holiday calendar roundups) | Summarizes city calendars |
 | Zion | https://www.nps.gov/planyourvisit/event-details.htm | NPS events API (DEMO_KEY) for ranger programs |
@@ -458,7 +457,6 @@ Notes from 2026-11-29 (scheduled refresh): No dead sources found. Re-checked all
 |---|---|---|
 | Henderson | https://tvllvatthevillage.com/events | The Village at Lake Las Vegas (free Saturday night concerts, holiday events) |
 | Henderson / Las Vegas | https://lasvegasweekly.com/ae/ (weekly Superguide) | Weekly roundup; confirm each item with the organizer |
-| Las Vegas | https://vegaslatest.com/calendar/ (e.g. /calendar/2026/12) | Community calendar; future months may 404 until posted |
 | Las Vegas | https://nvmuseums.org/ (Nevada State Museum, Las Vegas events) | Holiday trunk show, Holidays Around the World |
 | Las Vegas | https://alohaspecialties.com/pages/events | Holoholo and Makeke Hawaiian markets |
 | Las Vegas | https://www.cactusjoeslv.com/ | Cactus Joe's Winter Market (southwest valley) |
@@ -479,7 +477,6 @@ Notes from 2026-11-29 (scheduled refresh): No dead sources found. Re-checked all
 | San Diego | https://timesofsandiego.com/ | Community event roundups (Encinitas Holiday Parade) |
 | San Diego | https://zoo.sandiegozoo.org/ | Jungle Bells |
 | San Diego | https://libertystation.com/events/ | Liberty Station events (menorah lighting) |
-| San Diego | https://www.sandiego.gov/event/ (Parks & Rec event pages) | Rec center festivals (Merry & Bright Fest) |
 | Henderson | https://festivalnet.com/ (Henderson craft shows) | Craft show listings (Tinsel & Treasures, M Resort) |
 | Phoenix | https://celebrateart.com/ | Celebration of Fine Art (Scottsdale, Jan–Mar) |
 
@@ -493,7 +490,7 @@ Notes from 2026-12-02 (scheduled refresh): No dead sources removed. The lasvegas
 | Henderson | https://www.hendersonsymphonynv.com/ | Henderson Symphony free concerts |
 | Las Vegas | https://vegas4locals.com/ | Local event roundups; confirm with organizer |
 | Las Vegas | https://www.downtowncontainerpark.com/events | Container Park markets and events |
-| Las Vegas | https://www.summerlin.com/event | Downtown Summerlin (Rock Rink, holiday events) |
+| Las Vegas | https://www.summerlin.com/ | Downtown Summerlin (Rock Rink, holiday events) |
 | Las Vegas | https://www.fontainebleaulasvegas.com/experiences/oasis-ice-rink | Oasis Ice Rink |
 | Las Vegas | https://lfca.wildapricot.org/ | Live Fire Cooking Association cook-offs |
 | Las Vegas | https://www.vegasmarathon.com/ | Las Vegas Marathon (January) |
@@ -527,8 +524,7 @@ Notes from 2026-12-06 (scheduled refresh): No dead sources removed. Eventbrite c
 | Las Vegas | https://lasvegascardshow.com/ | Las Vegas Card Show (collectibles, convention) |
 | Las Vegas | https://lvchinatownplaza.com/events | Chinatown Plaza Lunar New Year events |
 | Las Vegas | https://cnyinthedesert.com/ | Chinese New Year in the Desert |
-| Las Vegas | https://neonmuseum.org/whats-on/ | Neon Museum family days and programs |
-| Las Vegas | https://foreverandcompany.ticketspice.com/ | Las Vegas Wedding Show tickets (convention) |
+| Las Vegas | https://neonmuseum.org/ | Neon Museum family days and programs |
 | Las Vegas | https://parks.nv.gov/events | Nevada State Parks First Day Hikes and ranger events; curl hangs, use a browser fetch |
 | Phoenix | https://ccaarizona.org/ | CCAArizona Chinese New Year Festival (Tempe) |
 | Phoenix | https://scottsdaleparade.com/ | Parada del Sol parade and Trail's End Festival |
@@ -566,7 +562,6 @@ Notes from 2026-12-09 (scheduled refresh): No dead sources removed. The carsandc
 | Phoenix | https://www.scottsdaleshow.com/ | Scottsdale Arabian Horse Show & Shopping Expo |
 | Los Angeles | https://www.lachinesechamber.org/events | Golden Dragon Parade (Chinese Chamber of Commerce LA) |
 | San Diego | https://www.sandiegoalphas.com/mlk-parade | Official San Diego MLK Parade organizer page (use over dosd.com) |
-| San Diego | https://www.eventbrite.com/o/little-saigon-san-diego | SD Lunar New Year Festival (Little Saigon San Diego) |
 | Lake Havasu City | https://havasuhappens.com/coming-up/ | Local aggregator with dated listings (car meets, rodeo, swap meets); confirm with organizer when possible |
 | Lake Havasu City | https://callingallcontestants.com/ | Q's & Brews Bighorn BBQ (KCBS state championship) details |
 | Hurricane | https://southernutahhomeshow.com/ | Southern Utah Home Show (Legacy Park) |
@@ -714,3 +709,53 @@ Notes from 2026-12-20 (scheduled refresh): No dead sources removed. Added 2027 N
 | Los Angeles | https://www.kokoquest.com/tradeshows/venue/los-angeles-convention-center | Secondary LACC trade-show calendar (verify on official site) |
 
 Notes from 2026-12-23 (scheduled refresh): No dead sources removed from SOURCES.md (visitstgeorge.com/events/ returns 404 and is not in SOURCES.md; washcolibrary.org PDF is Washington County, Maryland, not Utah). Added 29 new verified events across Las Vegas, Henderson, Boulder City, Laughlin/Bullhead City, Lake Havasu City, St. George/Washington, Phoenix, Salt Lake City, San Diego and Los Angeles, including 75th Annual Laveen BBQ (free, Feb 20), BBQ World Cup & Expo (Apr 8–11), Westwood Village Lunar New Year (Feb 13), Henderson Water Street Army Street Farmers Market, Valley of Fire Volunteer-Led First Day Hikes, Old LV Mormon Fort year-end bird walk (Dec 31, not Jan 1), and 13 convention/expo shows. Promoted Gloria Molina Grand Park's NYELA (LA), 17th San Diego Lunar New Year Festival (SD, replacing past Bay Parade of Lights), The Bootleg Boogie (Boulder City, replacing past Santa Train), 11th Annual Utah Farm & Food Conference (Cedar City), and 75th Annual Laveen BBQ (Phoenix, temporarily rotating Matsuri Feb 27–28). Verified The Farm Zion Christmas closing date stays Dec 31 (SGWOM listed Dec 30), and Iron County Hobby Hop stays Jan 27 (Iron County Today confirms). Verified Springdale's "3rd Annual Groundhog 5K" in search results is Springdale, AR, not UT (skipped).
+
+## Added 2026-12-27
+
+| City | URL | Notes |
+| --- | --- | --- |
+| Henderson | https://www.hdplfriends.org/ | Friends of Henderson Libraries book sales and fundraising events |
+| Henderson | https://www.nvartscouncil.org/events/ | Nevada Arts Council statewide arts and cultural events calendar, including Henderson |
+| Henderson | https://www.mojavebrewing.com/ | Mojave Brewing Company on Water Street; hosts community workshops |
+| Las Vegas | https://www.lasvegasnvmuseum.org/upcoming-events/ | Nevada State Museum Las Vegas events |
+| Las Vegas | https://everyday.vegas/events/ | Everyday.Vegas local events calendar |
+| Las Vegas | https://www.visitlasvegas.com/cfp2027/events/ | Visit Las Vegas 2027 College Football Playoff events |
+| Las Vegas | https://kingweeklasvegas.com/ | King Week Las Vegas MLK parade and celebration |
+| St. George | https://www.dupstgeorge.org/ | McQuarrie Memorial Pioneer Museum talks and events |
+| St. George | https://www.stgeorgeopera.com/ | St. George Opera season |
+| St. George | https://artstozion.org/utahevents/ | Arts to Zion Southern Utah events calendar |
+| Cedar City | https://www.cedarcitychamber.org/events-calendarcc2fb477 | Cedar City Chamber of Commerce events calendar |
+| Cedar City | http://www.festivalcityfarmersmarket.com/calendar.html | Festival City Farmers Market calendar |
+| Cedar City | https://utfarmconference.org/farmers-market | Utah Farm & Food Conference farmers market |
+| Boulder City | https://bclibrary.org/ | Boulder City Library programs |
+| Boulder City | https://www.bouldercitychamber.com/ | Boulder City Chamber of Commerce events |
+| Boulder City | https://harmonyhandbells.com/festival/ | Harmony Handbells festival in Boulder City |
+| Laughlin | https://coloradoriverhistoricalsociety.org/events/ | Colorado River Museum lectures and workshops in Bullhead City |
+| Laughlin | https://edgewater-casino.com/events | Edgewater Laughlin events calendar |
+| Laughlin | https://iasca.com/event/3x-laughlin-nv-the-showdown-super-show-presented-by-kicker/ | IASCA Showdown Super Show in Laughlin |
+| Zion / Springdale | https://www.zarts.org/ | Z-Arts (Zion Canyon Arts and Humanities Council) events |
+| Zion / Springdale | https://www.kanabchamber.org/ | Kanab Area Chamber of Commerce |
+| Zion / Springdale | https://www.torreyhouse.org/ | Torrey House Press writing workshops and literary events in Springdale |
+| Hurricane | https://www.southernutahmarket.com/ | Southern Utah Market pop-up markets in Hurricane |
+| Hurricane | https://hurricane.utah.gov/424/Events | Hurricane City official events page |
+| Hurricane | https://digpaddlesports.com/ | DIG Paddlesports Hurricane outdoor events, including its polar plunge |
+| Kingman | https://kingmanfarmersmarket.com/ | Kingman Farmers Market |
+| Kingman | https://kingmanarts.org/ | Kingman Arts events |
+| Kingman | https://www.soundsofkingman.com/ | Sounds of Kingman music and history programs |
+| Lake Havasu City | https://havasutogether.com/nightmarket/ | Havasu Together monthly night market |
+| Lake Havasu City | https://thedirtexpo.com/pages/dirt-expo-havasu | DIRT EXPO Havasu official event |
+| Lake Havasu City | https://havasuballoonfestival.com/ | Havasu Balloon Festival & Fair official site |
+| Phoenix | https://aznps.com/events/ | Arizona Native Plant Society hikes and events |
+| Phoenix | https://www.nativehealthphoenix.org/event/indigenous-market-2-2027 | NATIVE HEALTH Phoenix Indigenous community markets |
+| Phoenix | https://www.downtowntempe.com/events/ | Downtown Tempe events |
+| Salt Lake City | https://www.maximumcardshow.com/ | Maximum Card Show trading card events |
+| Salt Lake City | https://www.storycon.org/ | StoryCon Salt Lake City writers conference |
+| Salt Lake City | https://www.jurassicquest.com/upcoming-events | Jurassic Quest touring family expo |
+| San Diego | https://www.portofsandiego.org/events | Port of San Diego waterfront events |
+| San Diego | https://mcasd.org/events | Museum of Contemporary Art San Diego events |
+| San Diego | https://sandiegocat.org/ | San Diego cat show |
+| Los Angeles | https://nhm.org/calendar | Natural History Museum of Los Angeles County calendar |
+| Los Angeles | https://otbla.com/events/ | OTBLA Los Angeles events calendar |
+| Los Angeles | https://pasadenacomiccon.com/ | Pasadena Comic Convention |
+
+Notes from 2026-12-27 (scheduled refresh): Removed sources returning 404: https://www.mohavecountylibrary.us/2026-holiday-events/, https://vegaslatest.com/calendar/, https://www.sandiego.gov/event/, https://foreverandcompany.ticketspice.com/, https://www.eventbrite.com/o/little-saigon-san-diego. Replaced broken Neon Museum and Downtown Summerlin event pages with their working homepages. Other failures (403, 5xx, timeouts) were kept because they do not show that a source is dead.

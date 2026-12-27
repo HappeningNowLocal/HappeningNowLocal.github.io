@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Glendale Glitters",
@@ -977,6 +977,33 @@
    "description": "American Fence Association's annual national convention and trade show featuring industry education, workshops and exhibit floor at the Phoenix Convention Center.",
    "lat": 33.44932,
    "lng": -112.07005
+  },
+  {
+   "name": "NATIVE HEALTH Indigenous Valentine’s Day Market",
+   "category": "Market",
+   "place": "NATIVE HEALTH Community Center, 3738 N 16th St, Phoenix, AZ",
+   "time": "10am–2pm",
+   "free": true,
+   "source": "https://www.nativehealthphoenix.org/event/indigenous-market-2-2027",
+   "date": "2027-02-13",
+   "description": "Valentine's Day Indigenous market at the NATIVE HEALTH Community Center.",
+   "id": "ph-native-health-indigenous-valentines-day-market-2027-02-13",
+   "lat": 33.49141,
+   "lng": -112.04862
+  },
+  {
+   "name": "Phoenix North Mountain Nature Hike",
+   "category": "Outdoors & Nature",
+   "place": "North Mountain Visitor Center, 12950 N 7th St, Phoenix, AZ",
+   "time": "8:30am–10am",
+   "free": true,
+   "source": "https://aznps.com/event/phoenix-north-mountain-nature-hike-3/",
+   "date": "2027-01-17",
+   "description": "Easy 2.7-mile nature hike led by the Arizona Native Plant Society. Open to members and non-members; children and well-mannered pets are welcome.",
+   "note": "Just show up; bring water and sunscreen.",
+   "id": "ph-phoenix-north-mountain-nature-hike-2027-01-17",
+   "lat": 33.59853,
+   "lng": -112.06685
   }
  ],
  "center": [

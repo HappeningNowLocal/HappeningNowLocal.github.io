@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -363,6 +363,19 @@
    "note": "Binoculars provided.",
    "lat": 37.10561,
    "lng": -113.39361
+  },
+  {
+   "name": "Teen Screen Club: Spirited Away",
+   "category": "Movies & Music",
+   "place": "Hurricane Library, 36 S 300 W, Hurricane, UT",
+   "time": "3:30pm–5:30pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/17183972",
+   "date": "2027-01-15",
+   "description": "A free teen movie screening of Spirited Away in the Hurricane Library community room.",
+   "id": "hu-teen-screen-club-spirited-away-2027-01-15",
+   "lat": 37.17565,
+   "lng": -113.29425
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -8,16 +8,17 @@
    "place": "18b Arts District (Boulder Ave & 1st St)",
    "time": "6pm–10pm",
    "free": true,
-   "source": "https://www.18b.org/event-details/arts-district-first-friday-2026-11-06-18-00",
+   "source": "https://www.fox5vegas.com/2026/11/19/first-friday-expected-return-february-with-new-safety-rules-after-deadly-shooting/",
    "rule": {
     "dow": [
      5
     ],
     "nth": [
      1
-    ]
+    ],
+    "from": "2027-02-05"
    },
-   "note": "Every first Friday: 100+ local artists, food trucks, live music. Free to attend.",
+   "note": "Paused; no event on Jan 1, 2027. The city is targeting a return on Feb 5, 2027 with new safety measures. Check before going.",
    "description": "Every first Friday the 18b Arts District becomes a block party with 100+ local artists along Boulder Avenue and 1st Street, live painting, open galleries, 20+ food trucks and live music. It's free to attend and has run since 2002.",
    "id": "la-arts-district-first-friday",
    "lat": 36.15953,
@@ -224,20 +225,6 @@
    "lng": -115.15018
   },
   {
-   "name": "Kwanzaa Celebration Umoja",
-   "category": "Holiday",
-   "place": "West Las Vegas Theatre, 951 W Lake Mead Blvd",
-   "time": "2pm–4pm",
-   "free": true,
-   "source": "https://www.lasvegasnevada.gov/Residents/Events/Details?id=kwanzaa-celebration-dec-26-2026",
-   "date": "2026-12-26",
-   "note": "Free.",
-   "description": "Kwanzaa Celebration Umoja at West Las Vegas Theatre, 951 W Lake Mead Blvd. Free.",
-   "id": "la-kwanzaa-celebration-umoja",
-   "lat": 36.19513,
-   "lng": -115.15425
-  },
-  {
    "name": "Food Access Fair",
    "category": "Family",
    "place": "Downtown Container Park, 707 Fremont St",
@@ -428,9 +415,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-23",
-     "2026-12-24",
-     "2026-12-26",
      "2026-12-27",
      "2026-12-28",
      "2026-12-29",
@@ -451,23 +435,6 @@
    "lng": -115.23199,
    "featured": true,
    "why": "Big annual holiday tradition"
-  },
-  {
-   "name": "Kaibab Sea Guided Hike at Red Rock Canyon",
-   "category": "Outdoors & Nature",
-   "place": "Red Rock Canyon NCA",
-   "time": "8am–11am",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/kaibab-sea-guided-hike-12-26-26-8am-11am/",
-   "date": "2026-12-26",
-   "know": [
-    "Free guided BLM hike; advance registration required.",
-    "No Scenic Drive timed-entry reservation needed for registered hikers."
-   ],
-   "description": "A free BLM ranger-guided hike looking at the fossil-bearing Kaibab limestone left by an ancient sea at Red Rock Canyon.",
-   "id": "la-kaibab-sea-guided-hike-at-red-rock-canyo",
-   "lat": 36.13557,
-   "lng": -115.42792
   },
   {
    "name": "Kraft Mountain Loop Hike at Red Rock Canyon",
@@ -625,20 +592,6 @@
    "id": "la-magic-las-vegas-industry-only",
    "lat": 36.13102,
    "lng": -115.15018
-  },
-  {
-   "name": "Christmas Eve Eve Triple Feature",
-   "category": "Movies & Music",
-   "date": "2026-12-23",
-   "place": "Clark County Library, 1401 E Flamingo Rd",
-   "time": "12pm–7:30pm",
-   "free": true,
-   "source": "https://events.thelibrarydistrict.org/event/15570158",
-   "description": "The library's annual holiday triple feature: The Bells of St. Mary's, Home Alone and Home Alone 2, shown back to back in the Clark County Library theater.",
-   "note": "Free; first-come seating.",
-   "lat": 36.11474,
-   "lng": -115.13434,
-   "id": "la-christmas-eve-eve-triple-feature"
   },
   {
    "name": "ARMOR Las Vegas Gun Show",
@@ -931,21 +884,6 @@
    "lng": -115.17872
   },
   {
-   "name": "Santa Chalet at Downtown Summerlin",
-   "category": "Holiday",
-   "place": "Macy's Promenade, Downtown Summerlin",
-   "time": "Open daily",
-   "free": false,
-   "price": "See source",
-   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
-   "date": "2026-11-20",
-   "end": "2026-12-24",
-   "description": "Visit Santa at his chalet in Macy's Promenade at Downtown Summerlin, open daily through Christmas Eve.",
-   "id": "la-santa-chalet-at-downtown-summerlin",
-   "lat": 36.14894,
-   "lng": -115.33457
-  },
-  {
    "name": "A December to Remember at the Natural History Museum",
    "category": "Art & Craft",
    "place": "Las Vegas Natural History Museum, 900 Las Vegas Blvd N",
@@ -962,24 +900,6 @@
    "id": "la-a-december-to-remember-at-the-natural-hi",
    "lat": 36.1799,
    "lng": -115.13382
-  },
-  {
-   "name": "Santa in the Shipwreck at Shark Reef",
-   "category": "Holiday",
-   "place": "Shark Reef Aquarium at Mandalay Bay, 3950 Las Vegas Blvd S",
-   "time": "10am–4pm; Santa dives at 4pm",
-   "free": false,
-   "price": "From $29 adults",
-   "source": "https://fabulousnevada.com/see-do/holiday-events-in-las-vegas-2026/",
-   "date": "2026-12-19",
-   "end": "2026-12-24",
-   "description": "Shark Reef's holiday event with decorated tunnels, Santa photos for kids 12 and under with paid admission, and Santa in scuba gear diving into the shipwreck exhibit with sharks and sea turtles at 4pm.",
-   "know": [
-    "Advance reservations recommended."
-   ],
-   "id": "la-santa-in-the-shipwreck-at-shark-reef",
-   "lat": 36.09225,
-   "lng": -115.17582
   },
   {
    "name": "The Giving Machine at Downtown Summerlin",
@@ -1547,24 +1467,6 @@
    "industry": true,
    "lat": 36.13102,
    "lng": -115.15018
-  },
-  {
-   "name": "Neighborhood Market DTLV",
-   "category": "Market",
-   "place": "Akin Cooperative, 1325 S Commerce St",
-   "time": "10am–3pm",
-   "free": true,
-   "source": "https://www.eventbrite.com/e/neighborhood-market-dtlv-tickets-1993212260527",
-   "rule": {
-    "dow": [
-     0
-    ]
-   },
-   "note": "Every Sunday, in the back of Akin Cooperative. Under 16 with a parent or guardian.",
-   "description": "A new weekly Sunday market in the Arts District from the Market in the Alley team, set up behind Akin Cooperative with local vendors and makers.",
-   "id": "la-neighborhood-market-dtlv",
-   "lat": 36.15535,
-   "lng": -115.15508
   },
   {
    "name": "Makers Hive Market at Town Square",
@@ -2169,6 +2071,101 @@
    "description": "Four-day global BBQ championship and expo where pitmasters from around the world compete for a $1 million prize, with a Restaurant Village, International Village, tastings, live demos, brands district and music.",
    "lat": 36.11846,
    "lng": -115.17236
+  },
+  {
+   "name": "CFP Fan Central",
+   "category": "Family",
+   "place": "Las Vegas Convention Center West Hall, 3150 Paradise Rd",
+   "time": "Fri 12pm–8pm; Sat–Sun 10am–6pm",
+   "free": true,
+   "source": "https://www.visitlasvegas.com/cfp2027/events/",
+   "date": "2027-01-22",
+   "end": "2027-01-24",
+   "description": "Free, family-friendly college football celebration with games, giveaways, pep rallies, exhibits and autograph signings ahead of the CFP National Championship.",
+   "convention": true,
+   "lat": 36.13102,
+   "lng": -115.15018,
+   "id": "la-cfp-fan-central-2027-01-22"
+  },
+  {
+   "name": "Indian Gaming Tradeshow & Convention 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
+   "time": "See official schedule",
+   "free": false,
+   "source": "https://www.indiangamingtradeshow.com/",
+   "date": "2027-04-19",
+   "end": "2027-04-22",
+   "description": "Trade show and convention for the Indian gaming industry.",
+   "convention": true,
+   "lat": 36.13102,
+   "lng": -115.15018,
+   "industry": true,
+   "id": "la-indian-gaming-tradeshow-convention-2027-industry-only-2027-04-19"
+  },
+  {
+   "name": "WasteExpo 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
+   "time": "See official schedule",
+   "free": false,
+   "source": "https://www.wasteexpo.com/",
+   "date": "2027-05-03",
+   "end": "2027-05-06",
+   "description": "Industry conference and trade show for waste, recycling and organics.",
+   "convention": true,
+   "lat": 36.13102,
+   "lng": -115.15018,
+   "industry": true,
+   "note": "Expo hall open May 4–6.",
+   "id": "la-wasteexpo-2027-industry-only-2027-05-03"
+  },
+  {
+   "name": "Automate 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
+   "time": "See official schedule",
+   "free": false,
+   "source": "https://www.automateshow.com/",
+   "date": "2027-05-10",
+   "end": "2027-05-13",
+   "description": "Automation and robotics trade show.",
+   "convention": true,
+   "lat": 36.13102,
+   "lng": -115.15018,
+   "industry": true,
+   "price": "Free registration",
+   "id": "la-automate-2027-industry-only-2027-05-10"
+  },
+  {
+   "name": "ACT Expo 2027 (industry only)",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
+   "time": "See official schedule",
+   "free": false,
+   "source": "https://www.actexpo.com/",
+   "date": "2027-05-17",
+   "end": "2027-05-20",
+   "description": "Trade show and conference on advanced clean transportation and commercial vehicle technologies.",
+   "convention": true,
+   "lat": 36.13102,
+   "lng": -115.15018,
+   "industry": true,
+   "id": "la-act-expo-2027-industry-only-2027-05-17"
+  },
+  {
+   "name": "Plant Trimming Swap at Meadows Library",
+   "category": "Outdoors & Nature",
+   "place": "Meadows Library, Las Vegas, NV",
+   "time": "1pm–3pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/18054559",
+   "date": "2026-12-30",
+   "description": "Drop-in houseplant cutting exchange. Bring at least one healthy trimming to swap.",
+   "note": "No registration required.",
+   "id": "la-plant-trimming-swap-at-meadows-library-2026-12-30",
+   "lat": 36.14699,
+   "lng": -115.16012
   }
  ],
  "center": [

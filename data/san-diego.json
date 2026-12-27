@@ -1,27 +1,7 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
-  {
-   "name": "Cabrillo Open Military Bunker",
-   "category": "Outdoors & Nature",
-   "place": "Cabrillo National Monument, Point Loma",
-   "time": "10am–2:30pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=5EE680E2-B82A-15B8-9DE2E9FD64556B04",
-   "rule": {
-    "dow": [
-     6
-    ],
-    "from": "2026-11-04",
-    "until": "2026-12-26"
-   },
-   "note": "Saturdays, conditions permitting. Park entry fee applies.",
-   "description": "Volunteers bring Point Loma's WWII coastal defenses to life on the only days visitors can tour the bunkers. See the weapons and instruments that protected the coast; closed in inclement weather.",
-   "id": "sd-cabrillo-open-military-bunker",
-   "lat": 32.67223,
-   "lng": -117.24094
-  },
   {
    "name": "Guided Bird Watching at Cabrillo",
    "category": "Outdoors & Nature",
@@ -158,7 +138,9 @@
    "note": "21+.",
    "id": "sd-2027-san-diego-brew-fest",
    "lat": 32.73483,
-   "lng": -117.21419
+   "lng": -117.21419,
+   "featured": true,
+   "why": "70+ breweries at Liberty Station"
   },
   {
    "name": "San Diego International Auto Show",
@@ -247,27 +229,9 @@
    ],
    "id": "sd-poway-winter-festival-2027-01-08",
    "lat": 32.95479,
-   "lng": -117.04635
-  },
-  {
-   "name": "Coastal Christmas Del Mar",
-   "category": "Holiday",
-   "place": "Del Mar Fairgrounds, 2260 Jimmy Durante Blvd, Del Mar",
-   "time": "Evenings, see site",
-   "free": false,
-   "price": "Tickets required (see site)",
-   "source": "https://www.coastalchristmasdelmar.com/",
-   "date": "2026-12-11",
-   "end": "2026-12-23",
-   "note": "Opens Dec 11. Theme nights run through at least Dec 23; check the site for the closing date.",
-   "description": "A seaside holiday light park at the Del Mar Fairgrounds with a holiday light trail, skating, s'mores, private igloos and a holiday wine walk.",
-   "know": [
-    "Community Night Dec 17: buy one, get one free GA.",
-    "First responders & nurses free Dec 18; military & veterans free Dec 20; kids under 12 free with a paid adult Dec 21."
-   ],
-   "id": "sd-coastal-christmas-del-mar-2026-12-11",
-   "lat": 32.97053,
-   "lng": -117.26301
+   "lng": -117.04635,
+   "featured": true,
+   "why": "Free and family-friendly"
   },
   {
    "name": "Convoy Rising Lunar New Year Kickoff",
@@ -283,7 +247,9 @@
    ],
    "id": "sd-convoy-rising-lunar-new-year-kickoff",
    "lat": 32.81551,
-   "lng": -117.15429
+   "lng": -117.15429,
+   "featured": true,
+   "why": "Free Lunar New Year street festival"
   },
   {
    "name": "Noon Year's Eve at Coronado Library",
@@ -361,9 +327,6 @@
      6
     ],
     "until": "2027-01-03",
-    "skip": [
-     "2026-12-24"
-    ],
     "from": "2026-12-19"
    },
    "note": "Dec 19–Jan 3 (not Dec 24). Included with zoo admission.",
@@ -414,9 +377,7 @@
    "description": "A free Lunar New Year fair at Balboa Park's International Cottages, hosted by the House of China, with Asian street food, lion and dragon dances, cultural performances and hands-on activities for all ages. It falls on Lunar New Year weekend itself.",
    "id": "sd-balboa-park-chinese-new-year-food-cultural-2027-02-06",
    "lat": 32.72896,
-   "lng": -117.15292,
-   "featured": true,
-   "why": "Big Lunar New Year fair"
+   "lng": -117.15292
   },
   {
    "name": "San Diego Home Improvement Expo",
@@ -470,9 +431,7 @@
    ],
    "id": "sd-san-diego-tet-festival-2027",
    "lat": 32.73696,
-   "lng": -117.21223,
-   "featured": true,
-   "why": "Free Lunar New Year festival"
+   "lng": -117.21223
   },
   {
    "name": "10th Annual San Diego Black College Expo",
@@ -514,9 +473,7 @@
    "description": "The Chinese Consolidated Benevolent Association's Chinese New Year fair, a tradition since 1983, fills Third Avenue and J Street with food and craft vendors, lion and dragon dances, a lantern parade, taiko and martial arts.",
    "id": "sd-san-diego-chinese-new-year-fair",
    "lat": 32.70979,
-   "lng": -117.16222,
-   "featured": true,
-   "why": "Lunar New Year fair since 1983"
+   "lng": -117.16222
   },
   {
    "id": "sd-little-italy-mercato-saturday",
@@ -801,6 +758,33 @@
    "description": "Annual TED global ideas conference bringing ~3,000 attendees to the San Diego Convention Center.",
    "lat": 32.70638,
    "lng": -117.16193
+  },
+  {
+   "name": "Daygo Eatz Festival",
+   "category": "Food",
+   "place": "Marie Widman Memorial Park, 449 Ritchey St, San Diego, CA",
+   "time": "12pm–5pm",
+   "free": true,
+   "source": "https://fabulouscalifornia.com/event/daygo-eatz-festival/",
+   "date": "2027-02-13",
+   "description": "Annual festival hosted by Black San Diego celebrating Black-owned businesses with local food vendors, shopping, live entertainment and a Kids Corner.",
+   "note": "Free admission; free ticket reservation through Eventbrite requested. Food and shopping are paid separately.",
+   "id": "sd-daygo-eatz-festival-2027-02-13",
+   "lat": 32.70973,
+   "lng": -117.05301
+  },
+  {
+   "name": "Art Mart at Balboa Park",
+   "category": "Art & Craft",
+   "place": "Balboa Park, Park Boulevard and Presidents Way Lawn, San Diego, CA",
+   "time": "10am–5pm",
+   "free": true,
+   "source": "https://balboapark.org/event/art-mart/2026-12-27/",
+   "date": "2026-12-27",
+   "description": "Outdoor art show by members of the San Diego County Art Mart Association, featuring work by professional and emerging artists.",
+   "id": "sd-art-mart-at-balboa-park-2026-12-27",
+   "lat": 32.73168,
+   "lng": -117.14653
   }
  ],
  "center": [

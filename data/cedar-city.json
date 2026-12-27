@@ -1,6 +1,6 @@
 {
  "city": "Cedar City, UT",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "SUMA Exhibition: Tooveep (The Land)",
@@ -40,40 +40,6 @@
    "id": "ce-storytime-tuesday-at-frontier-homestead",
    "lat": 37.68838,
    "lng": -113.06193
-  },
-  {
-   "name": "Bryce Canyon Full Moon Hike (December)",
-   "category": "Outdoors & Nature",
-   "place": "Bryce Canyon National Park (meeting spot varies)",
-   "time": "4pm–5pm",
-   "free": true,
-   "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=CEA2ADEE-0949-BD3C-E0AC271141248FB8",
-   "date": "2026-12-23",
-   "note": "Free ranger hike; reserve on Recreation.gov.",
-   "description": "December's ranger-led full moon hike at Bryce Canyon, offered at sunset as weather permits. Tickets release on Recreation.gov 14 and 5 days in advance.",
-   "know": [
-    "Park entrance fee applies."
-   ],
-   "id": "ce-bryce-canyon-full-moon-hike-december-2026-",
-   "lat": 37.57079,
-   "lng": -112.18559
-  },
-  {
-   "name": "Lights at the Homestead",
-   "category": "Holiday",
-   "place": "Frontier Homestead State Park, 635 N Main St",
-   "time": "6pm–8pm",
-   "free": true,
-   "source": "https://www.duckcreekvillageinn.com/events/lights-at-the-homestead-cedar-city-2026-12-20",
-   "date": "2026-12-20",
-   "end": "2026-12-24",
-   "note": "Free.",
-   "description": "Lights at the Homestead at Frontier Homestead State Park, 635 N Main St. Free.",
-   "id": "ce-lights-at-the-homestead",
-   "lat": 37.68838,
-   "lng": -113.06193,
-   "featured": true,
-   "why": "Free and family-friendly"
   },
   {
    "name": "State-Wide Farmers Market",
@@ -118,10 +84,7 @@
      6
     ],
     "from": "2026-11-14",
-    "until": "2027-04-03",
-    "skip": [
-     "2026-12-25"
-    ]
+    "until": "2027-04-03"
    },
    "place": "Sunset Point, Bryce Canyon National Park",
    "time": "11am–11:30am",
@@ -154,10 +117,7 @@
      6
     ],
     "from": "2026-11-16",
-    "until": "2027-04-03",
-    "skip": [
-     "2026-12-25"
-    ]
+    "until": "2027-04-03"
    },
    "note": "Daily talk; topic is the ranger's choice. Park entrance fee applies.",
    "description": "A 30-minute ranger talk on Bryce Canyon's natural, cultural or historical resources, held outside on the visitor center plaza or inside the exhibit area depending on weather. Wheelchair accessible.",
@@ -340,20 +300,6 @@
    "lng": -112.18559
   },
   {
-   "name": "Ski with Santa at Brian Head",
-   "category": "Holiday",
-   "place": "Brian Head Resort (Navajo base), Brian Head",
-   "time": "9:30am–2pm",
-   "free": true,
-   "price": "Free photo; lift ticket needed to ride",
-   "source": "https://www.brianhead.com/event/ski-with-santa/",
-   "date": "2026-12-25",
-   "description": "Christmas Day at Brian Head: kids can get a photo with Santa at Navajo late morning, then try to find him riding the chairs in the afternoon. The first guests to catch him on Chairs 1 and 2 win a prize coupon.",
-   "id": "ce-ski-with-santa-at-brian-head",
-   "lat": 37.7019,
-   "lng": -112.8504
-  },
-  {
    "id": "ce-brian-head-ice-skating-2026-2027",
    "name": "Brian Head Outdoor Ice Skating",
    "category": "Family",
@@ -367,20 +313,6 @@
    "description": "Southern Utah's mountain recreational ice rink nestled among the pines in Brian Head, offering winter skating sessions and hot chocolate.",
    "lat": 37.70015,
    "lng": -112.84577
-  },
-  {
-   "id": "ce-brian-head-christmas-buffet-2026-12-25",
-   "name": "Christmas Buffet at the Brian Head Lodge",
-   "category": "Holiday",
-   "place": "Brian Head Lodge, Brian Head, UT 84719",
-   "time": "4:00 PM – 7:00 PM",
-   "free": false,
-   "price": "$39–$69",
-   "source": "https://www.brianhead.com/event/christmas-buffet-at-the-brian-head-lodge/",
-   "date": "2026-12-25",
-   "description": "Holiday Christmas Day dinner buffet at the Lift Bar & Patio in the Brian Head Lodge featuring tri-tip roast, orange-glazed ham, and festive sides.",
-   "lat": 37.70553,
-   "lng": -112.8524
   },
   {
    "id": "ce-brian-head-ski-with-a-ranger-2027-01-08",
@@ -528,6 +460,45 @@
    "description": "Utah's Every Kid Outdoors Adventure Challenge kicks off 2027 with a free family snow day featuring outdoor winter activities at Brian Head Resort.",
    "lat": 37.7019,
    "lng": -112.8504
+  },
+  {
+   "name": "Coal Creek Trail Winter parkrun",
+   "category": "Outdoors & Nature",
+   "place": "Canyon Park West, 133 S 400 E, Cedar City, UT",
+   "time": "9am",
+   "free": true,
+   "source": "https://visitcedarcity.com/event/parkrun/1706/",
+   "rule": {
+    "dow": [
+     6
+    ],
+    "from": "2027-01-02",
+    "until": "2027-04-24"
+   },
+   "description": "Free weekly timed 5K that participants can run, jog or walk. Open to all ages and abilities.",
+   "lat": 37.67518,
+   "lng": -113.05411,
+   "id": "ce-coal-creek-trail-winter-parkrun-2027-01-02"
+  },
+  {
+   "name": "Wonder Wednesday at Cedar City Library",
+   "category": "Family",
+   "place": "Cedar City Library, 303 N 100 E, Cedar City, UT",
+   "time": "4pm–6pm",
+   "free": true,
+   "source": "https://visitcedarcity.com/event/wonder-wednesday-cedar-city-library/11/",
+   "rule": {
+    "dow": [
+     3
+    ],
+    "from": "2027-01-06",
+    "until": "2027-04-14"
+   },
+   "description": "Drop-in activities and make-and-take crafts for children in kindergarten through sixth grade, accompanied by an adult.",
+   "note": "Free for students K–6.",
+   "lat": 37.68253,
+   "lng": -113.06067,
+   "id": "ce-wonder-wednesday-at-cedar-city-library-2027-01-06"
   }
  ],
  "center": [

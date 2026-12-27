@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "New Year, Fresh Start Farmers Market",
@@ -111,12 +111,12 @@
    "time": "Varies (1pm or 6pm, AZ time)",
    "free": false,
    "price": "$10 per person",
-   "source": "https://www.bullheadcity.com/2027/1/12/683640/mesquite-bread-making-workshop-taste-the-traditions-of-the-desert-4/",
+   "source": "https://coloradoriverhistoricalsociety.org/events/",
    "rule": {
     "dates": [
      "2027-01-12",
      "2027-01-20",
-     "2027-02-01",
+     "2027-02-02",
      "2027-02-10"
     ]
    },
@@ -271,6 +271,19 @@
    "description": "Free weekly Friday morning recreation program for kids and families with themed crafts, games and activities. Registration required; call (928) 763-0158.",
    "lat": 35.14479,
    "lng": -114.56535
+  },
+  {
+   "name": "The Camel Experiment: Lt. Edward F. Beale's Expedition",
+   "category": "Art & Craft",
+   "place": "Colorado River Museum, 1239 Highway 95, Bullhead City, AZ",
+   "time": "5pm–7pm",
+   "free": true,
+   "source": "https://coloradoriverhistoricalsociety.org/events/",
+   "date": "2027-01-15",
+   "description": "Free lecture by desert journalist and historian Steve Brown on Lt. Edward F. Beale's U.S. Camel Corps expedition.",
+   "id": "lau-the-camel-experiment-lt-edward-f-beale-s-expedition-2027-01-15",
+   "lat": 35.17944,
+   "lng": -114.85017
   }
  ],
  "center": [

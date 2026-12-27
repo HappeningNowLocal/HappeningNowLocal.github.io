@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-23",
+ "checked": "2026-12-27",
  "events": [
   {
    "name": "Holiday Lights at Red Hills Desert Garden",
@@ -79,7 +79,9 @@
    "description": "St. George Heritage Day (165th Birthday) at St. George Social Hall. Free.",
    "id": "st-st-george-heritage-day-165th-birthday",
    "lat": 37.11166,
-   "lng": -113.58186
+   "lng": -113.58186,
+   "featured": true,
+   "why": "City flagship heritage celebration"
   },
   {
    "name": "Roam Wild Night Market",
@@ -96,63 +98,6 @@
    "id": "st-roam-wild-night-market-2027-01-22",
    "lat": 37.10725,
    "lng": -113.58492
-  },
-  {
-   "name": "Staheli Family Farm Christmas Light Show",
-   "category": "Holiday",
-   "place": "Staheli Family Farm, 3400 S Washington Fields Rd, Washington",
-   "time": "6pm–9pm",
-   "free": false,
-   "price": "Reservation required",
-   "source": "https://stahelifamilyfarm.com/events/",
-   "date": "2026-12-10",
-   "end": "2026-12-23",
-   "note": "Wagon rides through synchronized lights, every half hour by reservation.",
-   "description": "Thousands of lights synchronized to Christmas music across the farm's fields, seen by tractor-drawn wagon. Entry includes the snow mountain slide, crafts with Santa's helpers, animal stables and the Gingerbread Junction train.",
-   "know": [
-    "Weather permitting; reserve wagon seats in advance.",
-    "All ticket sales are final."
-   ],
-   "id": "st-staheli-family-farm-christmas-light-show",
-   "lat": 37.078436,
-   "lng": -113.498143
-  },
-  {
-   "name": "Merry Christmas Drone Show at Staheli Family Farm",
-   "category": "Holiday",
-   "place": "Staheli Family Farm, 3400 S Washington Fields Rd, Washington",
-   "time": "7pm",
-   "free": false,
-   "price": "Ticketed",
-   "source": "https://stahelifamilyfarm.com/events/",
-   "date": "2026-12-23",
-   "description": "Hundreds of synchronized drones paint festive animations over the farm's fields, choreographed to holiday music.",
-   "id": "st-merry-christmas-drone-show-at-staheli-fa",
-   "lat": 37.078436,
-   "lng": -113.498143
-  },
-  {
-   "name": "Christmas in the Canyon at Tuacahn",
-   "category": "Holiday",
-   "place": "Tuacahn Center for the Arts, 1100 Tuacahn Dr, Ivins",
-   "time": "6pm–9pm; Live Nativity 7pm & 8pm",
-   "free": true,
-   "price": "Free grounds; train $3; Live Nativity $5–$7",
-   "source": "https://www.tuacahn.org/series/live-nativity/",
-   "rule": {
-    "dates": [
-     "2026-12-23"
-    ]
-   },
-   "note": "Free grounds admission with lights and Santa; train rides and Live Nativity ticketed.",
-   "description": "Holiday lights, visits with Santa and train rides in Tuacahn's red-rock canyon, plus an outdoor Live Nativity with live animals at 7 and 8pm.",
-   "know": [
-    "Nov 28 opens at 7pm.",
-    "Breakfast with Santa Saturdays Dec 5, 12 and 19, 9–11am ($25 adults, $18 kids)."
-   ],
-   "id": "st-christmas-in-the-canyon-at-tuacahn",
-   "lat": 37.19034,
-   "lng": -113.65873
   },
   {
    "name": "Southern Utah Funday Market",
@@ -191,24 +136,6 @@
    "lat": 37.07713,
    "lng": -113.5822,
    "id": "st-utah-golf-expo-st-george"
-  },
-  {
-   "name": "Free Movie Matinee at St. George Library",
-   "category": "Movies & Music",
-   "rule": {
-    "dates": [
-     "2026-12-26"
-    ]
-   },
-   "place": "St. George Branch Library, 88 W 100 S (Forsyth Community Room A)",
-   "time": "2pm–4pm",
-   "free": true,
-   "source": "https://washco.libcal.com/event/16132537",
-   "description": "The Washington County Library's free Saturday afternoon movie matinee at the St. George branch.",
-   "note": "Most Saturdays. Free.",
-   "lat": 37.10685,
-   "lng": -113.58507,
-   "id": "st-free-movie-matinee-at-st-george-library"
   },
   {
    "name": "Noon Day Drop at St. George Children's Museum",
@@ -272,23 +199,6 @@
    "id": "st-lunch-and-learn-at-snow-canyon-januar-2027-01-15",
    "lat": 37.1957,
    "lng": -113.64952
-  },
-  {
-   "name": "Santa Clara Adventsfenster (Advent Windows)",
-   "category": "Holiday",
-   "place": "Homes and businesses across Santa Clara (start at City Hall, 2603 Santa Clara Dr)",
-   "time": "New window revealed nightly at 7pm",
-   "free": true,
-   "source": "https://www.santaclarautah.gov/adventsfenster/",
-   "date": "2026-12-01",
-   "end": "2026-12-24",
-   "description": "A Swiss-inspired countdown to Christmas: each evening from Dec 1 to 24 a newly decorated window at a different Santa Clara home or business is unveiled at 7pm, building a town-wide holiday display.",
-   "know": [
-    "The city posts each night's window address on its Adventsfenster schedule."
-   ],
-   "id": "st-santa-clara-adventsfenster-advent-window",
-   "lat": 37.12879,
-   "lng": -113.64507
   },
   {
    "name": "Light the World Giving Machines at Red Cliffs Mall",
@@ -478,9 +388,7 @@
    "description": "Southern Utah's longest-running half marathon, run by the City of St. George on paved trails along the Virgin River. There are also 10K, 5K and kids' fun run options, and every finisher gets a medal.",
    "id": "st-virgin-river-half-marathon-10k-5k",
    "lat": 37.07713,
-   "lng": -113.5822,
-   "featured": true,
-   "why": "S. Utah's longest-running half"
+   "lng": -113.5822
   },
   {
    "name": "Chilly Willy 5K/10K/Half Marathon",
@@ -765,6 +673,38 @@
    "description": "Community Saturday farmers market in neighboring Washington City with local produce, artisan goods and food vendors. Free admission.",
    "lat": 37.13036,
    "lng": -113.50869
+  },
+  {
+   "name": "DOCUTAH: Cartapesta – The Carnival of Fano",
+   "category": "Movies & Music",
+   "place": "Center for the Arts at Kayenta, Ivins, UT",
+   "time": "7:30pm–9pm",
+   "free": false,
+   "source": "https://kayentaarts.org/event/docutah-presents-cartapesta-the-carnival-of-fano/",
+   "date": "2027-02-05",
+   "description": "Documentary screening about the Carnival of Fano, Italy's oldest carnival, presented by DOCUTAH as part of First Fridays at Kayenta.",
+   "price": "$12",
+   "id": "st-docutah-cartapesta-the-carnival-of-fano-2027-02-05",
+   "lat": 37.18428,
+   "lng": -113.70704
+  },
+  {
+   "name": "Free Movie Matinee at St. George Library",
+   "category": "Movies & Music",
+   "place": "St. George Library, St. George, UT",
+   "time": "2pm–4pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/18184435",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-01-09"
+    ]
+   },
+   "description": "Free Saturday afternoon movie matinee in Forsyth Community Room A at the St. George branch of the Washington County Library.",
+   "id": "st-free-movie-matinee-at-st-george-library-2027-01-02",
+   "lat": 37.10685,
+   "lng": -113.58507
   }
  ],
  "center": [
