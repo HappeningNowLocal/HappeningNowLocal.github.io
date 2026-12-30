@@ -1,6 +1,6 @@
 {
  "city": "Hurricane, UT",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Christmas on The Farm",
@@ -65,20 +65,6 @@
    "lng": -113.41287,
    "featured": true,
    "why": "Food festival"
-  },
-  {
-   "name": "Community Action – Trash Cleanup at Sand Hollow (December)",
-   "category": "Outdoors & Nature",
-   "place": "Sand Hollow State Park, 3351 Sand Hollow Rd",
-   "time": "4pm",
-   "free": true,
-   "source": "https://stateparks.utah.gov/event/community-action-trash-cleanup-14/",
-   "date": "2026-12-29",
-   "note": "Free volunteer cleanup.",
-   "description": "Help rangers clean up trash around Sand Hollow State Park.",
-   "id": "hu-community-action-trash-cleanup-at-san-2026-12-29",
-   "lat": 37.10561,
-   "lng": -113.39361
   },
   {
    "name": "Winter 4x4 Jamboree",
@@ -374,6 +360,25 @@
    "date": "2027-01-15",
    "description": "A free teen movie screening of Spirited Away in the Hurricane Library community room.",
    "id": "hu-teen-screen-club-spirited-away-2027-01-15",
+   "lat": 37.17565,
+   "lng": -113.29425
+  },
+  {
+   "name": "Reading with Molly and Friends at Hurricane Library",
+   "category": "Family",
+   "place": "Hurricane Library, 36 S 300 W, Hurricane, UT",
+   "time": "4pm–5pm",
+   "free": true,
+   "source": "https://washco.libcal.com/event/18051349",
+   "rule": {
+    "dates": [
+     "2027-01-21",
+     "2027-02-18"
+    ]
+   },
+   "description": "Children can read aloud to Molly, a certified therapy dog, in a relaxed library program that helps them practice reading.",
+   "note": "For children.",
+   "id": "hu-reading-with-molly-and-friends-at-hurricane-library-2027-01-21",
    "lat": 37.17565,
    "lng": -113.29425
   }

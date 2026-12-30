@@ -1,6 +1,6 @@
 {
  "city": "Salt Lake City, UT",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Downtown Winter Farmers Market",
@@ -127,9 +127,7 @@
    ],
    "id": "sl-solitude-new-years-eve-torchlight-par-2026-12-31",
    "lat": 40.62311,
-   "lng": -111.59763,
-   "featured": true,
-   "why": "New Year's torchlight parade"
+   "lng": -111.59763
   },
   {
    "name": "Noon Year's Eve at Daybreak Library",
@@ -234,9 +232,6 @@
    "source": "https://www.hoglezoo.org/hogle-holidays/",
    "rule": {
     "dates": [
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29",
      "2026-12-30",
      "2026-12-31",
      "2027-01-02"
@@ -327,7 +322,9 @@
    "description": "Morris Columbus Travel's consumer travel show, Utah's largest and longest-running, with airlines, cruise lines, resorts and tourism offices, travel seminars, show-only deals and prize giveaways.",
    "id": "sl-31st-utah-travel-expo-salt-lake-show-2027-01-22",
    "lat": 40.57802,
-   "lng": -111.88793
+   "lng": -111.88793,
+   "featured": true,
+   "why": "Utah's largest travel expo"
   },
   {
    "name": "Rocky Mountain Gun Show (January)",
@@ -444,21 +441,6 @@
    "id": "sl-after-noon-year-s-eve-at-clark-planetari",
    "lat": 40.74262,
    "lng": -111.90256
-  },
-  {
-   "name": "Christmas Around the World at This Is The Place",
-   "category": "Holiday",
-   "place": "This Is The Place Heritage Park, 2601 E Sunnyside Ave",
-   "time": "See listing (Dec 18–27)",
-   "free": true,
-   "price": "Free RSVP on Eventbrite",
-   "source": "https://www.eventbrite.com/e/christmas-around-the-world-slc-tickets-2000767550603",
-   "date": "2026-12-18",
-   "end": "2026-12-27",
-   "description": "Explore holiday traditions from around the globe in a cozy setting at This Is The Place Heritage Park.",
-   "id": "sl-christmas-around-the-world-at-this-is-th",
-   "lat": 40.75094,
-   "lng": -111.81651
   },
   {
    "name": "Creator's Collective SLC Valentine's Market",
@@ -627,9 +609,7 @@
    "description": "Long-running indoor custom car, hot rod, and classic vehicle showcase featuring hundreds of custom builds, vendors, and special guests.",
    "convention": true,
    "lat": 40.57802,
-   "lng": -111.88793,
-   "featured": true,
-   "why": "52nd annual custom car show"
+   "lng": -111.88793
   },
   {
    "id": "sl-raptor-meet-greet-nhmu-2027",
@@ -763,6 +743,36 @@
    "id": "sl-salt-lake-city-card-show-2027-02-20",
    "lat": 40.76772,
    "lng": -111.8929
+  },
+  {
+   "name": "Utah Martin Luther King Day Celebration 2027",
+   "category": "Festival",
+   "place": "Utah State Capitol, 350 State St, Salt Lake City, UT",
+   "time": "10:15am",
+   "free": true,
+   "source": "https://www.eventbrite.com/e/utah-martin-luther-king-day-celebration-2027-registration-2007681957781",
+   "date": "2027-01-18",
+   "description": "A free community celebration of Dr. Martin Luther King Jr., with a community gathering and celebration program at the Utah State Capitol.",
+   "note": "Free; registration required.",
+   "id": "sl-utah-martin-luther-king-day-celebration-2027-2027-01-18",
+   "lat": 40.7774,
+   "lng": -111.88822,
+   "featured": true,
+   "why": "Free MLK Day celebration"
+  },
+  {
+   "name": "2027 Salt Lake City Camp Fair",
+   "category": "Family",
+   "place": "University of Utah, 200 S Central Campus Dr, Salt Lake City, UT",
+   "time": "12pm",
+   "free": true,
+   "source": "https://patch.com/utah/salt-lake-city/calendar/event/20270220/1dd92245-e6c0-4401-abd7-779d4ed67fff/2027-salt-lake-city-camp-fair",
+   "date": "2027-02-20",
+   "description": "A free summer camp fair where families can explore more than 50 camps, schools and programs for children.",
+   "note": "Free; reserve tickets.",
+   "id": "sl-2027-salt-lake-city-camp-fair-2027-02-20",
+   "lat": 40.76942,
+   "lng": -111.8449
   }
  ],
  "center": [

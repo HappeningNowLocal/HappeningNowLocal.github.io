@@ -759,3 +759,57 @@ Notes from 2026-12-23 (scheduled refresh): No dead sources removed from SOURCES.
 | Los Angeles | https://pasadenacomiccon.com/ | Pasadena Comic Convention |
 
 Notes from 2026-12-27 (scheduled refresh): Removed sources returning 404: https://www.mohavecountylibrary.us/2026-holiday-events/, https://vegaslatest.com/calendar/, https://www.sandiego.gov/event/, https://foreverandcompany.ticketspice.com/, https://www.eventbrite.com/o/little-saigon-san-diego. Replaced broken Neon Museum and Downtown Summerlin event pages with their working homepages. Other failures (403, 5xx, timeouts) were kept because they do not show that a source is dead.
+
+
+## Added 2026-12-30
+
+
+| City | URL | Notes |
+| --- | --- | --- |
+| Henderson | https://www.ccohenderson.com/calendar | Community Church of Henderson events calendar |
+| Henderson | https://www.greenvalleygardeners.com/whatwedo.html | Green Valley Gardeners meetings and gardening activities |
+| Henderson | https://heritageatcadence.com/connecting/ | Heritage at Cadence neighborhood activities |
+| Henderson | https://www.getoutgarage.com/events/cars-and-coffee/nv | Cars & Coffee meetups in Nevada |
+| Las Vegas | https://www.acclv.com/events.html | Asian Culture Center of Las Vegas events |
+| Las Vegas | https://www.urbanchamber.org/community-calendar | Urban Chamber of Commerce community calendar |
+| Las Vegas | https://www.desertlovelv.org/events | Desert Love Native Plants talks and events |
+| Las Vegas | https://www.baclv.net/ | British Auto Club of Las Vegas drives and events |
+| St. George | https://www.dixiequiltguild.com/our-guild/ | Dixie Quilt Guild meetings and shows |
+| St. George | https://encircletogether.org/locations/st-george | Encircle St. George free community programs |
+| Cedar City | https://cedarcitytrailblazers.com/ | Cedar City Trail Blazers guided trail rides and events calendar |
+| Cedar City | https://www.cedarcityartscouncil.org/ | Cedar City Arts Council arts events and resources |
+| Cedar City | https://www.ironcountyut.gov/parks | Iron County Parks & Recreation |
+| Boulder City | https://bouldercitycruisin.com/ | Boulder City Cruisin Association car shows |
+| Boulder City | https://bouldercityhistoryandartsfoundation.com/ | Boulder City History and Arts Foundation events |
+| Boulder City | https://boulder-city-friends-of-the-library.square.site/ | Boulder City Friends of the Library events and book sales |
+| Laughlin | https://www.bullheadareachamber.com/events | Bullhead Area Chamber of Commerce events calendar |
+| Laughlin | https://laughlinchurch.com/ | Laughlin Community Church events |
+| Laughlin | https://www.laughlinrotary.org/ | Rotary Club of Laughlin programs and community projects |
+| Zion / Springdale | https://www.zionpark.com/events | Zion Canyon Visitors Bureau events in Springdale and Zion Canyon |
+| Zion / Springdale | https://kanabcenter.com/upcoming-events/ | Kanab Center upcoming events and conventions |
+| Zion / Springdale | https://littlehollywoodwildwestfest.com/ | Little Hollywood Wild West Fest in Kanab |
+| Hurricane | https://sandhollowresort.com/upcoming-events/ | Sand Hollow Resort upcoming events |
+| Hurricane | https://www.laverkin.gov/calendar | La Verkin City calendar, near Hurricane (403 to direct fetch; found via web search) |
+| Kingman | https://historyisourthing.org/ | Mohave County Historical Society museum and history programs |
+| Kingman | https://www.historic66az.com/events/ | Historic Route 66 Association of Arizona events, including Kingman |
+| Kingman | https://66fest.com | Kingman Route 66 Fest official site |
+| Lake Havasu City | https://havasuclassics.com/upcoming-events | Havasu Classics upcoming events |
+| Lake Havasu City | https://www.lakehavasuastronomy.org/ | Lake Havasu Astronomy Club meetings and stargazing |
+| Lake Havasu City | https://lakehavasuyachtclub.net/events | Lake Havasu Yacht Club events |
+| Phoenix | https://www.royalpalmneighborhoodphx.com/events | Royal Palm Neighborhood events |
+| Phoenix | https://www.arizonacenter.com/ | Arizona Center markets and community events |
+| Phoenix | https://azclassicthunderbirds.org/events/ | AZ Classic Thunderbird Club meetings and events |
+| Salt Lake City | https://avenuescouncil.org/news-events/ | Greater Avenues Community Council news and events |
+| Salt Lake City | https://www.culturalcelebration.org/events | Utah Cultural Celebration Center event calendar |
+| Salt Lake City | https://bmcutah.org/lucas-calendar/ | British Motor Club of Utah calendar |
+| San Diego | https://www.jaclsandiego.org/events | San Diego JACL community events |
+| San Diego | https://sandiegofloral.org/calendar | San Diego Floral Association event calendar |
+| San Diego | https://www.worldbeatcenter.org/calendar/list/ | WorldBeat Center cultural events calendar in Balboa Park |
+| Los Angeles | https://dlanc.com/calendar/ | Downtown Los Angeles Neighborhood Council calendar |
+| Los Angeles | https://www.lacommons.org/events | LA Commons community events |
+| Los Angeles | https://cal-rods.org/Calendar?EventViewMode=1&EventListViewMode=1 | CAL-RODS Car Club calendar |
+| St. George | https://shopsouthernutah.com/events | Shop Southern Utah community events calendar |
+| Hurricane | https://coa.washco.utah.gov/hurricane/ | Hurricane Senior Citizen Center activities |
+
+
+Notes from 2026-12-30 (scheduled refresh): Added 22 verified events and removed 11 past or cancelled events. Corrected inaccurate Bullhead City coordinates and removed a cancelled Spring Mountain Ranch hike. No dead sources were removed from the active source list; blocked or temporarily failing sources were kept.

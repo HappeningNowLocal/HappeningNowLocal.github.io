@@ -1,6 +1,6 @@
 {
  "city": "Phoenix, AZ",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Glendale Glitters",
@@ -227,7 +227,9 @@
    "description": "Chandler's 32nd annual free family festival honoring Dr. Martin Luther King Jr.'s legacy, with cultural performances, global food, crafts, face painting, bounce houses and local nonprofits.",
    "id": "ph-chandler-multicultural-festival",
    "lat": 33.30377,
-   "lng": -111.84145
+   "lng": -111.84145,
+   "featured": true,
+   "why": "32nd annual free family festival"
   },
   {
    "name": "Phoenix Ukulele Fun Festival (PUFF)",
@@ -461,7 +463,9 @@
    ],
    "id": "ph-16th-annual-arizona-balloon-classic-2027-01-15",
    "lat": 33.26797,
-   "lng": -111.96541
+   "lng": -111.96541,
+   "featured": true,
+   "why": "16th annual balloon festival"
   },
   {
    "name": "The Arizona Wine Festival",
@@ -559,9 +563,7 @@
    ],
    "id": "ph-parada-del-sol-parade-trail-s-end-festival-2027-02-06",
    "lat": 33.4924396,
-   "lng": -111.9221397,
-   "featured": true,
-   "why": "Big annual parade"
+   "lng": -111.9221397
   },
   {
    "name": "Arizona Renaissance Festival (39th season)",
@@ -939,8 +941,6 @@
    "place": "Cesar Chavez Park, 7858 S 35th Ave, Phoenix",
    "time": "11am–5pm",
    "free": true,
-   "featured": true,
-   "why": "75th annual free BBQ festival",
    "source": "https://www.eventbrite.com/e/75-annual-laveen-bbq-2027-registration-2006306132651",
    "date": "2027-02-20",
    "description": "Laveen Community Council's 75th annual community BBQ drawing 7,000+ attendees to Cesar Chavez Park for barbecue, food and drinks, live music, kids' activities and local vendors. Free public admission.",
@@ -1004,6 +1004,58 @@
    "id": "ph-phoenix-north-mountain-nature-hike-2027-01-17",
    "lat": 33.59853,
    "lng": -112.06685
+  },
+  {
+   "name": "Anime Night Market at Arizona Center",
+   "category": "Market",
+   "place": "Arizona Center, 455 N 3rd St",
+   "time": "6pm–10pm",
+   "free": true,
+   "source": "https://www.arizonacenter.com/event-details/anime-night-market-2027-01-02-18-00",
+   "rule": {
+    "dates": [
+     "2027-01-02",
+     "2027-02-06"
+    ]
+   },
+   "description": "A free first-Saturday night market celebrating anime, K-pop, manga, gaming and cosplay, with vendors, artists, collectibles, food and entertainment.",
+   "note": "Free admission.",
+   "id": "ph-anime-night-market-at-arizona-center-2027-01-02",
+   "lat": 33.4525,
+   "lng": -112.06897
+  },
+  {
+   "name": "Community Play Date at Arizona Center",
+   "category": "Family",
+   "place": "Arizona Center, 455 N 3rd St",
+   "time": "8am–12pm",
+   "free": true,
+   "source": "https://www.arizonacenter.com/event-details/community-play-date-2027-01-30-08-00",
+   "rule": {
+    "dates": [
+     "2027-01-30",
+     "2027-02-27"
+    ]
+   },
+   "description": "A free family morning in downtown Phoenix with bounce houses, active play and creative activities.",
+   "note": "Free admission; RSVP available.",
+   "id": "ph-community-play-date-at-arizona-center-2027-01-30",
+   "lat": 33.4525,
+   "lng": -112.06897
+  },
+  {
+   "name": "Family First Friday at Arizona Center",
+   "category": "Family",
+   "place": "Arizona Center, 455 N 3rd St",
+   "time": "See event page for schedule",
+   "free": true,
+   "source": "https://www.arizonacenter.com/event-details/family-first-friday-2027-02-05-19-00-1",
+   "date": "2027-02-05",
+   "description": "A free family evening of games, local food, crafts, a night market and a gallery show during downtown Phoenix First Friday.",
+   "note": "Free admission.",
+   "id": "ph-family-first-friday-at-arizona-center-2027-02-05",
+   "lat": 33.4525,
+   "lng": -112.06897
   }
  ],
  "center": [

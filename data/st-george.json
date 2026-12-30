@@ -1,6 +1,6 @@
 {
  "city": "St. George, UT",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Holiday Lights at Red Hills Desert Garden",
@@ -359,7 +359,9 @@
    "description": "The St. George edition of Morris Columbus Travel's long-running Utah Travel Expo, with travel vendors, seminars, show specials and prize giveaways.",
    "id": "st-utah-travel-expo-st-george-show-2027-01-20",
    "lat": 37.07836,
-   "lng": -113.58234
+   "lng": -113.58234,
+   "featured": true,
+   "why": "Long-running Utah travel expo"
   },
   {
    "name": "St. George Opera Valentine's Concert",
@@ -432,9 +434,7 @@
    "description": "A free outdoor art festival in the Kayenta Art Village with artists working in sculpture, painting, jewelry, ceramics, wood and metal, plus live music both days.",
    "id": "st-kayenta-february-art-festival",
    "lat": 37.1842,
-   "lng": -113.70738,
-   "featured": true,
-   "why": "Free annual art festival"
+   "lng": -113.70738
   },
   {
    "name": "St. George Area Parade of Homes",
@@ -705,6 +705,37 @@
    "id": "st-free-movie-matinee-at-st-george-library-2027-01-02",
    "lat": 37.10685,
    "lng": -113.58507
+  },
+  {
+   "name": "Sweetheart Market at Dixie Convention Center",
+   "category": "Market",
+   "place": "Dixie Convention Center, 1835 S Convention Center Dr, St. George, UT 84790",
+   "time": "11am–5pm",
+   "free": true,
+   "source": "https://www.southernutahmarket.com/blogs/news/valentines-market-st-george-sweetheart-market",
+   "date": "2027-02-12",
+   "end": "2027-02-13",
+   "description": "A free indoor Valentine's market featuring local makers and small businesses selling jewelry, pottery, crochet gifts, books, bath products and treats.",
+   "convention": true,
+   "note": "Free admission.",
+   "id": "st-sweetheart-market-at-dixie-convention-center-2027-02-12",
+   "lat": 37.07713,
+   "lng": -113.5822
+  },
+  {
+   "name": "Landscape Holds Memory at Sears Art Museum",
+   "category": "Art & Craft",
+   "place": "Sears Art Museum, Eccles Grand Foyer, 155 S University Ave, St. George, UT",
+   "time": "Mon–Fri 9am–5pm",
+   "free": true,
+   "source": "https://www.sltrib.com/news/2026/12/28/heres-whats-happening-southern/",
+   "date": "2026-12-30",
+   "end": "2027-01-08",
+   "description": "A free exhibition of work by Mary Arnold inspired by her artist residency at Bears Ears, reflecting on the region’s culture and landscapes.",
+   "note": "Holiday hours may vary.",
+   "id": "st-landscape-holds-memory-at-sears-art-museum-2026-12-30",
+   "lat": 37.10475,
+   "lng": -113.56852
   }
  ],
  "center": [

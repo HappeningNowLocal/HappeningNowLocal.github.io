@@ -1,6 +1,6 @@
 {
  "city": "Zion / Springdale, UT",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Springdale New Year's Eve Celebration",
@@ -164,7 +164,9 @@
    "description": "Family-friendly model railroad show packing 12,000 square feet of operating train layouts, displays, and vendors at the Kanab Center.",
    "note": "Located in Kanab near Zion's East Entrance (about 1 hour from Springdale).",
    "lat": 37.04841,
-   "lng": -112.52557
+   "lng": -112.52557,
+   "featured": true,
+   "why": "Large family-friendly train show"
   },
   {
    "id": "zi-zion-presidents-day-fee-free-day-2027-02-15",
@@ -195,9 +197,7 @@
    "description": "Annual winter festival near Zion's East Entrance featuring around 40 hot air balloons launching each morning, a downtown vendor fair, live music, Friday lantern launch, and Saturday evening balloon glow.",
    "note": "All balloon launches and glows are weather permitting.",
    "lat": 37.04307,
-   "lng": -112.51175,
-   "featured": true,
-   "why": "Big annual balloon festival"
+   "lng": -112.51175
   },
   {
    "id": "zi-zion-half-marathon-expo-2027-02-26",

@@ -1,6 +1,6 @@
 {
  "city": "Las Vegas, NV",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Arts District First Friday",
@@ -270,25 +270,6 @@
    "lng": -115.1963
   },
   {
-   "name": "Wetlands Park Family Nature Walk",
-   "category": "Outdoors & Nature",
-   "place": "Clark County Wetlands Park Nature Center, 7050 Wetlands Park Ln",
-   "time": "9am–11am",
-   "free": false,
-   "source": "https://www.clarkcountynv.gov/government/departments/parks___recreation/wetlands_park/interpretiveprograms",
-   "price": "$5",
-   "date": "2026-12-27",
-   "note": "$5 fee, ages 5+; advance registration required.",
-   "description": "A family-friendly naturalist-led walk to explore trails, search for wildlife and spot interesting plants at Wetlands Park. Ages 5+.",
-   "know": [
-    "Ages 5 and up.",
-    "Advance registration is required through the Clark County online system."
-   ],
-   "id": "la-wetlands-park-family-nature-walk-2026-12-27",
-   "lat": 36.10028,
-   "lng": -115.02224
-  },
-  {
    "name": "Wetlands Park New Year's Eve Sunset Sendoff",
    "category": "Outdoors & Nature",
    "place": "Clark County Wetlands Park Nature Preserve (Weir Bridge)",
@@ -415,9 +396,6 @@
    "source": "https://www.opportunityvillage.org/ovevents/magical-forest",
    "rule": {
     "dates": [
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29",
      "2026-12-30",
      "2026-12-31",
      "2027-01-01"
@@ -435,23 +413,6 @@
    "lng": -115.23199,
    "featured": true,
    "why": "Big annual holiday tradition"
-  },
-  {
-   "name": "Kraft Mountain Loop Hike at Red Rock Canyon",
-   "category": "Outdoors & Nature",
-   "place": "Red Rock Canyon NCA",
-   "time": "8am–11am",
-   "free": true,
-   "source": "https://www.redrockcanyonlv.org/events/kraft-mountain-loop-12-27-26-8am-11am/",
-   "date": "2026-12-27",
-   "know": [
-    "Free guided BLM hike; advance registration required.",
-    "No Scenic Drive timed-entry reservation needed for registered hikers."
-   ],
-   "description": "A free BLM ranger-guided loop hike around Kraft Mountain at Red Rock Canyon.",
-   "id": "la-kraft-mountain-loop-hike-at-red-rock-can",
-   "lat": 36.13557,
-   "lng": -115.42792
   },
   {
    "name": "Holiday Lane Story Walk at Wetlands Park",
@@ -753,26 +714,6 @@
    "id": "la-the-ppai-expo-2027-industry-only-2027-01-12",
    "lat": 36.09225,
    "lng": -115.17582
-  },
-  {
-   "name": "Enchant Christmas at Las Vegas Ballpark",
-   "category": "Holiday",
-   "place": "Las Vegas Ballpark, 1650 S Pavilion Center Dr",
-   "time": "Evenings; timed entry",
-   "free": false,
-   "price": "Paid timed tickets; see site",
-   "source": "https://www.enchantchristmas.com/las-vegas/",
-   "date": "2026-11-20",
-   "end": "2026-12-27",
-   "note": "Paid. Ice skating, snow slides and s'mores are add-ons.",
-   "description": "The World's Largest Christmas Light Maze returns for a sixth season with a new storyline, Santa photos, live entertainment, caroling, a shopping village and seasonal food and drinks.",
-   "know": [
-    "Parking, ice skating, Snow Slide and S'mores Pit are paid add-ons.",
-    "Cashless venue."
-   ],
-   "id": "la-enchant-christmas-at-las-vegas-ballpa-2026-11-20",
-   "lat": 36.1527,
-   "lng": -115.32949
   },
   {
    "name": "Flick N Float at Hollywood Aquatic Center",
@@ -1295,25 +1236,6 @@
    "lng": -115.1558
   },
   {
-   "name": "First Day Hike – Spring Mountain Ranch",
-   "category": "Outdoors & Nature",
-   "place": "Spring Mountain Ranch State Park",
-   "time": "9am",
-   "free": false,
-   "price": "Park fee $10/vehicle ($15 non-NV)",
-   "source": "https://parks.nv.gov/events/first-day-hikes-2027-spring-mountain-ranch",
-   "date": "2027-01-01",
-   "note": "Registration required; no extra cost beyond the park fee.",
-   "description": "Start 2027 with a relaxing 1-mile, staff-led loop around Lake Harriet at Spring Mountain Ranch, learning the ranch's history along the way.",
-   "know": [
-    "No pets; minors must be with an adult.",
-    "Meeting spot is sent to registered participants."
-   ],
-   "id": "la-first-day-hike-spring-mountain-ranch-2027-01-01",
-   "lat": 36.06959,
-   "lng": -115.45759
-  },
-  {
    "name": "First Day Hike – Valley of Fire Advanced Off-Trail",
    "category": "Outdoors & Nature",
    "place": "Valley of Fire State Park",
@@ -1349,9 +1271,7 @@
    ],
    "id": "la-mesquite-hot-air-balloon-festival",
    "lat": 36.80213,
-   "lng": -114.10088,
-   "featured": true,
-   "why": "Big annual balloon festival"
+   "lng": -114.10088
   },
   {
    "name": "Makes and Models Car Meet at Auntee M's",
@@ -1628,7 +1548,9 @@
    "description": "Southern Nevada Beagle Rescue Foundation's seventh annual chili cook-off at Beagletopia, a fundraiser for the rescue's beagles. Come taste, or enter your own chili.",
    "id": "la-7th-annual-snbrf-chili-cook-off",
    "lat": 35.99379,
-   "lng": -115.16004
+   "lng": -115.16004,
+   "featured": true,
+   "why": "7th annual chili cook-off"
   },
   {
    "name": "Compass Card Show",
@@ -2166,6 +2088,50 @@
    "id": "la-plant-trimming-swap-at-meadows-library-2026-12-30",
    "lat": 36.14699,
    "lng": -115.16012
+  },
+  {
+   "name": "Neon Desert WinterFest at Whitney Library",
+   "category": "Family",
+   "place": "Whitney Library, 5175 E. Tropicana Ave., Las Vegas, NV",
+   "time": "3pm–5pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/18220540",
+   "date": "2027-01-21",
+   "description": "A free Winter Reading Challenge celebration with neon-inspired crafts, games and prizes.",
+   "note": "Supplies are limited.",
+   "id": "la-neon-desert-winterfest-at-whitney-library-2027-01-21",
+   "lat": 36.0998,
+   "lng": -115.06035
+  },
+  {
+   "name": "Jurassic January Winterfest at Centennial Hills Library",
+   "category": "Family",
+   "place": "Centennial Hills Library, 6711 N Buffalo Dr",
+   "time": "4pm–7pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/15674226",
+   "date": "2027-01-27",
+   "description": "Celebrate the end of the Winter Reading Challenge with a Starlab Dome Planetarium experience, dinosaur photo opportunities and other activities.",
+   "note": "Limited, timed-entry tickets for the planetarium.",
+   "id": "la-jurassic-january-winterfest-at-centennial-hills-library-2027-01-27",
+   "lat": 36.28335,
+   "lng": -115.26201
+  },
+  {
+   "name": "Collect-A-Con Las Vegas 2027",
+   "category": "Shows & Expos",
+   "place": "Las Vegas Convention Center, 3150 Paradise Rd",
+   "time": "Sat 10am–6pm; Sun 10am–5pm",
+   "free": false,
+   "source": "https://collectaconusa.com/las-vegas/",
+   "date": "2027-03-20",
+   "end": "2027-03-21",
+   "description": "A public trading card, anime and pop culture convention in South Hall S4AB, with comics, vintage toys, video games and special guests.",
+   "convention": true,
+   "note": "Open to the public with tickets; free admission for children 7 and under.",
+   "id": "la-collect-a-con-las-vegas-2027-2027-03-20",
+   "lat": 36.13102,
+   "lng": -115.15018
   }
  ],
  "center": [

@@ -1,6 +1,6 @@
 {
  "city": "Boulder City, NV",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Twelfth Night Handbell Festival Concert",
@@ -402,6 +402,25 @@
    "description": "Rides on the museum's miniature live steam railroad.",
    "note": "Included with museum admission or an excursion train ticket.",
    "id": "bc-live-steamers-run-day-2027-02-13",
+   "lat": 35.97882,
+   "lng": -114.84508
+  },
+  {
+   "name": "S.T.E.A.M. Workshop at Nevada State Railroad Museum",
+   "category": "Family",
+   "place": "Nevada State Railroad Museum, 1000 Boulder City Pkwy, Boulder City, NV",
+   "time": "10am–3pm",
+   "free": false,
+   "source": "https://www.boulderrailroadmuseum.org/event/s-t-e-a-m-workshop/2027-01-30/",
+   "rule": {
+    "dates": [
+     "2027-01-30",
+     "2027-01-31"
+    ]
+   },
+   "description": "A hands-on workshop with the Las Vegas-Clark County Library District where guests build a train car or engine from recycled materials.",
+   "price": "Children free; adults $5 museum admission or excursion train ticket",
+   "id": "bc-s-t-e-a-m-workshop-at-nevada-state-railroad-museum-2027-01-30",
    "lat": 35.97882,
    "lng": -114.84508
   }

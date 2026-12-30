@@ -1,6 +1,6 @@
 {
  "city": "Lake Havasu City, AZ",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "center": [
   34.4839,
   -114.3225
@@ -710,6 +710,35 @@
    "note": "Kids under 12 are free. Discounted tickets for veterans and active-duty service members.",
    "lat": 34.49326,
    "lng": -114.35881
+  },
+  {
+   "name": "The Night Market at The KAWS",
+   "category": "Market",
+   "place": "The KAWS, 2144 McCulloch Blvd N, Lake Havasu City, AZ",
+   "time": "6pm–9pm",
+   "free": true,
+   "source": "https://riverscenemagazine.com/events/the-night-market-6/",
+   "date": "2027-02-05",
+   "description": "A free family-friendly First Friday night market with local vendors, makers, food and live music, held alongside First Friday Havasu.",
+   "note": "Free admission.",
+   "id": "lh-the-night-market-at-the-kaws-2027-02-05",
+   "lat": 34.47474,
+   "lng": -114.32647
+  },
+  {
+   "name": "Galentine’s Fun Craft Night",
+   "category": "Art & Craft",
+   "place": "The Views, 2110 Swanson Ave, Lake Havasu City, AZ",
+   "time": "6pm–8pm",
+   "free": false,
+   "source": "https://havasis.org/event/galentines-fun-2027/",
+   "date": "2027-01-27",
+   "description": "A make-and-take craft night hosted by HavaSis and MakeItandTakeIt.com, with proceeds benefiting HavaSis.",
+   "price": "$35",
+   "note": "Registration required.",
+   "id": "lh-galentines-fun-craft-night-2027-01-27",
+   "lat": 34.47309,
+   "lng": -114.32508
   }
  ]
 }

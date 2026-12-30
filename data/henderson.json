@@ -1,6 +1,6 @@
 {
  "city": "Henderson, NV",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Henderson Farmers Market – Cornerstone Park",
@@ -171,24 +171,6 @@
    "lng": -115.08621
   },
   {
-   "name": "Ethel M Winter Wonderland Night",
-   "category": "Holiday",
-   "place": "Ethel M Botanical Cactus Garden, 2 Cactus Garden Dr",
-   "time": "Snow 5:30pm; Frozen 6pm",
-   "free": false,
-   "source": "https://www.ethelm.com/en-us/locations/henderson-flagship/cactus-garden/holiday-cactus-garden",
-   "price": "$5 + tax",
-   "date": "2026-12-29",
-   "note": "$5 plus tax per person; reservations required.",
-   "description": "A winter night at Ethel M's Holiday Cactus Garden with snowfall at 5:30pm, a Frozen screening at 6pm, an Elsa and Anna meet-and-greet and face painting.",
-   "know": [
-    "Reservations are required."
-   ],
-   "id": "he-ethel-m-winter-wonderland-night-2026-12-29",
-   "lat": 36.07394,
-   "lng": -115.07215
-  },
-  {
    "name": "Noon Year's Eve Celebration",
    "category": "Family",
    "place": "Galleria at Sunset, Center Court, 1300 W Sunset Rd",
@@ -352,19 +334,6 @@
    "id": "he-free-saturday-night-concerts-at-the-vill",
    "lat": 36.10308,
    "lng": -114.92941
-  },
-  {
-   "name": "Family Movie Morning at Gibson Library",
-   "category": "Family",
-   "place": "James I. Gibson Library, 100 W Lake Mead Pkwy",
-   "time": "10am–12pm",
-   "free": true,
-   "source": "https://henderson.libnet.info/event/17719658",
-   "date": "2026-12-28",
-   "description": "A winter-break family movie at the library. Bring blankets and snacks, and join the sing-along.",
-   "id": "he-family-movie-morning-at-gibson-library",
-   "lat": 36.03976,
-   "lng": -114.98903
   },
   {
    "name": "Library Spotlight (Adults 18+)",
@@ -728,6 +697,47 @@
    "id": "he-civil-rights-movement-in-las-vegas-2027-02-20",
    "lat": 36.07073,
    "lng": -115.08248
+  },
+  {
+   "name": "Family Movie: Paw Patrol – The Dino Movie at Paseo Verde Library",
+   "category": "Movies & Music",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
+   "time": "5pm–7pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/17977012",
+   "date": "2027-01-11",
+   "description": "A library screening of the PG-rated Paw Patrol: The Dino Movie for families with children. Visitors may bring blankets and snacks.",
+   "note": "Limited space; pick up a pass at the Customer Service Desk up to 30 minutes before the program.",
+   "id": "he-family-movie-paw-patrol-the-dino-movie-at-paseo-verde-l-2027-01-11",
+   "lat": 36.01729,
+   "lng": -115.08007
+  },
+  {
+   "name": "Family Movie: Forgotten Island at Paseo Verde Library",
+   "category": "Movies & Music",
+   "place": "Paseo Verde Library, 280 S Green Valley Pkwy",
+   "time": "5pm–7pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/18133484",
+   "date": "2027-02-08",
+   "description": "A library movie screening of Forgotten Island.",
+   "note": "Limited space; pick up a pass at the Customer Service Desk up to 30 minutes before the program.",
+   "id": "he-family-movie-forgotten-island-at-paseo-verde-library-2027-02-08",
+   "lat": 36.01729,
+   "lng": -115.08007
+  },
+  {
+   "name": "Movie Night: Practical Magic 2 at Gibson Library",
+   "category": "Movies & Music",
+   "place": "James I. Gibson Library, 100 W Lake Mead Pkwy",
+   "time": "4pm–6:30pm",
+   "free": true,
+   "source": "https://henderson.libnet.info/event/18151096",
+   "date": "2027-02-02",
+   "description": "The library’s monthly movie night features the PG-13 film Practical Magic 2. Visitors may bring blankets and snacks.",
+   "id": "he-movie-night-practical-magic-2-at-gibson-library-2027-02-02",
+   "lat": 36.03976,
+   "lng": -114.98903
   }
  ],
  "center": [

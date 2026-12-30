@@ -1,6 +1,6 @@
 {
  "city": "Laughlin, NV",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "New Year, Fresh Start Farmers Market",
@@ -145,24 +145,6 @@
    "why": "Big annual car & truck show"
   },
   {
-   "id": "lau-sunday-live-music-on-the-river-bullhead-belle",
-   "name": "Sunday Live Music on the River (Bullhead Belle)",
-   "category": "Movies & Music",
-   "place": "Community Park, 1251 Highway 95, Bullhead City, AZ 86429",
-   "time": "1:00 PM",
-   "free": true,
-   "source": "https://www.bullheadcity.com/events/",
-   "rule": {
-    "dates": [
-     "2026-12-20",
-     "2026-12-27"
-    ]
-   },
-   "description": "Sunday afternoon live music along the Colorado River waterfront at Bullhead Community Park.",
-   "lat": 35.17944,
-   "lng": -114.85017
-  },
-  {
    "id": "lau-international-gifts-crafts-show-aquarius",
    "name": "International Gifts & Crafts Show at Aquarius",
    "category": "Art & Craft",
@@ -246,8 +228,8 @@
    "end": "2027-02-21",
    "description": "Two-day firearms, knives, ammo, and collectibles show hosted by Arizona Collectibles & Firearms at the Bullhead City Chamber of Commerce.",
    "note": "Free parking and concessions available on site.",
-   "lat": 35.17944,
-   "lng": -114.85017
+   "lat": 35.13851,
+   "lng": -114.57146
   },
   {
    "id": "lau-bullhead-fun-fridays",
@@ -282,8 +264,21 @@
    "date": "2027-01-15",
    "description": "Free lecture by desert journalist and historian Steve Brown on Lt. Edward F. Beale's U.S. Camel Corps expedition.",
    "id": "lau-the-camel-experiment-lt-edward-f-beale-s-expedition-2027-01-15",
-   "lat": 35.17944,
-   "lng": -114.85017
+   "lat": 35.17757,
+   "lng": -114.56554
+  },
+  {
+   "name": "Winterfest Celebration at Laughlin Library",
+   "category": "Family",
+   "place": "Laughlin Library, 2840 S Needles Hwy",
+   "time": "4pm–5pm",
+   "free": true,
+   "source": "https://events.thelibrarydistrict.org/event/18308123",
+   "date": "2027-01-29",
+   "description": "An all-ages Winter Reading Challenge celebration with hot cocoa, cookies and crafts.",
+   "id": "lau-winterfest-celebration-at-laughlin-library-2027-01-29",
+   "lat": 35.14551,
+   "lng": -114.62487
   }
  ],
  "center": [

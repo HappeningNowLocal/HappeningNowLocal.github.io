@@ -1,6 +1,6 @@
 {
  "city": "Los Angeles, CA",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Sparkle DTLA Light Show",
@@ -38,20 +38,6 @@
     ]
    },
    "note": "Second Sunday of every month, rain or shine. Free parking."
-  },
-  {
-   "name": "AACCLB Kwanzaa Celebration",
-   "category": "Holiday",
-   "place": "4321 Atlantic Ave, Long Beach",
-   "time": "3pm–5pm",
-   "free": false,
-   "price": "$15",
-   "source": "https://www.eventbrite.com/e/aacclb-kwanzaa-celebration-2026-tickets-2004086463561",
-   "date": "2026-12-27",
-   "description": "The African American Chamber of Commerce of Long Beach's festive Kwanzaa celebration.",
-   "id": "lac-aacclb-kwanzaa-celebration",
-   "lat": 33.83502,
-   "lng": -118.1851
   },
   {
    "name": "138th Rose Parade",
@@ -139,7 +125,9 @@
    "convention": true,
    "id": "lac-asian-american-expo-2027-lunar-new-y-2027-01-16",
    "lat": 34.08031,
-   "lng": -117.7641
+   "lng": -117.7641,
+   "featured": true,
+   "why": "Huge Lunar New Year expo"
   },
   {
    "name": "Monterey Park Lunar New Year Festival",
@@ -355,9 +343,7 @@
    "description": "The Chinese Chamber of Commerce of Los Angeles hosts its 128th annual Golden Dragon Parade through Chinatown for the Lunar New Year, with floats, dragon and lion dancers, marching bands and community groups.",
    "id": "lac-128th-golden-dragon-parade",
    "lat": 34.06384,
-   "lng": -118.23587,
-   "featured": true,
-   "why": "Big annual parade"
+   "lng": -118.23587
   },
   {
    "name": "4th Annual Lantern Paw Festival",
@@ -696,6 +682,36 @@
    "lat": 34.04147,
    "lng": -118.26898,
    "id": "lac-modern-language-association-annual-convention-2027-indu-2027-01-07"
+  },
+  {
+   "name": "L.A. Works MLK Day Volunteer Festival",
+   "category": "Festival",
+   "place": "Los Angeles Memorial Coliseum, 3911 Figueroa St, Los Angeles, CA",
+   "time": "12pm–4pm",
+   "free": true,
+   "source": "https://www.laworks.com/mlk2027",
+   "date": "2027-01-18",
+   "description": "A free, all-ages day of service honoring Martin Luther King Jr., with hands-on volunteer projects. Thousands gather at the Coliseum for the event.",
+   "note": "Reserve a free ticket in advance; tickets often sell out.",
+   "id": "lac-l-a-works-mlk-day-volunteer-festival-2027-01-18",
+   "lat": 34.01404,
+   "lng": -118.28632,
+   "featured": true,
+   "why": "Free MLK Day gathering for thousands"
+  },
+  {
+   "name": "Japanese American National Museum Grand Reopening Celebration",
+   "category": "Festival",
+   "place": "Japanese American National Museum, 100 N Central Ave, Los Angeles, CA",
+   "time": "9:30am–8pm",
+   "free": true,
+   "source": "https://mommypoppins.com/los-angeles-kids/event/events/japanese-american-national-museum-grand-reopening-celebration",
+   "date": "2027-01-23",
+   "description": "A free festival day marking the museum’s reopening after renovations, with music, dance, cultural performances, hands-on art and a community resource fair.",
+   "note": "Free admission.",
+   "id": "lac-japanese-american-national-museum-grand-reopening-celeb-2027-01-23",
+   "lat": 34.04961,
+   "lng": -118.23861
   }
  ],
  "center": [

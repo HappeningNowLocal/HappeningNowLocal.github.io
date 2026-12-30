@@ -1,6 +1,6 @@
 {
  "city": "San Diego, CA",
- "checked": "2026-12-27",
+ "checked": "2026-12-30",
  "events": [
   {
    "name": "Guided Bird Watching at Cabrillo",
@@ -32,7 +32,7 @@
      5
     ],
     "from": "2026-11-04",
-    "until": "2027-01-15"
+    "until": "2027-02-19"
    },
    "note": "Fridays.",
    "description": "A 30-minute ranger walk introducing Juan Rodríguez Cabrillo's 1542 expedition, the Old Point Loma Lighthouse and how the monument grew.",
@@ -774,17 +774,18 @@
    "lng": -117.05301
   },
   {
-   "name": "Art Mart at Balboa Park",
-   "category": "Art & Craft",
-   "place": "Balboa Park, Park Boulevard and Presidents Way Lawn, San Diego, CA",
-   "time": "10am–5pm",
+   "name": "38th Annual Martin Luther King Jr. Day Celebration at WorldBeat Center",
+   "category": "Festival",
+   "place": "WorldBeat Center, 2100 Park Blvd, San Diego, CA",
+   "time": "12pm–5pm",
    "free": true,
-   "source": "https://balboapark.org/event/art-mart/2026-12-27/",
-   "date": "2026-12-27",
-   "description": "Outdoor art show by members of the San Diego County Art Mart Association, featuring work by professional and emerging artists.",
-   "id": "sd-art-mart-at-balboa-park-2026-12-27",
-   "lat": 32.73168,
-   "lng": -117.14653
+   "source": "https://www.worldbeatcenter.org/event/38th-annual-martin-luther-king-day-celebration/",
+   "date": "2027-01-18",
+   "description": "A family-friendly community celebration honoring Dr. Martin Luther King Jr., with live music, cultural performances, guest speakers and a community market.",
+   "note": "Free; RSVP requested.",
+   "id": "sd-38th-annual-martin-luther-king-jr-day-celebration-at-wo-2027-01-18",
+   "lat": 32.72721,
+   "lng": -117.14957
   }
  ],
  "center": [
